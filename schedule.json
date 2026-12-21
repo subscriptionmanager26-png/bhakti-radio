@@ -1,298 +1,300 @@
 {
 "epoch": 1797705000,
+"file": "audio/radio.mp3",
+"total": 4487.115,
 "items": [
 {
-"f": "audio/rj_01.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 15.37
+"start": 0.0,
+"d": 15.372
 },
 {
-"f": "audio/ramayan_02.mp3",
 "title": "रामायण पाठ — कड़ी 1: वाल्मीकि का प्रश्न",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 15.372,
 "d": 235.41
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 250.782,
 "d": 120.14
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 370.922,
 "d": 111.14
 },
 {
-"f": "audio/rj_05.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 4.46
+"start": 482.062,
+"d": 4.458
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 486.52,
 "d": 116.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 602.66,
 "d": 122.14
 },
 {
-"f": "audio/ramayan_08.mp3",
 "title": "रामायण पाठ — कड़ी 2: क्रौंच वध और पहला श्लोक",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 724.8,
 "d": 269.89
 },
 {
-"f": "audio/rj_09.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 13.28
+"start": 994.69,
+"d": 13.282
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1007.972,
 "d": 120.14
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1128.112,
 "d": 116.14
 },
 {
-"f": "audio/rj_10.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.54
+"start": 1244.252,
+"d": 12.539
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1256.79,
 "d": 111.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1367.93,
 "d": 122.14
 },
 {
-"f": "audio/ramayan_02.mp3",
 "title": "रामायण पाठ — कड़ी 1: वाल्मीकि का प्रश्न",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 1490.07,
 "d": 235.41
 },
 {
-"f": "audio/rj_11.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.72
+"start": 1725.48,
+"d": 12.725
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1738.205,
 "d": 120.14
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1858.345,
 "d": 116.14
 },
 {
-"f": "audio/rj_12.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.68
+"start": 1974.485,
+"d": 12.678
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 1987.163,
 "d": 111.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 2098.303,
 "d": 122.14
 },
 {
-"f": "audio/ramayan_08.mp3",
 "title": "रामायण पाठ — कड़ी 2: क्रौंच वध और पहला श्लोक",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 2220.443,
 "d": 269.89
 },
 {
-"f": "audio/rj_13.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
+"start": 2490.333,
 "d": 15.79
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 2506.123,
 "d": 116.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 2622.263,
 "d": 122.14
 },
 {
-"f": "audio/rj_11.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.72
+"start": 2744.403,
+"d": 12.725
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 2757.127,
 "d": 111.14
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 2868.267,
 "d": 120.14
 },
 {
-"f": "audio/ramayan_02.mp3",
 "title": "रामायण पाठ — कड़ी 1: वाल्मीकि का प्रश्न",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 2988.407,
 "d": 235.41
 },
 {
-"f": "audio/rj_13.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
+"start": 3223.817,
 "d": 15.79
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 3239.607,
 "d": 111.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 3350.747,
 "d": 122.14
 },
 {
-"f": "audio/rj_12.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.68
+"start": 3472.887,
+"d": 12.678
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 3485.565,
 "d": 120.14
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 3605.705,
 "d": 116.14
 },
 {
-"f": "audio/ramayan_08.mp3",
 "title": "रामायण पाठ — कड़ी 2: क्रौंच वध और पहला श्लोक",
 "artist": "Bhakti Radio — रामायण पाठ",
 "kind": "ramayan",
+"start": 3721.845,
 "d": 269.89
 },
 {
-"f": "audio/rj_10.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 12.54
+"start": 3991.735,
+"d": 12.539
 },
 {
-"f": "audio/music_04.mp3",
 "title": "रामायण कथा — भरत की खड़ाऊँ",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 4004.274,
 "d": 111.14
 },
 {
-"f": "audio/music_03.mp3",
 "title": "रामायण कथा — शबरी की प्रतीक्षा",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 4115.414,
 "d": 120.14
 },
 {
-"f": "audio/rj_09.mp3",
 "title": "RJ अनन्या",
 "artist": "भक्ति रेडियो",
 "kind": "rj",
-"d": 13.28
+"start": 4235.554,
+"d": 13.282
 },
 {
-"f": "audio/music_06.mp3",
 "title": "रामायण कथा — हनुमान जी और संजीवनी",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 4248.835,
 "d": 116.14
 },
 {
-"f": "audio/music_07.mp3",
 "title": "रामायण कथा — केवट की भक्ति",
 "artist": "Bhakti Radio Originals",
 "kind": "music",
+"start": 4364.975,
 "d": 122.14
 }
 ]

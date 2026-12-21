@@ -218,30 +218,24 @@ function setState(s){
 /* ---------- playback (single <audio> element for the whole session) ---------- */
 function freshSrc(){ return CONFIG.STREAM_URL + (CONFIG.STREAM_URL.includes('?') ? '&' : '?') + '_=' + Date.now(); }
 
-/* ---------- schedule mode: a "live" radio from plain files ---------- */
-const sched = {on:false, epoch:0, total:0, items:[], cur:-1};
-function onAir(at){                       // which item is on air at time `at` (ms), and how far into it
-  let t = ((at/1000 - sched.epoch) % sched.total + sched.total) % sched.total;
-  for(let i=0;i<sched.items.length;i++){ const d = sched.items[i].d; if(t < d) return {i, off:t, item:sched.items[i]}; t -= d; }
-  return {i:0, off:0, item:sched.items[0]};
-}
-function showOnAir(){
-  const {item} = onAir(Date.now());
-  if(item.title !== meta.title){ meta = {title:item.title, artist:item.artist, art:''}; renderMeta(); }
-}
+/* ---------- schedule mode: a "live" 24x7 radio from one looping file ---------- */
+const sched = {on:false, epoch:0, total:0, items:[], file:''};
+function loopPos(at){ return ((at/1000 - sched.epoch) % sched.total + sched.total) % sched.total; }   // seconds into the loop
+function itemAt(t){ let it = sched.items[0]; for(const x of sched.items){ if(x.start <= t) it = x; else break; } return it; }
+function showItem(it){ if(it && it.title !== meta.title){ meta = {title:it.title, artist:it.artist, art:''}; renderMeta(); } }
+function showOnAir(){ showItem(itemAt(loopPos(Date.now()))); }
 function startScheduled(){
-  const now = onAir(Date.now());
-  let off = now.off;
-  if(now.item.d - off < 3){ off = 0; now.i = (now.i+1) % sched.items.length; now.item = sched.items[now.i]; } // don't start on the last seconds
-  sched.cur = now.i;
-  meta = {title:now.item.title, artist:now.item.artist, art:''}; renderMeta();
+  const off = loopPos(Date.now());
+  showItem(itemAt(off));
+  audio.loop = true;                       // the programme repeats forever, with no gap and no file switch
   const t0 = Date.now();
-  audio.src = now.item.f + '#t=' + off.toFixed(1);
-  audio.addEventListener('loadedmetadata', () => {          // keep in step even if media fragments are ignored
-    const want = off + (Date.now()-t0)/1000;
+  audio.src = sched.file + '#t=' + off.toFixed(1);
+  audio.addEventListener('loadedmetadata', () => {   // keep in step even if media fragments are ignored
+    const want = loopPos(Date.now());
     if(Math.abs(audio.currentTime - want) > 2) try{ audio.currentTime = want; }catch(_){}
   }, {once:true});
 }
+audio.addEventListener('timeupdate', () => { if(sched.on && !userPaused) showItem(itemAt(audio.currentTime)); });
 
 function start(){
   if(sched.on){
@@ -384,7 +378,7 @@ setState(ok(CONFIG.STREAM_URL) || CONFIG.SCHEDULE_URL ? 'idle' : 'unconfigured')
   if(CONFIG.SCHEDULE_URL){
     try{
       const d = await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json();
-      Object.assign(sched, {on:true, epoch:d.epoch, items:d.items, total:d.items.reduce((a,x)=>a+x.d,0)});
+      Object.assign(sched, {on:true, epoch:d.epoch, items:d.items, total:d.total, file:d.file});
       $('direct').hidden = true;
       setState('idle');
     }catch(_){ setState('unconfigured'); }
