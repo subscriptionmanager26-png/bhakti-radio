@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 81862.24,
+"total": 83840.12,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1153,6 +1153,31 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_104.mp3",
 "d": 1470.68,
 "start": 80391.56
+},
+{
+"title": "लक्ष्मण का क्रोध",
+"sub": "अयोध्या काण्ड · कड़ी 105",
+"kand": "अयोध्या काण्ड",
+"no": "105",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_105.mp3",
+"d": 764.11,
+"start": 81862.24
+},
+{
+"title": "भरत की खड़ाऊँ",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Bharat.mp3",
+"d": 111.14,
+"start": 82626.35
+},
+{
+"title": "राम का धर्म",
+"sub": "अयोध्या काण्ड · कड़ी 106",
+"kand": "अयोध्या काण्ड",
+"no": "106",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_106.mp3",
+"d": 1102.63,
+"start": 82737.49
 }
 ]
 }
