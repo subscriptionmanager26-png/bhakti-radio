@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 73329.23,
+"total": 77640.67,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1067,6 +1067,49 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_096.mp3",
 "d": 731.78,
 "start": 72597.45
+},
+{
+"title": "सत्य का फंदा",
+"sub": "अयोध्या काण्ड · कड़ी 97",
+"kand": "अयोध्या काण्ड",
+"no": "97",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_097.mp3",
+"d": 659.18,
+"start": 73329.23
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 73988.41
+},
+{
+"title": "सुमंत्र राजा के द्वार पर",
+"sub": "अयोध्या काण्ड · कड़ी 98",
+"kand": "अयोध्या काण्ड",
+"no": "98",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_098.mp3",
+"d": 1148.24,
+"start": 73992.87
+},
+{
+"title": "राम के महल की ओर",
+"sub": "अयोध्या काण्ड · कड़ी 99",
+"kand": "अयोध्या काण्ड",
+"no": "99",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_099.mp3",
+"d": 1263.11,
+"start": 75141.11
+},
+{
+"title": "राम को बुलावा",
+"sub": "अयोध्या काण्ड · कड़ी 100",
+"kand": "अयोध्या काण्ड",
+"no": "100",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_100.mp3",
+"d": 1236.45,
+"start": 76404.22
 }
 ]
 }
