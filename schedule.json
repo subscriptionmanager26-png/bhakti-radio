@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 69393.11,
+"total": 73329.23,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1024,6 +1024,49 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_092.mp3",
 "d": 780.82,
 "start": 68612.29
+},
+{
+"title": "दशरथ की विनती",
+"sub": "अयोध्या काण्ड · कड़ी 93",
+"kand": "अयोध्या काण्ड",
+"no": "93",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_093.mp3",
+"d": 952.6,
+"start": 69393.11
+},
+{
+"title": "शबरी की प्रतीक्षा",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Shabari.mp3",
+"d": 120.14,
+"start": 70345.71
+},
+{
+"title": "कैकेयी का हठ",
+"sub": "अयोध्या काण्ड · कड़ी 94",
+"kand": "अयोध्या काण्ड",
+"no": "94",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_094.mp3",
+"d": 1003.84,
+"start": 70465.85
+},
+{
+"title": "एक पिता का विलाप",
+"sub": "अयोध्या काण्ड · कड़ी 95",
+"kand": "अयोध्या काण्ड",
+"no": "95",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_095.mp3",
+"d": 1127.76,
+"start": 71469.69
+},
+{
+"title": "सबसे लंबी रात",
+"sub": "अयोध्या काण्ड · कड़ी 96",
+"kand": "अयोध्या काण्ड",
+"no": "96",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_096.mp3",
+"d": 731.78,
+"start": 72597.45
 }
 ]
 }
