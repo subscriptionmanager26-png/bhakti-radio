@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 105761.54,
+"total": 112797.78,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1470,6 +1470,101 @@
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
 "start": 105748.82
+},
+{
+"title": "कौशल्या का विलाप",
+"sub": "अयोध्या काण्ड · कड़ी 134",
+"kand": "अयोध्या काण्ड",
+"no": "134",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_134.mp3",
+"d": 596.17,
+"start": 105761.54
+},
+{
+"title": "सुमित्रा का धैर्य",
+"sub": "अयोध्या काण्ड · कड़ी 135",
+"kand": "अयोध्या काण्ड",
+"no": "135",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_135.mp3",
+"d": 889.57,
+"start": 106357.71
+},
+{
+"title": "रथ के पीछे नगर",
+"sub": "अयोध्या काण्ड · कड़ी 136",
+"kand": "अयोध्या काण्ड",
+"no": "136",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_136.mp3",
+"d": 930.86,
+"start": 107247.28
+},
+{
+"title": "तमसा की रात",
+"sub": "अयोध्या काण्ड · कड़ी 137",
+"kand": "अयोध्या काण्ड",
+"no": "137",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_137.mp3",
+"d": 932.84,
+"start": 108178.14
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_10_AI_Disclosure.mp3",
+"d": 15.79,
+"start": 109110.98
+},
+{
+"title": "प्रजा का लौटना",
+"sub": "अयोध्या काण्ड · कड़ी 138",
+"kand": "अयोध्या काण्ड",
+"no": "138",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_138.mp3",
+"d": 539.25,
+"start": 109126.77
+},
+{
+"title": "अयोध्या की स्त्रियाँ",
+"sub": "अयोध्या काण्ड · कड़ी 139",
+"kand": "अयोध्या काण्ड",
+"no": "139",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_139.mp3",
+"d": 1025.01,
+"start": 109666.02
+},
+{
+"title": "कोसल के पार",
+"sub": "अयोध्या काण्ड · कड़ी 140",
+"kand": "अयोध्या काण्ड",
+"no": "140",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_140.mp3",
+"d": 511.76,
+"start": 110691.03
+},
+{
+"title": "गंगा का दर्शन",
+"sub": "अयोध्या काण्ड · कड़ी 141",
+"kand": "अयोध्या काण्ड",
+"no": "141",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_141.mp3",
+"d": 739.72,
+"start": 111202.79
+},
+{
+"title": "शबरी की प्रतीक्षा",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Shabari.mp3",
+"d": 120.14,
+"start": 111942.51
+},
+{
+"title": "निषादराज गुह",
+"sub": "अयोध्या काण्ड · कड़ी 142",
+"kand": "अयोध्या काण्ड",
+"no": "142",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_142.mp3",
+"d": 735.13,
+"start": 112062.65
 }
 ]
 }
