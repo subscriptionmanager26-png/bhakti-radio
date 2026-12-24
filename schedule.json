@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 57205.72,
+"total": 69393.11,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -895,6 +895,135 @@
 "file": "audio/ep_080.mp3",
 "d": 758.3,
 "start": 56447.42
+},
+{
+"title": "श्रीराम के गुण",
+"sub": "अयोध्या काण्ड · कड़ी 81",
+"kand": "अयोध्या काण्ड",
+"no": "81",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_081.mp3",
+"d": 1271.47,
+"start": 57205.72
+},
+{
+"title": "हनुमान जी और संजीवनी",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Sanjivani.mp3",
+"d": 116.14,
+"start": 58477.19
+},
+{
+"title": "प्रजा की हाँ",
+"sub": "अयोध्या काण्ड · कड़ी 82",
+"kand": "अयोध्या काण्ड",
+"no": "82",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_082.mp3",
+"d": 1358.6,
+"start": 58593.33
+},
+{
+"title": "राजतिलक की तैयारी",
+"sub": "अयोध्या काण्ड · कड़ी 83",
+"kand": "अयोध्या काण्ड",
+"no": "83",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_083.mp3",
+"d": 1233.85,
+"start": 59951.93
+},
+{
+"title": "पिता का दूसरा बुलावा",
+"sub": "अयोध्या काण्ड · कड़ी 84",
+"kand": "अयोध्या काण्ड",
+"no": "84",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_084.mp3",
+"d": 1136.36,
+"start": 61185.78
+},
+{
+"title": "उपवास की संध्या",
+"sub": "अयोध्या काण्ड · कड़ी 85",
+"kand": "अयोध्या काण्ड",
+"no": "85",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_085.mp3",
+"d": 676.95,
+"start": 62322.14
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_08_Sharing.mp3",
+"d": 12.72,
+"start": 62999.09
+},
+{
+"title": "सजी हुई अयोध्या",
+"sub": "अयोध्या काण्ड · कड़ी 86",
+"kand": "अयोध्या काण्ड",
+"no": "86",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_086.mp3",
+"d": 724.27,
+"start": 63011.81
+},
+{
+"title": "मंथरा",
+"sub": "अयोध्या काण्ड · कड़ी 87",
+"kand": "अयोध्या काण्ड",
+"no": "87",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_087.mp3",
+"d": 946.01,
+"start": 63736.08
+},
+{
+"title": "कान का विष",
+"sub": "अयोध्या काण्ड · कड़ी 88",
+"kand": "अयोध्या काण्ड",
+"no": "88",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_088.mp3",
+"d": 1053.96,
+"start": 64682.09
+},
+{
+"title": "दो पुराने वरदान",
+"sub": "अयोध्या काण्ड · कड़ी 89",
+"kand": "अयोध्या काण्ड",
+"no": "89",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_089.mp3",
+"d": 909.47,
+"start": 65736.05
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_10_AI_Disclosure.mp3",
+"d": 15.79,
+"start": 66645.52
+},
+{
+"title": "कोप भवन",
+"sub": "अयोध्या काण्ड · कड़ी 90",
+"kand": "अयोध्या काण्ड",
+"no": "90",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_090.mp3",
+"d": 877.93,
+"start": 66661.31
+},
+{
+"title": "राजा, कैकेयी के द्वार पर",
+"sub": "अयोध्या काण्ड · कड़ी 91",
+"kand": "अयोध्या काण्ड",
+"no": "91",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_091.mp3",
+"d": 1073.05,
+"start": 67539.24
+},
+{
+"title": "कैकेयी ने वर माँगे",
+"sub": "अयोध्या काण्ड · कड़ी 92",
+"kand": "अयोध्या काण्ड",
+"no": "92",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_092.mp3",
+"d": 780.82,
+"start": 68612.29
 }
 ]
 }

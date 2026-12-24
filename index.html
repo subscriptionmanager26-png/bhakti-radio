@@ -59,6 +59,7 @@ dialog::backdrop{background:#0009}
 .x{width:44px;height:44px;display:grid;place-items:center}
 .body{overflow-y:auto;overscroll-behavior:contain;padding:0 20px calc(24px + env(safe-area-inset-bottom))}
 .body p{margin:0 0 14px;color:var(--soft)}
+.body h4{font-size:17px;padding:14px 0 6px;color:var(--soft)}
 .ep{width:100%;display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:baseline;text-align:left;min-height:52px;padding:12px 0;border-bottom:1px solid var(--line)}
 .ep span{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
 .ep.on b,.ep.on span{color:var(--go)}
@@ -252,9 +253,14 @@ if('mediaSession' in navigator){ navigator.mediaSession.setActionHandler('play',
 /* ---------- episode list ---------- */
 $('eps').onclick = () => {
   const box = $('rows'), eps = sched.items.map((it, i) => [it, i]).filter(([it]) => it.no);
-  $('lh').textContent = eps[0][0].kand + ' · ' + eps.length + (lang==='hi' ? ' कड़ियाँ' : ' episodes');
+  $('lh').textContent = T[lang].episodes;
+  let kand = '';
   box.textContent = '';
   for(const [it, i] of eps){
+    if(it.kand !== kand){
+      kand = it.kand;
+      const h = document.createElement('h4'); h.textContent = kand + ' · ' + eps.filter(([x]) => x.kand === kand).length + (lang==='hi' ? ' कड़ियाँ' : ' episodes'); box.append(h);
+    }
     const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
     b.className = 'ep' + (it.title === meta.title ? ' on' : '');
     n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(it.d/60) + ' ' + T[lang].min;
