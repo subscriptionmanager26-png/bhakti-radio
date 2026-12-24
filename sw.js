@@ -1,5 +1,5 @@
 // Caches only the page shell. The live stream and now-playing API always go to the network.
-const CACHE = 'bhakti-shell-v1';
+const CACHE = 'bhakti-shell-v2';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

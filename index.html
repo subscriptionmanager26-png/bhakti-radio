@@ -4,386 +4,307 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>भक्ति रेडियो · Bhakti Radio</title>
-<meta name="claude:search" content="A mobile web player for a 24/7 Hindi devotional radio station with bhajans, Ramayan recitation and stories. Listeners tap one large play button to hear what is on air, see the current title, and switch between Hindi and English. Saffron and warm tones with a diya icon; like an internet radio or FM app.">
-<meta name="description" content="24 घंटे मधुर भजन, बिल्कुल मुफ्त। Free 24/7 Hindi devotional radio.">
-<meta name="theme-color" content="#E8730C">
+<meta name="description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ के साथ। Free 24/7 Hindi devotional radio.">
+<meta name="theme-color" content="#F47B20">
 <meta property="og:title" content="भक्ति रेडियो · हर पल, प्रभु के साथ">
-<meta property="og:description" content="24 घंटे मधुर भजन, बिल्कुल मुफ्त। कोई ऐप डाउनलोड करने की जरूरत नहीं।">
-<meta property="og:image" content="icon.svg">
+<meta property="og:description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ के साथ। बिल्कुल मुफ्त।">
+<meta property="og:image" content="icon-512.png">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-512.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Mukta:wght@400;600&display=swap">
 <style>
-  :root{--cream:#FFF8EC;--cream2:#FBEBD0;--saffron:#E8730C;--saffron-d:#C25A05;--gold:#C9962B;--ink:#4A2108;--muted:#7A5232}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%}
-  body{font-family:"Noto Sans Devanagari","Mukta","Hind",system-ui,-apple-system,"Segoe UI",sans-serif;
-    background:radial-gradient(ellipse at top,#FFFDF7 0%,var(--cream) 45%,var(--cream2) 100%);color:var(--ink);
-    display:flex;flex-direction:column;align-items:center;min-height:100%;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom)}
-  main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px 0 28px;gap:14px}
-  .top{width:100%;display:flex;justify-content:space-between;align-items:center}
-  .live{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--saffron-d);background:#fff;border:1px solid #F0D3A8;border-radius:99px;padding:6px 12px}
-  .live i{width:8px;height:8px;border-radius:50%;background:#bbb}
-  .live.on i{background:#D93A1E;animation:blink 1.6s infinite}
-  @keyframes blink{50%{opacity:.25}}
-  .lang{min-height:40px;min-width:48px;border:1px solid #E7C89A;background:#fff;color:var(--ink);border-radius:99px;font:inherit;font-size:14px;padding:0 14px;cursor:pointer}
-  .om{font-size:22px;color:var(--gold);letter-spacing:.3em;margin-top:6px}
-  h1{font-size:42px;line-height:1.15;font-weight:800;color:var(--saffron-d)}
-  .tag{font-size:19px;color:var(--muted)}
-  .art{width:200px;height:200px;border-radius:50%;margin:10px 0 4px;display:grid;place-items:center;
-    background:radial-gradient(circle at 50% 40%,#FFE9C2,#F6B663 60%,#E8730C);box-shadow:0 10px 30px rgba(194,90,5,.25), inset 0 0 0 6px rgba(255,255,255,.5)}
-  .art svg{width:110px;height:110px}
-  .playing .art{animation:glow 3s ease-in-out infinite}
-  @keyframes glow{50%{box-shadow:0 10px 44px rgba(232,115,12,.45), inset 0 0 0 6px rgba(255,255,255,.6)}}
-  .program{font-size:15px;color:var(--muted)}
-  .now{min-height:62px}
-  .now .t{font-size:24px;font-weight:700;line-height:1.3}
-  .now .a{font-size:15px;color:var(--muted);margin-top:2px}
-  .play{width:112px;height:112px;border-radius:50%;border:0;background:linear-gradient(160deg,#F28B22,var(--saffron-d));color:#fff;
-    display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(194,90,5,.4);-webkit-tap-highlight-color:transparent}
-  .play:active{transform:scale(.96)}
-  .play svg{width:48px;height:48px}
-  .play[disabled]{background:#CDB89C;box-shadow:none;cursor:not-allowed}
-  .status{font-size:17px;font-weight:600;min-height:24px}
-  .status.err{color:#B3261E}
-  .hint{font-size:14px;color:var(--muted)}
-  .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:14px;font:inherit;font-size:18px;font-weight:700;text-decoration:none;cursor:pointer;border:0}
-  .wa{background:#1FA855;color:#fff}
-  .ghost{background:#fff;color:var(--ink);border:1px solid #E7C89A;font-size:16px;font-weight:600}
-  .banner{width:100%;background:#FFF1D6;border:1px solid #F0C77C;border-radius:12px;padding:12px 14px;font-size:15px;text-align:left;line-height:1.5}
-  .banner a{color:var(--saffron-d);font-weight:700}
-  details{width:100%;text-align:left;background:#fff;border:1px solid #F0D9B5;border-radius:12px;padding:0 14px}
-  summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer;font-size:16px}
-  details p,details ol{padding:0 0 14px;font-size:15px;line-height:1.6;color:var(--muted)}
-  details ol{padding-left:20px}
-  footer{font-size:13px;color:var(--muted);padding-bottom:12px}
-  footer a{color:var(--muted)}
-  [hidden]{display:none!important}
+:root{--sky1:#F47B20;--sky2:#FFD36B;--sun:#FFF0B8;--far:#F0A04B;--far2:#F6B566;--near:#8E2418;--near2:#C2452A;--door:#FFC94D;--flag:#D9281C;
+--s0:#B23A22;--s1:#C9502E;--s2:#DD6A3A;--riv1:#F49A3C;--riv2:#C64A1F;--riv3:#A83A17;--glint:#FFE28A;
+--bg:#fff;--ink:#3B0D0C;--soft:#7A4A40;--line:#EAD9D2;--go:#C3281B;--goink:#fff;color-scheme:light}
+:root.night{--sky1:#04191F;--sky2:#1E5A63;--sun:#F3EBCF;--far:#184A53;--far2:#205A64;--near:#062329;--near2:#0E363E;--door:#FFB84A;--flag:#D9482C;
+--s0:#0B2C33;--s1:#0F363E;--s2:#14424B;--riv1:#1B525B;--riv2:#07252B;--riv3:#041A1F;--glint:#9CC4BE;
+--bg:#04191F;--ink:#F6EEDC;--soft:#A9C1BD;--line:#1D444B;--go:#F2A33A;--goink:#2A1204;color-scheme:dark}
+*{box-sizing:border-box;margin:0;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow:hidden}
+button,a.b{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+main{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+.pic{position:relative;overflow:hidden}
+.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.flame{transform-origin:0 -10px}
+.playing .flame{animation:f 2.4s ease-in-out infinite}
+@keyframes f{25%{transform:scale(.96,1.06) rotate(-1.5deg)}60%{transform:scale(1.03,.97) rotate(1.5deg)}}
+h1{position:absolute;top:calc(14px + env(safe-area-inset-top));left:20px;font:700 26px/1.2 "Baloo 2",Mukta,"Noto Sans Devanagari",sans-serif;color:var(--top,#3B0D0C)}
+.night h1{--top:#F6EEDC}
+.more{position:absolute;top:calc(8px + env(safe-area-inset-top));right:10px;width:44px;height:44px;display:grid;place-items:center;color:#3B0D0C}
+.night .more{color:#F6EEDC}
+.now{padding:22px 20px calc(14px + env(safe-area-inset-bottom));display:grid;justify-items:center;text-align:center}
+.sub{color:var(--soft);font-size:16px}
+h2{font:700 30px/1.2 "Baloo 2",Mukta,"Noto Sans Devanagari",sans-serif;text-wrap:balance;margin:2px 0 16px;min-height:36px}
+#play{width:88px;height:88px;border-radius:50%;background:var(--go);color:var(--goink);display:grid;place-items:center}
+#play:active{transform:scale(.96)}#play[disabled]{opacity:.4}
+#play svg{width:42px;height:42px}
+#status{min-height:26px;margin-top:10px;color:var(--soft)}
+#status.err{color:var(--go);font-weight:600}
+#seek{width:min(100%,420px);height:32px;accent-color:var(--go)}
+.two{display:flex;gap:4px;width:100%;max-width:420px;margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+.two .b{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
+.two svg,.more svg,.x svg{width:22px;height:22px;flex:none}
+dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,560px);max-width:none;height:min(86%,760px);max-height:none;background:var(--bg);color:var(--ink);border-radius:18px 18px 0 0}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+dialog::backdrop{background:#0009}
+#info{height:fit-content;max-height:86%}
+.head{display:flex;align-items:center;justify-content:space-between;padding:10px 8px 6px 20px}
+.head h3{font:700 22px/1.3 "Baloo 2",Mukta,sans-serif}
+.x{width:44px;height:44px;display:grid;place-items:center}
+.body{overflow-y:auto;overscroll-behavior:contain;padding:0 20px calc(24px + env(safe-area-inset-bottom))}
+.body p{margin:0 0 14px;color:var(--soft)}
+.ep{width:100%;display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:baseline;text-align:left;min-height:52px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ep span{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
+.ep.on b,.ep.on span{color:var(--go)}
+.ep b{font-weight:600}
+.row{width:100%;padding:0;min-height:52px;text-align:left;font-weight:600;border-bottom:1px solid var(--line);margin-bottom:14px}
+#inapp{font-size:15px;color:var(--soft);margin-bottom:12px;max-width:420px}#inapp a{color:var(--go);font-weight:700}
+@media(min-width:820px){main{grid-template:minmax(0,1fr)/minmax(0,1.25fr) minmax(380px,1fr)}.now{align-content:center;padding:40px}h2{font-size:42px;margin-bottom:26px}h1{font-size:32px;left:28px;top:22px}#play{width:104px;height:104px}.two{margin-top:26px}dialog{margin:auto;border-radius:18px}}
+@media(max-height:560px) and (max-width:819px){h2{font-size:24px;margin-bottom:8px}#play{width:68px;height:68px}.now{padding-top:12px}}
+@media(prefers-reduced-motion:reduce){.playing .flame{animation:none}}
 </style>
 </head>
 <body>
 <main id="app">
-  <div class="top">
-    <span class="live" id="live"><i></i><span data-i18n="live">LIVE 24×7</span></span>
-    <button class="lang" id="lang" aria-label="Switch language">English</button>
-  </div>
-
-  <div class="om" aria-hidden="true">॥ ॐ ॥</div>
-  <h1 data-i18n="name">भक्ति रेडियो</h1>
-  <p class="tag" data-i18n="tagline">हर पल, प्रभु के साथ</p>
-
-  <div class="art" aria-hidden="true">
-    <!-- diya -->
-    <svg viewBox="0 0 100 100"><path d="M50 12c7 12 12 19 12 27a12 12 0 0 1-24 0c0-8 5-15 12-27z" fill="#FFD54A"/><path d="M50 24c4 7 6 11 6 16a6 6 0 0 1-12 0c0-5 2-9 6-16z" fill="#FF8F1F"/><path d="M14 58h72c0 16-16 26-36 26S14 74 14 58z" fill="#8A3B0B"/><path d="M14 58h72c-2 4-8 6-36 6s-34-2-36-6z" fill="#B65116"/></svg>
-  </div>
-
-  <p class="program" id="program"></p>
-  <div class="now" aria-live="polite">
-    <div class="t" id="title">—</div>
-    <div class="a" id="artist"></div>
-  </div>
-
-  <button class="play" id="play" aria-label="सुनें / Play">
-    <svg id="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-  </button>
-  <div class="status" id="status" role="status"></div>
-  <p class="hint" data-i18n="lockhint">फोन लॉक करके भी सुनें</p>
-
-  <div class="banner" id="inapp" hidden></div>
-
-  <a class="btn wa" id="share" target="_blank" rel="noopener">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3z"/></svg>
-    <span data-i18n="share">WhatsApp पर शेयर करें</span>
-  </a>
-  <button class="btn ghost" id="install" hidden data-i18n="install">होम स्क्रीन पर जोड़ें</button>
-
-  <details>
-    <summary data-i18n="a2hsTitle">होम स्क्रीन पर कैसे जोड़ें?</summary>
-    <ol>
-      <li data-i18n="a2hsAndroid">Android (Chrome): ऊपर ⋮ मेनू → "होम स्क्रीन पर जोड़ें"</li>
-      <li data-i18n="a2hsIos">iPhone (Safari): नीचे शेयर बटन ⬆︎ → "Add to Home Screen"</li>
-    </ol>
-  </details>
-  <details>
-    <summary data-i18n="aboutTitle">भक्ति रेडियो के बारे में</summary>
-    <p data-i18n="about">भक्ति रेडियो के मौलिक भजन और प्रस्तुतियाँ कृत्रिम बुद्धिमत्ता (AI) की सहायता से तैयार की गई हैं, और प्रसारण से पहले हर भजन को सुनकर जाँचा जाता है। यह सेवा बिल्कुल मुफ्त है — कोई लॉगिन नहीं, कोई डाउनलोड नहीं।</p>
-  </details>
-
-  <footer>
-    <span data-i18n="free">100% Free · No Login · No Download</span><br>
-    <a id="direct" href="#" data-i18n="direct">सीधा स्ट्रीम लिंक</a>
-  </footer>
+<div class="pic"><svg class="scene" viewBox="0 0 800 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+<linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--riv1)"/><stop offset="1" stop-color="var(--riv2)"/></linearGradient></defs>
+<rect y="-600" width="800" height="1060" fill="url(#sky)"/><circle cx="400" cy="262" r="176" fill="var(--sun)"/>
+<path fill="var(--far)" d="M25 430C25 348 52 307 61 295H79C88 307 115 348 115 430Z"/><path fill="var(--far2)" d="M81 430C81 355 75 310 73 295H79C88 307 115 348 115 430Z"/><ellipse cx="70" cy="293" rx="14" ry="3.3" fill="var(--far2)"/><path fill="var(--far)" d="M64.6 290Q70 282 70 276Q70 282 75.4 290Z"/><path fill="var(--far)" d="M115 430C115 372 136 344 143 336H157C164 344 185 372 185 430Z"/><path fill="var(--far2)" d="M158 430C158 378 154 346 152 336H157C164 344 185 372 185 430Z"/><ellipse cx="150" cy="334" rx="10" ry="2.3" fill="var(--far2)"/><path fill="var(--far)" d="M145.8 332Q150 326 150 322Q150 326 154.2 332Z"/><path fill="var(--far)" d="M615 430C615 358 639 323 647 313H663C671 323 695 358 695 430Z"/><path fill="var(--far2)" d="M665 430C665 365 660 326 657 313H663C671 323 695 358 695 430Z"/><ellipse cx="655" cy="311" rx="12" ry="2.9" fill="var(--far2)"/><path fill="var(--far)" d="M650.2 309Q655 301 655 296Q655 301 659.8 309Z"/><path fill="var(--far)" d="M687 430C687 336 716 291 725 277H745C754 291 783 336 783 430Z"/><path fill="var(--far2)" d="M747 430C747 345 741 294 738 277H745C754 291 783 336 783 430Z"/><ellipse cx="735" cy="274" rx="14" ry="3.7" fill="var(--far2)"/><path fill="var(--far)" d="M729.2 272Q735 262 735 255Q735 262 740.8 272Z"/><path fill="var(--far)" d="M0 428H800V480H0Z"/>
+<path fill="var(--near)" d="M248 440C248 358 273 317 282 305H298C307 317 332 358 332 440Z"/><path fill="var(--near2)" d="M300 440C300 365 295 320 293 305H298C307 317 332 358 332 440Z"/><ellipse cx="290" cy="303" rx="13" ry="3.3" fill="var(--near2)"/><path fill="var(--near)" d="M285.0 300Q290 292 290 286Q290 292 295.0 300Z"/><path fill="var(--near)" d="M468 440C468 358 493 317 502 305H518C527 317 552 358 552 440Z"/><path fill="var(--near2)" d="M520 440C520 365 515 320 513 305H518C527 317 552 358 552 440Z"/><ellipse cx="510" cy="303" rx="13" ry="3.3" fill="var(--near2)"/><path fill="var(--near)" d="M505.0 300Q510 292 510 286Q510 292 515.0 300Z"/><path fill="var(--near)" d="M334 440C334 293 374 220 387 199H413C426 220 466 293 466 440Z"/><path fill="var(--near2)" d="M416 440C416 306 408 226 404 199H413C426 220 466 293 466 440Z"/><ellipse cx="400" cy="195" rx="20" ry="5.9" fill="var(--near2)"/><path fill="var(--near)" d="M392.1 191Q400 175 400 164Q400 175 407.9 191Z"/><path stroke="var(--near)" stroke-width="3" d="M400 170V118"/><path fill="var(--flag)" d="M400 118L444 130L400 146Z"/><path fill="var(--near)" d="M196 440V392H604V440Z"/><path fill="var(--near2)" d="M196 392H604V400H196Z"/><path fill="var(--door)" d="M215 440V418Q228 398 241 418V440Z"/><path fill="var(--door)" d="M277 440V418Q290 398 303 418V440Z"/><path fill="var(--door)" d="M332 440V418Q345 398 358 418V440Z"/><path fill="var(--door)" d="M442 440V418Q455 398 468 418V440Z"/><path fill="var(--door)" d="M497 440V418Q510 398 523 418V440Z"/><path fill="var(--door)" d="M559 440V418Q572 398 585 418V440Z"/><path fill="var(--door)" d="M374 440V404Q400 366 426 404V440Z"/><path fill="var(--s0)" d="M170 440H630V453H170Z"/><path fill="var(--s1)" d="M136 453H664V466H136Z"/><path fill="var(--s2)" d="M102 466H698V479H102Z"/>
+<rect y="479" width="800" height="290" fill="url(#riv)"/><g fill="var(--glint)"><rect x="305" y="494" width="190" height="5" rx="2.5"/><rect x="340" y="512" width="120" height="5" rx="2.5"/><rect x="290" y="530" width="220" height="5" rx="2.5"/><rect x="355" y="550" width="90" height="5" rx="2.5"/><rect x="315" y="570" width="170" height="5" rx="2.5"/><rect x="275" y="594" width="250" height="5" rx="2.5"/></g>
+<g transform="translate(400 640)"><ellipse cy="66" rx="190" ry="20" fill="var(--riv3)"/>
+<g class="flame"><path fill="#FFC531" d="M0-124C34-76 40-52 40-32A40 38 0 0 1-40-32C-40-52-34-76 0-124Z"/><path fill="#FFF3C4" d="M0-78C16-50 20-38 20-26A20 20 0 0 1-20-26C-20-38-16-50 0-78Z"/></g>
+<path fill="#5B1A12" d="M-8-14H8V10H-8Z"/><path fill="#A63A1E" d="M-128 0H128C128 44 72 72 0 72S-128 44-128 0Z"/><path fill="#7C2413" d="M-128 0C-128 44-72 72 0 72C-40 60-84 34-92 0Z"/><ellipse rx="128" ry="17" fill="#D9602B"/><ellipse cy="2" rx="104" ry="10" fill="#5B1A12"/></g>
+</svg>
+<h1 data-i18n="name">भक्ति रेडियो</h1>
+<button class="more" id="more" aria-label="जानकारी"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg></button>
+</div>
+<section class="now">
+<p id="inapp" hidden></p>
+<div aria-live="polite"><p class="sub" id="sub"></p><h2 id="title"></h2></div>
+<button id="play" aria-label="सुनें"><svg id="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+<p id="status" role="status"></p>
+<input type="range" id="seek" min="0" step="1" value="0" hidden aria-label="कड़ी में आगे-पीछे जाएँ">
+<div class="two">
+<button class="b" id="eps" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-i18n="episodes">सभी कड़ियाँ</span></button>
+<button class="b" id="golive" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10"/></svg><span data-i18n="golive">लाइव सुनें</span></button>
+<a class="b" id="share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"/></svg><span data-i18n="share">शेयर करें</span></a>
+</div>
+</section>
 </main>
-
+<dialog id="list" aria-labelledby="lh"><div class="head"><h3 id="lh"></h3><button class="x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body" id="rows"></div></dialog>
+<dialog id="info" aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
+<button class="row" id="lang"></button><button class="row" id="install" hidden data-i18n="install"></button>
+<p data-i18n="about"></p><p data-i18n="a2hs"></p></div></dialog>
 <audio id="audio" preload="none"></audio>
-
 <script>
-/* ===== CONFIG — paste your AzuraCast values here ===== */
+/* ===== CONFIG ===== */
 const CONFIG = {
-  // e.g. https://YOURHOST/listen/bhakti_radio/radio.mp3  (from AzuraCast → Station → Public page / Streams)
+  // A streaming server, when there is one, e.g. https://YOURHOST/listen/bhakti_radio/radio.mp3
   STREAM_URL: 'REPLACE_WITH_ACTUAL_STREAM_URL',
-  // e.g. https://YOURHOST/api/nowplaying/bhakti_radio
   NOWPLAYING_URL: 'REPLACE_WITH_ACTUAL_API_URL',
-  // Optional: an endpoint that accepts anonymous POST beacons {e, t, s}. Leave '' to disable.
-  ANALYTICS_URL: '',
-  // Static hosting without a streaming server: a schedule.json made by local_station/build_site.py.
-  // Every listener's clock picks the same track and position, so the radio still feels live.
+  // Without one: a schedule.json made by local_station/build_site.py. The clock picks the episode and the
+  // moment inside it, so every listener hears the same thing, and the programme repeats forever.
   SCHEDULE_URL: 'schedule.json'
 };
-/* ===================================================== */
-
-const STATION = 'भक्ति रेडियो';
-const ok = u => !!u && !u.startsWith('REPLACE');
-const $ = id => document.getElementById(id);
-const audio = $('audio'), playBtn = $('play'), statusEl = $('status');
-
+/* ================== */
+const ok = u => !!u && !u.startsWith('REPLACE'), $ = id => document.getElementById(id);
+const audio = $('audio'), playBtn = $('play');
 const T = {
-  hi:{live:'LIVE 24×7',name:'भक्ति रेडियो',tagline:'हर पल, प्रभु के साथ',lockhint:'फोन लॉक करके भी सुनें',share:'WhatsApp पर शेयर करें',
-      install:'होम स्क्रीन पर जोड़ें',a2hsTitle:'होम स्क्रीन पर कैसे जोड़ें?',a2hsAndroid:'Android (Chrome): ऊपर ⋮ मेनू → "होम स्क्रीन पर जोड़ें"',
-      a2hsIos:'iPhone (Safari): नीचे शेयर बटन ⬆︎ → "Add to Home Screen"',aboutTitle:'भक्ति रेडियो के बारे में',
-      about:'भक्ति रेडियो के मौलिक भजन और प्रस्तुतियाँ कृत्रिम बुद्धिमत्ता (AI) की सहायता से तैयार की गई हैं, और प्रसारण से पहले हर भजन को सुनकर जाँचा जाता है। यह सेवा बिल्कुल मुफ्त है — कोई लॉगिन नहीं, कोई डाउनलोड नहीं।',
-      free:'100% मुफ्त · कोई लॉगिन नहीं · कोई डाउनलोड नहीं',direct:'सीधा स्ट्रीम लिंक',
-      idle:'अभी सुनें',loading:'जुड़ रहे हैं…',playing:'प्रसारण चल रहा है',paused:'रुका हुआ है — फिर से सुनने के लिए दबाएँ',
-      reconnecting:'नेटवर्क कमज़ोर है, फिर से जुड़ रहे हैं…',offline:'इंटरनेट बंद है। जुड़ते ही रेडियो फिर चलेगा।',
-      error:'रेडियो नहीं चल पाया। दोबारा दबाएँ।',unconfigured:'स्टेशन अभी शुरू नहीं हुआ है। कृपया थोड़ी देर बाद आएँ।',
-      inapp:'WhatsApp के अंदर रेडियो बीच में रुक सकता है। बेहतर अनुभव के लिए यह लिंक Chrome या Safari में खोलें।',openChrome:'Chrome में खोलें',
-      p:['प्रभात स्मरण','सुबह की भक्ति','भजन माला','भक्ति संध्या','संध्या आराधना','शांति संगीत'],
-      shareText:'राधे राधे 🙏 अब अपने फोन पर सुनें भक्ति रेडियो — 24 घंटे मधुर भजन, बिल्कुल मुफ्त। कोई ऐप डाउनलोड करने की जरूरत नहीं।'},
-  en:{live:'LIVE 24×7',name:'Bhakti Radio',tagline:'Every moment, with the Divine',lockhint:'Keeps playing with your phone locked',share:'Share on WhatsApp',
-      install:'Add to home screen',a2hsTitle:'How to add to home screen?',a2hsAndroid:'Android (Chrome): ⋮ menu → "Add to Home screen"',
-      a2hsIos:'iPhone (Safari): Share button ⬆︎ → "Add to Home Screen"',aboutTitle:'About Bhakti Radio',
-      about:'Bhakti Radio\'s original bhajans and presenter are created with the help of AI, and every track is listened to and reviewed before broadcast. Completely free — no login, no download.',
-      free:'100% Free · No Login · No Download',direct:'Direct stream link',
-      idle:'Listen now',loading:'Connecting…',playing:'On air',paused:'Paused — tap to listen again',
-      reconnecting:'Weak network, reconnecting…',offline:'You are offline. The radio will resume when you reconnect.',
-      error:'Could not play the radio. Tap to try again.',unconfigured:'The station is not on air yet. Please check back soon.',
-      inapp:'The radio may stop inside WhatsApp. For the best experience, open this link in Chrome or Safari.',openChrome:'Open in Chrome',
-      p:['Prabhat Smaran · Dawn','Morning Bhakti','Bhajan Mala','Bhakti Sandhya','Sandhya Aradhana','Shanti Sangeet · Night'],
-      shareText:'Radhe Radhe 🙏 Listen to Bhakti Radio on your phone — devotional bhajans 24 hours a day, completely free. No app download needed.'}
+ hi:{name:'भक्ति रेडियो',episodes:'सभी कड़ियाँ',golive:'लाइव सुनें',share:'शेयर करें',install:'होम स्क्रीन पर जोड़ें',other:'English में देखें',
+  aboutTitle:'भक्ति रेडियो के बारे में',about:'यहाँ वाल्मीकि रामायण का पाठ चौबीसों घंटे चलता है — पहले संस्कृत श्लोक, फिर उनका हिंदी अर्थ। यह बिल्कुल मुफ्त है। आवाज़ें और हिंदी अर्थ AI की सहायता से बने हैं, इसलिए उच्चारण या अर्थ में भूल हो सकती है।',
+  a2hs:'होम स्क्रीन पर जोड़ने के लिए: Android में Chrome का ⋮ मेनू खोलें, iPhone में Safari का शेयर बटन दबाएँ।',
+  idle:'सुनने के लिए दबाएँ',loading:'जुड़ रहे हैं…',playing:'लाइव · 24 घंटे',ondemand:'कड़ी चल रही है',paused:'रुका हुआ है',reconnecting:'नेटवर्क कमज़ोर है, फिर जुड़ रहे हैं…',
+  offline:'इंटरनेट बंद है। जुड़ते ही रेडियो फिर चलेगा।',unconfigured:'रेडियो अभी नहीं खुल पाया। थोड़ी देर बाद आएँ।',play:'सुनें',pause:'रोकें',min:'मि',def:'रामायण पाठ',
+  inapp:'WhatsApp के अंदर रेडियो रुक सकता है। इसे Chrome या Safari में खोलें।',openChrome:'Chrome में खोलें',
+  shareText:'राधे राधे 🙏 सुनिए भक्ति रेडियो — संपूर्ण बाल काण्ड का पाठ, हर श्लोक हिंदी अर्थ के साथ। 24 घंटे, बिल्कुल मुफ्त।'},
+ en:{name:'Bhakti Radio',episodes:'All episodes',golive:'Listen live',share:'Share',install:'Add to home screen',other:'हिन्दी में देखें',
+  aboutTitle:'About Bhakti Radio',about:'The Valmiki Ramayan, recited around the clock: the Sanskrit shlokas first, then their meaning in Hindi. It is completely free. The voices and the Hindi meanings were made with the help of AI, so there may be mistakes in pronunciation or meaning.',
+  a2hs:'To add it to your home screen: open the ⋮ menu in Chrome on Android, or the Share button in Safari on iPhone.',
+  idle:'Tap to listen',loading:'Connecting…',playing:'Live, 24 hours',ondemand:'Playing this episode',paused:'Paused',reconnecting:'Weak network, reconnecting…',
+  offline:'You are offline. The radio will resume when you reconnect.',unconfigured:'The radio could not open. Please try again soon.',play:'Play',pause:'Pause',min:'min',def:'Ramayan Path',
+  inapp:'The radio may stop inside WhatsApp. Open it in Chrome or Safari.',openChrome:'Open in Chrome',
+  shareText:'Radhe Radhe 🙏 Listen to Bhakti Radio: the whole Bala Kand of the Ramayan, every shloka with its meaning in Hindi. 24 hours a day, free.'}
 };
-let lang = localStorage.getItem('br_lang') || 'hi';
-let state = 'idle';
-let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0, playStart = 0;
-let meta = {title:'', artist:'', art:''};
+let lang = localStorage.getItem('br_lang') || 'hi', state = 'idle';
+let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0;
+let meta = {title:'', sub:''};
+const sched = {on:false, epoch:0, total:0, items:[]};
+let cur = 0, live = true, resumeAt = 0;      // item index; following the clock or a chosen episode; where a paused episode continues
 
-/* ---------- analytics (anonymous, optional, never blocks playback) ---------- */
-function track(e, extra){
-  try{
-    if(!CONFIG.ANALYTICS_URL) return;
-    const body = JSON.stringify(Object.assign({e, t:Date.now(), s:sessionId}, extra||{}));
-    navigator.sendBeacon ? navigator.sendBeacon(CONFIG.ANALYTICS_URL, body) : fetch(CONFIG.ANALYTICS_URL,{method:'POST',body,keepalive:true});
-  }catch(_){}
+/* ---------- look ---------- */
+function daylight(){
+  const h = +new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Kolkata'}).format(new Date());
+  const night = h < 5 || h >= 19;
+  document.documentElement.classList.toggle('night', night);
+  document.querySelector('meta[name=theme-color]').content = night ? '#04191F' : '#F47B20';
 }
-const sessionId = Math.random().toString(36).slice(2);
-
-/* ---------- i18n ---------- */
 function applyLang(){
   const d = T[lang];
   document.documentElement.lang = lang;
-  document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.dataset.i18n; if(d[k]) el.textContent = d[k]; });
-  $('lang').textContent = lang === 'hi' ? 'English' : 'हिन्दी';
-  const url = location.href.split('#')[0];
-  $('share').href = 'https://wa.me/?text=' + encodeURIComponent(d.shareText + '\n' + url);
-  $('program').textContent = programName();
-  setState(state);
-  renderMeta();
-  renderInApp();
+  document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = d[e.dataset.i18n]);
+  $('lang').textContent = d.other;
+  $('share').href = 'https://wa.me/?text=' + encodeURIComponent(d.shareText + '\n' + location.href.split('#')[0]);
+  setState(state); renderMeta(); renderInApp();
 }
 $('lang').onclick = () => { lang = lang === 'hi' ? 'en' : 'hi'; localStorage.setItem('br_lang', lang); applyLang(); };
-
-function istHour(){ return +new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Kolkata'}).format(new Date()); }
-function programName(){
-  const h = istHour(), p = T[lang].p;
-  return h>=4&&h<6?p[0] : h>=6&&h<10?p[1] : h>=10&&h<16?p[2] : h>=16&&h<19?p[3] : h>=19&&h<21?p[4] : p[5];
-}
-
-/* ---------- UI state ---------- */
-const ICON_PLAY = '<path d="M8 5v14l11-7z"/>';
-const ICON_PAUSE = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
-const ICON_LOAD = '<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="36 14"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/></circle>';
+const ICON = {play:'<path d="M8 5v14l11-7z"/>',pause:'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>',
+  load:'<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="36 14"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/></circle>'};
 function setState(s){
   state = s;
-  const d = T[lang];
-  statusEl.textContent = d[s] || '';
-  statusEl.className = 'status' + (s==='error'||s==='unconfigured'||s==='offline' ? ' err' : '');
-  $('icon').innerHTML = s==='playing' ? ICON_PAUSE : (s==='loading'||s==='reconnecting') ? ICON_LOAD : ICON_PLAY;
-  playBtn.setAttribute('aria-label', s==='playing' ? (lang==='hi'?'रोकें':'Pause') : (lang==='hi'?'सुनें':'Play'));
+  const d = T[lang], busy = s==='loading' || s==='reconnecting';
+  $('status').textContent = s==='playing' && !live ? d.ondemand : d[s];
+  $('status').className = s==='unconfigured' || s==='offline' ? 'err' : '';
+  $('icon').innerHTML = s==='playing' ? ICON.pause : busy ? ICON.load : ICON.play;
+  playBtn.setAttribute('aria-label', s==='playing' || busy ? d.pause : d.play);
   playBtn.disabled = s==='unconfigured';
   $('app').classList.toggle('playing', s==='playing');
-  $('live').classList.toggle('on', s==='playing');
-  if('mediaSession' in navigator) navigator.mediaSession.playbackState = s==='playing' ? 'playing' : (userPaused ? 'paused' : 'none');
+  $('golive').hidden = live; $('eps').hidden = !sched.on; $('seek').hidden = live;
+  if('mediaSession' in navigator) navigator.mediaSession.playbackState = s==='playing' ? 'playing' : 'paused';
 }
-
-/* ---------- playback (single <audio> element for the whole session) ---------- */
-function freshSrc(){ return CONFIG.STREAM_URL + (CONFIG.STREAM_URL.includes('?') ? '&' : '?') + '_=' + Date.now(); }
-
-/* ---------- schedule mode: a "live" 24x7 radio from one looping file ---------- */
-const sched = {on:false, epoch:0, total:0, items:[], file:''};
-function loopPos(at){ return ((at/1000 - sched.epoch) % sched.total + sched.total) % sched.total; }   // seconds into the loop
-function itemAt(t){ let it = sched.items[0]; for(const x of sched.items){ if(x.start <= t) it = x; else break; } return it; }
-function showItem(it){ if(it && it.title !== meta.title){ meta = {title:it.title, artist:it.artist, art:''}; renderMeta(); } }
-function showOnAir(){ showItem(itemAt(loopPos(Date.now()))); }
-function startScheduled(){
-  const off = loopPos(Date.now());
-  showItem(itemAt(off));
-  audio.loop = true;                       // the programme repeats forever, with no gap and no file switch
-  const t0 = Date.now();
-  audio.src = sched.file + '#t=' + off.toFixed(1);
-  audio.addEventListener('loadedmetadata', () => {   // keep in step even if media fragments are ignored
-    const want = loopPos(Date.now());
-    if(Math.abs(audio.currentTime - want) > 2) try{ audio.currentTime = want; }catch(_){}
-  }, {once:true});
+function renderMeta(){
+  $('title').textContent = meta.title || T[lang].name;
+  $('sub').textContent = meta.sub || T[lang].def;
+  if('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: meta.title || T[lang].name, artist: meta.sub || T[lang].def,
+    album: T[lang].name, artwork: [{src: new URL('icon-512.png', location.href).href, sizes:'512x512', type:'image/png'}]});
 }
-audio.addEventListener('timeupdate', () => { if(sched.on && !userPaused) showItem(itemAt(audio.currentTime)); });
+function show(it){ if(it && (it.title !== meta.title || it.sub !== meta.sub)){ meta = {title:it.title, sub:it.sub}; renderMeta(); } }
 
+/* ---------- playback: one <audio> element for the whole session ---------- */
+function onAir(){                                // which item the clock is on, and how far into it
+  const t = ((Date.now()/1000 - sched.epoch) % sched.total + sched.total) % sched.total;
+  let i = 0;
+  while(i + 1 < sched.items.length && sched.items[i+1].start <= t) i++;
+  return {i, at: Math.min(t - sched.items[i].start, sched.items[i].d - 1)};
+}
+function load(i, at){
+  cur = i; resumeAt = at;
+  const it = sched.items[i];
+  show(it);
+  $('seek').max = Math.floor(it.d); $('seek').value = at;
+  audio.src = it.file + (at > 1 ? '#t=' + at.toFixed(1) : '');
+  if(at > 1) audio.addEventListener('loadedmetadata', () => { if(Math.abs(audio.currentTime - at) > 2) audio.currentTime = at; }, {once:true});
+}
 function start(){
-  if(sched.on){
-    userPaused = false; clearTimeout(retryTimer);
-    if(!navigator.onLine){ setState('offline'); return; }
-    setState(attempt ? 'reconnecting' : 'loading');
-    startScheduled();
-    const p = audio.play();
-    if(p) p.catch(err => { if(err && err.name === 'NotAllowedError'){ userPaused = true; setState('idle'); return; } scheduleRetry(); });
-    track('play_start');
-    return;
-  }
-  if(!ok(CONFIG.STREAM_URL)) return setState('unconfigured');
-  userPaused = false;
-  clearTimeout(retryTimer);
-  if(!navigator.onLine){ setState('offline'); return; }
+  if(!sched.on && !ok(CONFIG.STREAM_URL)) return setState('unconfigured');
+  userPaused = false; clearTimeout(retryTimer);
+  if(!navigator.onLine) return setState('offline');
   setState(attempt ? 'reconnecting' : 'loading');
-  audio.src = freshSrc();          // always jump to the live edge, never replay a stale buffer
+  if(!sched.on) audio.src = CONFIG.STREAM_URL + (CONFIG.STREAM_URL.includes('?') ? '&' : '?') + '_=' + Date.now();
+  else if(live){ const n = onAir(); load(n.i, n.at); }
+  else load(cur, resumeAt);
+  go();
+}
+function go(){
   const p = audio.play();
-  if(p) p.catch(err => {
-    if(err && err.name === 'NotAllowedError'){ userPaused = true; setState('idle'); return; } // autoplay blocked: wait for tap
-    scheduleRetry();
+  if(p) p.catch(e => {
+    if(e.name === 'AbortError') return;          // replaced by a newer choice
+    if(e.name === 'NotAllowedError'){ userPaused = true; return setState('idle'); }
+    retry();
   });
-  track('play_start');
 }
-
 function stop(){
-  userPaused = true;
-  clearTimeout(retryTimer);
-  attempt = 0;
-  audio.pause();
-  audio.removeAttribute('src'); audio.load();   // stop downloading data while paused
+  userPaused = true; attempt = 0; clearTimeout(retryTimer);
+  audio.pause(); audio.removeAttribute('src'); audio.load();   // no data used while paused
   setState('paused');
-  if(playStart){ track('listen', {sec: Math.round((Date.now()-playStart)/1000)}); playStart = 0; }
 }
-
-function scheduleRetry(){
+function retry(){
   if(userPaused) return;
   clearTimeout(retryTimer);
-  if(!navigator.onLine){ setState('offline'); return; }
+  if(!navigator.onLine) return setState('offline');
   setState('reconnecting');
-  const delay = Math.min(30000, 1000 * 2 ** attempt) + Math.random()*500;
-  attempt++;
-  track('retry', {n:attempt});
-  retryTimer = setTimeout(start, delay);
+  retryTimer = setTimeout(start, Math.min(30000, 1000 * 2 ** attempt++) + Math.random()*500);
 }
-
-playBtn.onclick = () => (state==='playing'||state==='loading'||state==='reconnecting') ? stop() : start();
-
-audio.addEventListener('playing', () => { attempt = 0; lastAdvance = Date.now(); if(!playStart) playStart = Date.now(); setState('playing'); track('connected'); });
-audio.addEventListener('waiting', () => { if(!userPaused && state!=='playing') setState('loading'); });
-audio.addEventListener('timeupdate', () => { if(audio.currentTime !== lastTime){ lastTime = audio.currentTime; lastAdvance = Date.now(); } });
-['error','ended','stalled'].forEach(ev => audio.addEventListener(ev, () => {
-  if(userPaused || !audio.getAttribute('src')) return;
-  if(ev==='stalled' && state==='playing') return; // let the watchdog decide
-  if(ev==='ended' && sched.on){ attempt = 0; start(); return; } // next item on the schedule
-  track('failure', {ev}); scheduleRetry();
-}));
-// Pause from lock screen / headphones / phone call: respect it
-audio.addEventListener('pause', () => {
+playBtn.onclick = () => ['playing','loading','reconnecting'].includes(state) ? stop() : start();
+audio.addEventListener('playing', () => { attempt = 0; lastAdvance = Date.now(); setState('playing'); });
+audio.addEventListener('waiting', () => { if(!userPaused) lastAdvance = Date.now(); });
+audio.addEventListener('timeupdate', () => {
+  if(userPaused || audio.currentTime === lastTime) return;
+  lastTime = audio.currentTime; lastAdvance = Date.now();
+  if(sched.on && audio.currentTime > 0){ resumeAt = audio.currentTime; if(!live && !dragging) $('seek').value = resumeAt; }
+});
+audio.addEventListener('ended', () => {          // straight on to the next one, also with the phone locked
+  if(userPaused) return;
+  if(!sched.on) return retry();
+  let i = (cur + 1) % sched.items.length;
+  if(!live) while(!sched.items[i].no) i = (i + 1) % sched.items.length;    // a chosen episode is followed by the next episode
+  load(i, 0); go();
+});
+audio.addEventListener('error', () => { if(!userPaused && audio.getAttribute('src')) retry(); });
+audio.addEventListener('pause', () => {          // paused from the lock screen, headphones or by a call
   if(!userPaused && audio.getAttribute('src') && !audio.ended && state==='playing'){ userPaused = true; setState('paused'); }
 });
-// Watchdog: if the stream silently freezes for 15s, reconnect
-setInterval(() => { if(!userPaused && state==='playing' && Date.now()-lastAdvance > 15000) scheduleRetry(); }, 5000);
-window.addEventListener('online', () => { if(!userPaused){ attempt = 0; start(); } });
-window.addEventListener('offline', () => { if(!userPaused) setState('offline'); });
-window.addEventListener('pagehide', () => { if(playStart) track('listen', {sec: Math.round((Date.now()-playStart)/1000)}); });
+setInterval(() => { if(!userPaused && state==='playing' && Date.now()-lastAdvance > 15000) retry(); }, 5000);
+addEventListener('online', () => { if(!userPaused){ attempt = 0; start(); } });
+addEventListener('offline', () => { if(!userPaused && audio.readyState < 3) setState('offline'); });
+let dragging = false;
+$('seek').oninput = () => dragging = true;
+$('seek').onchange = () => { dragging = false; resumeAt = +$('seek').value; if(!userPaused) audio.currentTime = resumeAt; };
+if('mediaSession' in navigator){ navigator.mediaSession.setActionHandler('play', start); navigator.mediaSession.setActionHandler('pause', stop); }
 
-/* ---------- Media Session (lock screen / notification controls) ---------- */
-function updateMediaSession(){
-  if(!('mediaSession' in navigator)) return;
-  const icon = new URL('icon-512.png', location.href).href;
-  navigator.mediaSession.metadata = new MediaMetadata({
-    title: meta.title || STATION,
-    artist: meta.title ? (meta.artist || STATION) : T[lang].tagline,
-    album: STATION + ' · LIVE',
-    artwork: [meta.art ? {src: meta.art} : {src: icon, sizes: '512x512', type: 'image/png'}]
-  });
-}
-if('mediaSession' in navigator){
-  navigator.mediaSession.setActionHandler('play', start);
-  navigator.mediaSession.setActionHandler('pause', stop);
-  try{ navigator.mediaSession.setActionHandler('stop', stop); }catch(_){}
-  ['seekbackward','seekforward','seekto','previoustrack','nexttrack'].forEach(a => { try{ navigator.mediaSession.setActionHandler(a, null); }catch(_){} });
-}
-
-/* ---------- Now playing (AzuraCast API) ---------- */
-function renderMeta(){
-  $('title').textContent = meta.title || (lang==='hi' ? 'मधुर भजन' : 'Devotional bhajans');
-  $('artist').textContent = meta.title ? (meta.artist || '') : '';
-  updateMediaSession();
-}
-async function pollNowPlaying(){
-  if(sched.on){ if(userPaused) showOnAir(); }
-  else if(ok(CONFIG.NOWPLAYING_URL)){
-    try{
-      const r = await fetch(CONFIG.NOWPLAYING_URL, {cache:'no-store'});
-      let d = await r.json();
-      if(Array.isArray(d)) d = d[0];
-      const song = d && d.now_playing && d.now_playing.song;
-      if(song){
-        const next = {title: song.title || song.text || '', artist: song.artist || '', art: song.art || ''};
-        if(next.title !== meta.title || next.artist !== meta.artist){ meta = next; renderMeta(); }
-      }
-    }catch(_){ /* metadata is optional; never affect playback */ }
+/* ---------- episode list ---------- */
+$('eps').onclick = () => {
+  const box = $('rows'), eps = sched.items.map((it, i) => [it, i]).filter(([it]) => it.no);
+  $('lh').textContent = eps[0][0].kand + ' · ' + eps.length + (lang==='hi' ? ' कड़ियाँ' : ' episodes');
+  box.textContent = '';
+  for(const [it, i] of eps){
+    const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
+    b.className = 'ep' + (it.title === meta.title ? ' on' : '');
+    n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(it.d/60) + ' ' + T[lang].min;
+    b.append(n, t, m);
+    b.onclick = () => { $('list').close(); live = false; attempt = 0; cur = i; resumeAt = 0; start(); };
+    box.append(b);
   }
-  $('program').textContent = programName();
-  setTimeout(pollNowPlaying, document.hidden ? 30000 : 15000);
+  $('list').showModal();
+  const on = box.querySelector('.on'); if(on) on.scrollIntoView({block:'center'});
+};
+$('golive').onclick = () => { live = true; attempt = 0; start(); };
+$('more').onclick = () => $('info').showModal();
+document.querySelectorAll('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if(e.target === d) d.close(); }); });
+
+/* ---------- now playing ---------- */
+async function poll(){
+  daylight();
+  if(sched.on){ if(userPaused && live) show(sched.items[onAir().i]); }
+  else if(ok(CONFIG.NOWPLAYING_URL)) try{
+    let d = await (await fetch(CONFIG.NOWPLAYING_URL, {cache:'no-store'})).json();
+    if(Array.isArray(d)) d = d[0];
+    const s = d.now_playing.song; show({title: s.title || s.text || '', sub: s.artist || ''});
+  }catch(_){}
+  setTimeout(poll, document.hidden ? 30000 : 15000);
 }
 
-/* ---------- In-app browser hint (WhatsApp / Instagram / Facebook) ---------- */
-const UA = navigator.userAgent;
-const inApp = /WhatsApp|FBAN|FBAV|Instagram|Line\//i.test(UA);
+/* ---------- opened inside WhatsApp, Instagram or Facebook ---------- */
 function renderInApp(){
-  const b = $('inapp');
-  if(!inApp){ b.hidden = true; return; }
-  b.hidden = false;
+  const ua = navigator.userAgent, b = $('inapp');
+  b.hidden = !/WhatsApp|FBAN|FBAV|Instagram|Line\//i.test(ua);
+  if(b.hidden) return;
   b.textContent = T[lang].inapp + ' ';
-  if(/Android/i.test(UA)){
+  if(/Android/i.test(ua)){
     const a = document.createElement('a');
     a.href = 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end';
-    a.textContent = T[lang].openChrome;
-    b.appendChild(a);
+    a.textContent = T[lang].openChrome; b.append(a);
   }
 }
+let prompt = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; $('install').hidden = false; });
+$('install').onclick = async () => { if(!prompt) return; prompt.prompt(); await prompt.userChoice; prompt = null; $('install').hidden = true; };
 
-/* ---------- Add to home screen ---------- */
-let deferredPrompt = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; $('install').hidden = false; });
-$('install').onclick = async () => { if(!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; $('install').hidden = true; };
-
-/* ---------- Direct link fallback ---------- */
-$('direct').onclick = e => { if(sched.on){ e.preventDefault(); return; } if(!ok(CONFIG.STREAM_URL)){ e.preventDefault(); setState('unconfigured'); } };
-if(ok(CONFIG.STREAM_URL)) $('direct').href = CONFIG.STREAM_URL;
-
-/* ---------- boot ---------- */
-applyLang();
-setState(ok(CONFIG.STREAM_URL) || CONFIG.SCHEDULE_URL ? 'idle' : 'unconfigured');
+/* ---------- start ---------- */
+daylight(); applyLang();
 (async () => {
-  if(CONFIG.SCHEDULE_URL){
-    try{
-      const d = await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json();
-      Object.assign(sched, {on:true, epoch:d.epoch, items:d.items, total:d.total, file:d.file});
-      $('direct').hidden = true;
-      setState('idle');
-    }catch(_){ setState('unconfigured'); }
-  }
-  pollNowPlaying();
+  if(CONFIG.SCHEDULE_URL) try{
+    Object.assign(sched, await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json(), {on:true});
+  }catch(_){}
+  setState(sched.on || ok(CONFIG.STREAM_URL) ? 'idle' : 'unconfigured');
+  poll();
 })();
 if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>

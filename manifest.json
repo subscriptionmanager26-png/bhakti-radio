@@ -1,12 +1,12 @@
 {
   "name": "भक्ति रेडियो · Bhakti Radio",
   "short_name": "भक्ति रेडियो",
-  "description": "24 घंटे मधुर भजन — Free 24/7 Hindi devotional radio",
+  "description": "वाल्मीकि रामायण का पाठ, 24 घंटे — Free 24/7 Hindi devotional radio",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FFF8EC",
-  "theme_color": "#E8730C",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F47B20",
   "lang": "hi",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
