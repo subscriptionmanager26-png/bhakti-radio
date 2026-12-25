@@ -2,11 +2,12 @@
 <html lang="hi">
 <head>
 <meta charset="utf-8">
+<script>if(location.hostname.endsWith('github.io')) location.replace('https://puraanic.com/' + location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>भक्ति रेडियो · Bhakti Radio</title>
-<meta name="description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ के साथ। Free 24/7 Hindi devotional radio.">
-<meta name="theme-color" content="#F47B20">
-<meta property="og:title" content="भक्ति रेडियो · हर पल, प्रभु के साथ">
+<title>Puraanic · संपूर्ण रामायण पाठ</title>
+<meta name="description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ और चलते शब्दों के साथ। Free 24/7 Ramayan radio with live captions.">
+<meta name="theme-color" content="#7A2414">
+<meta property="og:title" content="Puraanic · संपूर्ण रामायण पाठ">
 <meta property="og:description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ के साथ। बिल्कुल मुफ्त।">
 <meta property="og:image" content="https://puraanic.com/icon-512.png">
 <meta property="og:url" content="https://puraanic.com/">
@@ -16,169 +17,319 @@
 <link rel="apple-touch-icon" href="icon-512.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Mukta:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--sky1:#F47B20;--sky2:#FFD36B;--sun:#FFF0B8;--far:#F0A04B;--far2:#F6B566;--near:#8E2418;--near2:#C2452A;--door:#FFC94D;--flag:#D9281C;
---s0:#B23A22;--s1:#C9502E;--s2:#DD6A3A;--riv1:#F49A3C;--riv2:#C64A1F;--riv3:#A83A17;--glint:#FFE28A;
---bg:#fff;--ink:#3B0D0C;--soft:#7A4A40;--line:#EAD9D2;--go:#C3281B;--goink:#fff;color-scheme:light}
-:root.night{--sky1:#04191F;--sky2:#1E5A63;--sun:#F3EBCF;--far:#184A53;--far2:#205A64;--near:#062329;--near2:#0E363E;--door:#FFB84A;--flag:#D9482C;
---s0:#0B2C33;--s1:#0F363E;--s2:#14424B;--riv1:#1B525B;--riv2:#07252B;--riv3:#041A1F;--glint:#9CC4BE;
---bg:#04191F;--ink:#F6EEDC;--soft:#A9C1BD;--line:#1D444B;--go:#F2A33A;--goink:#2A1204;color-scheme:dark}
+:root{--c1:#B9471F;--c2:#7A2414;--c3:#34100E;--hot:#FFD666;--faint:#ffffff2b;color-scheme:dark}
+[data-k="1"]{--c1:#C8551F;--c2:#80270F;--c3:#360F0C}
+[data-k="2"]{--c1:#A24A78;--c2:#3B3168;--c3:#10142F}
+[data-k="3"]{--c1:#4C8557;--c2:#17483F;--c3:#07211D}
 *{box-sizing:border-box;margin:0;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow:hidden}
-button,a.b{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:3px solid var(--go);outline-offset:3px}
-main{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
-.pic{position:relative;overflow:hidden}
-.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.flame{transform-origin:0 -10px}
-.playing .flame{animation:f 2.4s ease-in-out infinite}
-@keyframes f{25%{transform:scale(.96,1.06) rotate(-1.5deg)}60%{transform:scale(1.03,.97) rotate(1.5deg)}}
-h1{position:absolute;top:calc(14px + env(safe-area-inset-top));left:20px;font:700 26px/1.2 "Baloo 2",Mukta,"Noto Sans Devanagari",sans-serif;color:var(--top,#3B0D0C)}
-.night h1{--top:#F6EEDC}
-.more{position:absolute;top:calc(8px + env(safe-area-inset-top));right:10px;width:44px;height:44px;display:grid;place-items:center;color:#3B0D0C}
-.night .more{color:#F6EEDC}
-.now{padding:22px 20px calc(14px + env(safe-area-inset-bottom));display:grid;justify-items:center;text-align:center}
-.sub{color:var(--soft);font-size:16px}
-h2{font:700 30px/1.2 "Baloo 2",Mukta,"Noto Sans Devanagari",sans-serif;text-wrap:balance;margin:2px 0 16px;min-height:36px}
-#play{width:88px;height:88px;border-radius:50%;background:var(--go);color:var(--goink);display:grid;place-items:center}
-#play:active{transform:scale(.96)}#play[disabled]{opacity:.4}
-#play svg{width:42px;height:42px}
-#status{min-height:26px;margin-top:10px;color:var(--soft)}
-#status.err{color:var(--go);font-weight:600}
-#seek{width:min(100%,420px);height:32px;accent-color:var(--go)}
-.two{display:flex;gap:4px;width:100%;max-width:420px;margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
-.two .b{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
-.two svg,.more svg,.x svg{width:22px;height:22px;flex:none}
-dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,560px);max-width:none;height:min(86%,760px);max-height:none;background:var(--bg);color:var(--ink);border-radius:18px 18px 0 0}
+body{background:var(--c3);color:#fff;font:500 16px/1.45 "Anek Devanagari","Noto Sans Devanagari","Kohinoor Devanagari",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+.bg{position:fixed;inset:0;background:radial-gradient(90% 70% at 12% 8%,var(--c1),transparent 70%),radial-gradient(80% 80% at 95% 35%,var(--c2),transparent 75%),linear-gradient(var(--c2),var(--c3) 85%);z-index:-1}
+button,a{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
+svg{display:block}svg:not([fill]){fill:currentColor}
+dialog:focus{outline:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+.app{height:100%;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr);padding:calc(10px + env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:10px;min-height:44px}
+h1{font-size:22px;font-weight:800;letter-spacing:-.01em;margin-right:auto}
+.pill{display:flex;align-items:center;gap:7px;height:32px;padding:0 13px;border-radius:16px;background:var(--faint);font-size:14px;font-weight:700}
+.pill i{width:8px;height:8px;border-radius:50%;background:#fff}
+.live .pill i{background:#FF5145}
+.ic{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;flex:none}
+.ic svg{width:24px;height:24px}
+#inapp{font-size:14px;opacity:.74;padding:4px 0 8px}#inapp a{color:var(--hot);font-weight:700}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;padding:6px 0 4px}
+#art{width:64px;aspect-ratio:1;border-radius:10px;object-fit:cover;box-shadow:0 8px 24px #0005;background:#0003}
+h2{font-size:21px;font-weight:700;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sub{opacity:.74;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* cover view: no captions showing */
+.cover .app{grid-template-rows:auto minmax(0,1fr) auto auto}
+.cover .top{grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:20px;justify-items:center;align-items:center;padding:10px 0 0}
+.cover .art{height:100%;width:100%;display:grid;place-items:center;container-type:size}
+.cover #art{width:min(100cqw,100cqh,440px);border-radius:14px;box-shadow:0 22px 60px #0007;transition:transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.cover:not(.playing) #art{transform:scale(.88)}
+.cover .meta{width:100%}
+.cover h2{font-size:26px;white-space:normal;text-wrap:balance}
+.cover #sub{font-size:17px}
+.cover #lyr{display:none}
+/* captions */
+#lyr{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;-webkit-mask:linear-gradient(transparent,#000 12%,#000 78%,transparent);mask:linear-gradient(transparent,#000 12%,#000 78%,transparent);margin:0 -8px}
+#lyr::-webkit-scrollbar{display:none}
+#lyr:before,#lyr:after{content:"";display:block;height:34%}#lyr:after{height:60%}
+.u{opacity:.36;display:block;width:100%;text-align:left;padding:9px 8px;border-radius:12px;font-size:20px;font-weight:600;line-height:1.5;transition:opacity .3s}
+.u.s{font-weight:700;font-size:var(--fs,22px)}
+.u small{display:none;font-size:14px;font-weight:600;opacity:.74;line-height:1.6}
+.u.on{opacity:1;font-size:22px}.u.s.on{font-size:var(--fs,22px)}.u.on small{display:block}
+.u p{text-wrap:pretty}
+.u b{font-weight:inherit}
+.u.on b{opacity:.5}
+.u.on b.d,.u.on b.n{opacity:1}
+.u.on b.n{color:var(--hot)}
+/* controls */
+.bar{padding-top:10px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:none;cursor:pointer;display:block;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#fff var(--p,0%),#ffffff40 var(--p,0%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#fff var(--p,0%),#ffffff40 var(--p,0%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-4px;border-radius:50%;background:#fff}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:#fff}
+.time{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.74;font-variant-numeric:tabular-nums;margin-top:-3px}
+#status.err{color:var(--hot)}
+.keys{display:flex;align-items:center;justify-content:center;gap:34px;padding:8px 0 6px}
+.keys .ic{width:56px;height:56px}.keys .ic svg{width:36px;height:36px}
+#play{width:76px;height:76px;background:#fff;color:var(--c2)}#play svg{width:42px;height:42px}
+.keys button:active{transform:scale(.92)}button[disabled]{opacity:.4}
+.tools{display:flex;justify-content:space-around;max-width:420px;margin:auto}
+.tools .ic{width:auto;min-width:72px;height:48px;font-size:13px;font-weight:600;opacity:.74;align-content:center;gap:2px;border-radius:12px}
+.tools .ic[aria-pressed=true]{color:var(--hot)}
+.tools .ic[disabled]{color:inherit;opacity:.35}
+.vol{display:none}
+/* sheets */
+dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,640px);max-width:none;height:min(90%,860px);max-height:none;background:#1B1413;color:#fff;border-radius:18px 18px 0 0}
+[data-k="2"] dialog{background:#15162A}[data-k="3"] dialog{background:#0E1F1B}
 dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 dialog::backdrop{background:#0009}
-#info{height:fit-content;max-height:86%}
+#info{height:fit-content;max-height:88%}
 .head{display:flex;align-items:center;justify-content:space-between;padding:10px 8px 6px 20px}
-.head h3{font:700 22px/1.3 "Baloo 2",Mukta,sans-serif}
-.x{width:44px;height:44px;display:grid;place-items:center}
+.head h3{font-size:22px;font-weight:800}
 .body{overflow-y:auto;overscroll-behavior:contain;padding:0 20px calc(24px + env(safe-area-inset-bottom))}
-.body p{margin:0 0 14px;color:var(--soft)}
-.body h4{font-size:17px;padding:14px 0 6px;color:var(--soft)}
-.ep{width:100%;display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:baseline;text-align:left;min-height:52px;padding:12px 0;border-bottom:1px solid var(--line)}
-.ep span{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
-.ep.on b,.ep.on span{color:var(--go)}
-.ep b{font-weight:600}
-.row{width:100%;padding:0;min-height:52px;text-align:left;font-weight:600;border-bottom:1px solid var(--line);margin-bottom:14px}
-#inapp{font-size:15px;color:var(--soft);margin-bottom:12px;max-width:420px}#inapp a{color:var(--go);font-weight:700}
-@media(min-width:820px){main{grid-template:minmax(0,1fr)/minmax(0,1.25fr) minmax(380px,1fr)}.now{align-content:center;padding:40px}h2{font-size:42px;margin-bottom:26px}h1{font-size:32px;left:28px;top:22px}#play{width:104px;height:104px}.two{margin-top:26px}dialog{margin:auto;border-radius:18px}}
-@media(max-height:560px) and (max-width:819px){h2{font-size:24px;margin-bottom:8px}#play{width:68px;height:68px}.now{padding-top:12px}}
-@media(prefers-reduced-motion:reduce){.playing .flame{animation:none}}
+.body p{margin:0 0 14px;opacity:.74}
+.row{width:100%;min-height:52px;text-align:left;font-weight:600;border-bottom:1px solid #ffffff1f;margin-bottom:14px}
+.kands{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}
+.kands button{width:112px;flex:none;text-align:left;font-size:15px;font-weight:700;line-height:1.3;opacity:.62}
+.kands [aria-pressed=true]{opacity:1}
+.kands img{width:112px;height:112px;border-radius:10px;display:block;margin-bottom:6px}
+.kands [aria-pressed=true] img{box-shadow:0 0 0 3px #fff}
+.kands small{display:block;font-weight:500;font-size:13px;opacity:.74}
+#find{width:100%;height:44px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font:inherit;padding:0 14px;margin-bottom:6px}
+#find::placeholder{color:#ffffff99}
+.ep{width:100%;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;min-height:54px;border-bottom:1px solid #ffffff17}
+.ep span{opacity:.74;font-size:14px;font-variant-numeric:tabular-nums}
+.ep b{font-weight:600;font-size:17px}
+.ep.on b,.ep.on span{color:var(--hot)}
+@media(min-width:900px){
+.app{padding:18px 48px 28px;grid-template:auto minmax(0,1fr) auto/minmax(320px,430px) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);max-width:1500px;margin:auto}
+header{grid-column:1/-1}h1{font-size:26px}
+.app .top,.cover .top{grid-column:1;grid-row:2;grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:22px;justify-items:start;align-items:end;padding:12px 0 0}
+.art{height:100%;width:100%;display:grid;place-items:end start;container-type:size}
+.app #art,.cover #art{width:min(100cqw,100cqh);border-radius:16px;box-shadow:0 26px 70px #0008}
+.meta{width:100%}.app h2{font-size:28px;white-space:normal}.app #sub{font-size:18px}
+.bar{grid-column:1;grid-row:3}.tools{max-width:none}
+#lyr{grid-column:2;grid-row:2/4;margin:0}
+.u{font-size:28px;padding:14px 16px}.u.on{font-size:32px}.u.s,.u.s.on{font-size:var(--fs,36px)}.u small{font-size:16px}
+.u:hover{background:#ffffff14}
+.cover .app{grid-template:auto minmax(0,1fr) auto/minmax(0,430px);justify-content:center}
+.vol{display:flex;align-items:center;gap:12px;opacity:.74;padding:2px 0 8px}.vol svg{width:20px;height:20px;flex:none}
+dialog{margin:auto;border-radius:18px}}
+@media(min-width:900px) and (max-height:720px){.keys{padding:2px 0}#play{width:64px;height:64px}.app h2{font-size:23px}}
+@media(max-height:620px) and (max-width:899px){.keys{padding:2px 0}#play{width:60px;height:60px}.tools .ic span{display:none}.tools .ic{height:40px}#art{width:48px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main id="app">
-<div class="pic"><svg class="scene" viewBox="0 0 800 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
-<linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--riv1)"/><stop offset="1" stop-color="var(--riv2)"/></linearGradient></defs>
-<rect y="-600" width="800" height="1060" fill="url(#sky)"/><circle cx="400" cy="262" r="176" fill="var(--sun)"/>
-<path fill="var(--far)" d="M25 430C25 348 52 307 61 295H79C88 307 115 348 115 430Z"/><path fill="var(--far2)" d="M81 430C81 355 75 310 73 295H79C88 307 115 348 115 430Z"/><ellipse cx="70" cy="293" rx="14" ry="3.3" fill="var(--far2)"/><path fill="var(--far)" d="M64.6 290Q70 282 70 276Q70 282 75.4 290Z"/><path fill="var(--far)" d="M115 430C115 372 136 344 143 336H157C164 344 185 372 185 430Z"/><path fill="var(--far2)" d="M158 430C158 378 154 346 152 336H157C164 344 185 372 185 430Z"/><ellipse cx="150" cy="334" rx="10" ry="2.3" fill="var(--far2)"/><path fill="var(--far)" d="M145.8 332Q150 326 150 322Q150 326 154.2 332Z"/><path fill="var(--far)" d="M615 430C615 358 639 323 647 313H663C671 323 695 358 695 430Z"/><path fill="var(--far2)" d="M665 430C665 365 660 326 657 313H663C671 323 695 358 695 430Z"/><ellipse cx="655" cy="311" rx="12" ry="2.9" fill="var(--far2)"/><path fill="var(--far)" d="M650.2 309Q655 301 655 296Q655 301 659.8 309Z"/><path fill="var(--far)" d="M687 430C687 336 716 291 725 277H745C754 291 783 336 783 430Z"/><path fill="var(--far2)" d="M747 430C747 345 741 294 738 277H745C754 291 783 336 783 430Z"/><ellipse cx="735" cy="274" rx="14" ry="3.7" fill="var(--far2)"/><path fill="var(--far)" d="M729.2 272Q735 262 735 255Q735 262 740.8 272Z"/><path fill="var(--far)" d="M0 428H800V480H0Z"/>
-<path fill="var(--near)" d="M248 440C248 358 273 317 282 305H298C307 317 332 358 332 440Z"/><path fill="var(--near2)" d="M300 440C300 365 295 320 293 305H298C307 317 332 358 332 440Z"/><ellipse cx="290" cy="303" rx="13" ry="3.3" fill="var(--near2)"/><path fill="var(--near)" d="M285.0 300Q290 292 290 286Q290 292 295.0 300Z"/><path fill="var(--near)" d="M468 440C468 358 493 317 502 305H518C527 317 552 358 552 440Z"/><path fill="var(--near2)" d="M520 440C520 365 515 320 513 305H518C527 317 552 358 552 440Z"/><ellipse cx="510" cy="303" rx="13" ry="3.3" fill="var(--near2)"/><path fill="var(--near)" d="M505.0 300Q510 292 510 286Q510 292 515.0 300Z"/><path fill="var(--near)" d="M334 440C334 293 374 220 387 199H413C426 220 466 293 466 440Z"/><path fill="var(--near2)" d="M416 440C416 306 408 226 404 199H413C426 220 466 293 466 440Z"/><ellipse cx="400" cy="195" rx="20" ry="5.9" fill="var(--near2)"/><path fill="var(--near)" d="M392.1 191Q400 175 400 164Q400 175 407.9 191Z"/><path stroke="var(--near)" stroke-width="3" d="M400 170V118"/><path fill="var(--flag)" d="M400 118L444 130L400 146Z"/><path fill="var(--near)" d="M196 440V392H604V440Z"/><path fill="var(--near2)" d="M196 392H604V400H196Z"/><path fill="var(--door)" d="M215 440V418Q228 398 241 418V440Z"/><path fill="var(--door)" d="M277 440V418Q290 398 303 418V440Z"/><path fill="var(--door)" d="M332 440V418Q345 398 358 418V440Z"/><path fill="var(--door)" d="M442 440V418Q455 398 468 418V440Z"/><path fill="var(--door)" d="M497 440V418Q510 398 523 418V440Z"/><path fill="var(--door)" d="M559 440V418Q572 398 585 418V440Z"/><path fill="var(--door)" d="M374 440V404Q400 366 426 404V440Z"/><path fill="var(--s0)" d="M170 440H630V453H170Z"/><path fill="var(--s1)" d="M136 453H664V466H136Z"/><path fill="var(--s2)" d="M102 466H698V479H102Z"/>
-<rect y="479" width="800" height="290" fill="url(#riv)"/><g fill="var(--glint)"><rect x="305" y="494" width="190" height="5" rx="2.5"/><rect x="340" y="512" width="120" height="5" rx="2.5"/><rect x="290" y="530" width="220" height="5" rx="2.5"/><rect x="355" y="550" width="90" height="5" rx="2.5"/><rect x="315" y="570" width="170" height="5" rx="2.5"/><rect x="275" y="594" width="250" height="5" rx="2.5"/></g>
-<g transform="translate(400 640)"><ellipse cy="66" rx="190" ry="20" fill="var(--riv3)"/>
-<g class="flame"><path fill="#FFC531" d="M0-124C34-76 40-52 40-32A40 38 0 0 1-40-32C-40-52-34-76 0-124Z"/><path fill="#FFF3C4" d="M0-78C16-50 20-38 20-26A20 20 0 0 1-20-26C-20-38-16-50 0-78Z"/></g>
-<path fill="#5B1A12" d="M-8-14H8V10H-8Z"/><path fill="#A63A1E" d="M-128 0H128C128 44 72 72 0 72S-128 44-128 0Z"/><path fill="#7C2413" d="M-128 0C-128 44-72 72 0 72C-40 60-84 34-92 0Z"/><ellipse rx="128" ry="17" fill="#D9602B"/><ellipse cy="2" rx="104" ry="10" fill="#5B1A12"/></g>
-</svg>
-<h1 data-i18n="name">भक्ति रेडियो</h1>
-<button class="more" id="more" aria-label="जानकारी"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg></button>
-</div>
-<section class="now">
-<p id="inapp" hidden></p>
-<div aria-live="polite"><p class="sub" id="sub"></p><h2 id="title"></h2></div>
-<button id="play" aria-label="सुनें"><svg id="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
-<p id="status" role="status"></p>
-<input type="range" id="seek" min="0" step="1" value="0" hidden aria-label="कड़ी में आगे-पीछे जाएँ">
-<div class="two">
-<button class="b" id="eps" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-i18n="episodes">सभी कड़ियाँ</span></button>
-<button class="b" id="golive" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10"/></svg><span data-i18n="golive">लाइव सुनें</span></button>
-<a class="b" id="share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"/></svg><span data-i18n="share">शेयर करें</span></a>
-</div>
-</section>
+<div class="bg"></div>
+<main class="app" id="app">
+<header><h1>Puraanic</h1>
+<button class="pill" id="golive"><i></i><span id="livetx"></span></button>
+<button class="ic" id="more" aria-label="जानकारी"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg></button></header>
+<section class="top"><div class="art"><img id="art" src="art/1.svg" alt=""></div>
+<div class="meta" aria-live="polite"><p id="inapp" hidden></p><h2 id="title"></h2><p id="sub"></p></div></section>
+<section id="lyr" aria-label="चलते शब्द"></section>
+<section class="bar">
+<input type="range" id="seek" min="0" step="1" value="0" aria-label="कड़ी में आगे-पीछे जाएँ">
+<div class="time"><span id="t0">0:00</span><span id="status" role="status"></span><span id="t1">0:00</span></div>
+<div class="keys"><button class="ic" id="prev"><svg viewBox="0 0 24 24"><path d="M11.5 6.2v11.6c0 .8-.9 1.2-1.5.8L2 12.8a1 1 0 0 1 0-1.6l8-5.8c.6-.4 1.5 0 1.5.8zM22.5 6.2v11.6c0 .8-.9 1.2-1.5.8l-8-5.8a1 1 0 0 1 0-1.6l8-5.8c.6-.4 1.5 0 1.5.8z"/></svg></button>
+<button class="ic" id="play"><svg id="icon" viewBox="0 0 24 24"></svg></button>
+<button class="ic" id="next"><svg viewBox="0 0 24 24"><path d="M12.5 6.2v11.6c0 .8.9 1.2 1.5.8l8-5.8a1 1 0 0 0 0-1.6l-8-5.8c-.6-.4-1.5 0-1.5.8zM1.500 6.2v11.6c0 .8.9 1.2 1.500.8l8-5.8a1 1 0 0 0 0-1.6l-8-5.8c-.6-.4-1.500 0-1.500.8z"/></svg></button></div>
+<div class="vol"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/></svg><input type="range" id="vol" min="0" max="1" step=".02" value="1" aria-label="आवाज़"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z"/><path d="M15 8.500a5 5 0 0 1 0 7M17.800 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+<div class="tools">
+<button class="ic" id="cc" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M5 4h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-6l-4.300 3.600c-.5.4-1.200.1-1.200-.6V18H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm1.500 4.500v2h11v-2zm0 4v2h7v-2z"/></svg><span data-i18n="captions"></span></button>
+<button class="ic" id="eps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-i18n="episodes"></span></button>
+<a class="ic" id="share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg><span data-i18n="share"></span></a>
+</div></section>
 </main>
-<dialog id="list" aria-labelledby="lh"><div class="head"><h3 id="lh"></h3><button class="x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body" id="rows"></div></dialog>
-<dialog id="info" aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
+<dialog id="list" tabindex="-1" autofocus aria-labelledby="lh"><div class="head"><h3 id="lh" data-i18n="episodes"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body"><div class="kands" id="kands"></div><input id="find" type="search" autocomplete="off"><div id="rows"></div></div></dialog>
+<dialog id="info" tabindex="-1" autofocus aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
 <button class="row" id="lang"></button><button class="row" id="install" hidden data-i18n="install"></button>
 <p data-i18n="about"></p><p data-i18n="a2hs"></p></div></dialog>
 <audio id="audio" preload="none"></audio>
 <script>
 /* ===== CONFIG ===== */
 const CONFIG = {
-  // A streaming server, when there is one, e.g. https://YOURHOST/listen/bhakti_radio/radio.mp3
-  STREAM_URL: 'REPLACE_WITH_ACTUAL_STREAM_URL',
-  NOWPLAYING_URL: 'REPLACE_WITH_ACTUAL_API_URL',
-  // Without one: a schedule.json made by local_station/build_site.py. The clock picks the episode and the
-  // moment inside it, so every listener hears the same thing, and the programme repeats forever.
+  // A schedule.json made by local_station/build_site.py. The clock picks the episode and the moment inside it,
+  // so every listener hears the same thing, and the programme repeats forever.
   SCHEDULE_URL: 'schedule.json'
 };
 /* ================== */
-const ok = u => !!u && !u.startsWith('REPLACE'), $ = id => document.getElementById(id);
-const audio = $('audio'), playBtn = $('play');
+const $ = id => document.getElementById(id), root = document.documentElement;
+const audio = $('audio'), playBtn = $('play'), lyr = $('lyr');
 const T = {
- hi:{name:'भक्ति रेडियो',episodes:'सभी कड़ियाँ',golive:'लाइव सुनें',share:'शेयर करें',install:'होम स्क्रीन पर जोड़ें',other:'English में देखें',
-  aboutTitle:'भक्ति रेडियो के बारे में',about:'यहाँ वाल्मीकि रामायण का पाठ चौबीसों घंटे चलता है — पहले संस्कृत श्लोक, फिर उनका हिंदी अर्थ। यह बिल्कुल मुफ्त है। आवाज़ें और हिंदी अर्थ AI की सहायता से बने हैं, इसलिए उच्चारण या अर्थ में भूल हो सकती है।',
+ hi:{captions:'शब्द',episodes:'सभी कड़ियाँ',live:'लाइव',golive:'लाइव सुनें',share:'शेयर करें',install:'होम स्क्रीन पर जोड़ें',other:'English में देखें',
+  aboutTitle:'Puraanic के बारे में',about:'यहाँ वाल्मीकि रामायण का पाठ चौबीसों घंटे चलता है: पहले संस्कृत श्लोक, फिर उनका हिंदी अर्थ। यह बिल्कुल मुफ्त है। आवाज़ें और हिंदी अर्थ AI की सहायता से बने हैं, इसलिए उच्चारण या अर्थ में भूल हो सकती है।',
   a2hs:'होम स्क्रीन पर जोड़ने के लिए: Android में Chrome का ⋮ मेनू खोलें, iPhone में Safari का शेयर बटन दबाएँ।',
-  idle:'सुनने के लिए दबाएँ',loading:'जुड़ रहे हैं…',playing:'लाइव · 24 घंटे',ondemand:'कड़ी चल रही है',paused:'रुका हुआ है',reconnecting:'नेटवर्क कमज़ोर है, फिर जुड़ रहे हैं…',
-  offline:'इंटरनेट बंद है। जुड़ते ही रेडियो फिर चलेगा।',unconfigured:'रेडियो अभी नहीं खुल पाया। थोड़ी देर बाद आएँ।',play:'सुनें',pause:'रोकें',min:'मि',def:'रामायण पाठ',
+  idle:'सुनने के लिए दबाएँ',loading:'जुड़ रहे हैं…',playing:'',paused:'रुका हुआ है',reconnecting:'फिर जुड़ रहे हैं…',
+  offline:'इंटरनेट बंद है',unconfigured:'अभी नहीं खुल पाया, थोड़ी देर बाद आएँ',play:'सुनें',pause:'रोकें',prev:'पिछली कड़ी',next:'अगली कड़ी',min:'मि',count:'कड़ियाँ',def:'रामायण पाठ',find:'कड़ी का नाम या नंबर',none:'ऐसी कोई कड़ी नहीं मिली',
+  verse:'श्लोक',meaning:'अर्थ',
   inapp:'WhatsApp के अंदर रेडियो रुक सकता है। इसे Chrome या Safari में खोलें।',openChrome:'Chrome में खोलें',
-  shareText:'राधे राधे 🙏 सुनिए भक्ति रेडियो — संपूर्ण बाल काण्ड का पाठ, हर श्लोक हिंदी अर्थ के साथ। 24 घंटे, बिल्कुल मुफ्त।'},
- en:{name:'Bhakti Radio',episodes:'All episodes',golive:'Listen live',share:'Share',install:'Add to home screen',other:'हिन्दी में देखें',
-  aboutTitle:'About Bhakti Radio',about:'The Valmiki Ramayan, recited around the clock: the Sanskrit shlokas first, then their meaning in Hindi. It is completely free. The voices and the Hindi meanings were made with the help of AI, so there may be mistakes in pronunciation or meaning.',
+  shareText:'राम राम 🙏 सुनिए संपूर्ण वाल्मीकि रामायण का पाठ, हर श्लोक हिंदी अर्थ के साथ। 24 घंटे, बिल्कुल मुफ्त।'},
+ en:{captions:'Captions',episodes:'All episodes',live:'Live',golive:'Listen live',share:'Share',install:'Add to home screen',other:'हिन्दी में देखें',
+  aboutTitle:'About Puraanic',about:'The Valmiki Ramayan, recited around the clock: the Sanskrit shlokas first, then their meaning in Hindi. It is completely free. The voices and the Hindi meanings were made with the help of AI, so there may be mistakes in pronunciation or meaning.',
   a2hs:'To add it to your home screen: open the ⋮ menu in Chrome on Android, or the Share button in Safari on iPhone.',
-  idle:'Tap to listen',loading:'Connecting…',playing:'Live, 24 hours',ondemand:'Playing this episode',paused:'Paused',reconnecting:'Weak network, reconnecting…',
-  offline:'You are offline. The radio will resume when you reconnect.',unconfigured:'The radio could not open. Please try again soon.',play:'Play',pause:'Pause',min:'min',def:'Ramayan Path',
+  idle:'Tap to listen',loading:'Connecting…',playing:'',paused:'Paused',reconnecting:'Reconnecting…',
+  offline:'You are offline',unconfigured:'Could not open, please try again soon',play:'Play',pause:'Pause',prev:'Previous episode',next:'Next episode',min:'min',count:'episodes',def:'Ramayan Path',find:'Episode name or number',none:'No episode found',
+  verse:'Shloka',meaning:'Meaning',
   inapp:'The radio may stop inside WhatsApp. Open it in Chrome or Safari.',openChrome:'Open in Chrome',
-  shareText:'Radhe Radhe 🙏 Listen to Bhakti Radio: the whole Bala Kand of the Ramayan, every shloka with its meaning in Hindi. 24 hours a day, free.'}
+  shareText:'Ram Ram 🙏 Listen to the whole Valmiki Ramayan, every shloka with its meaning in Hindi. 24 hours a day, free.'}
 };
-let lang = localStorage.getItem('br_lang') || 'hi', state = 'idle';
-let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0;
-let meta = {title:'', sub:''};
+const KAND = {'बाल काण्ड':1,'अयोध्या काण्ड':2,'अरण्य काण्ड':3};
+let lang = localStorage.getItem('br_lang') || 'hi', state = 'idle', words = localStorage.getItem('pu_cc') !== '0';
+let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0, heard = false;
 const sched = {on:false, epoch:0, total:0, items:[]};
-let cur = 0, live = true, resumeAt = 0;      // item index; following the clock or a chosen episode; where a paused episode continues
+let cur = -1, live = true, resumeAt = 0;     // item index; following the clock or a chosen episode; where a paused episode continues
+const wide = matchMedia('(min-width:900px)');
+const clock = s => { s = Math.max(0, Math.round(s)); return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); };
 
 /* ---------- look ---------- */
-function daylight(){
-  const h = +new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Kolkata'}).format(new Date());
-  const night = h < 5 || h >= 19;
-  document.documentElement.classList.toggle('night', night);
-  document.querySelector('meta[name=theme-color]').content = night ? '#04191F' : '#F47B20';
-}
 function applyLang(){
   const d = T[lang];
-  document.documentElement.lang = lang;
+  root.lang = lang;
   document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = d[e.dataset.i18n]);
-  $('lang').textContent = d.other;
-  $('share').href = 'https://wa.me/?text=' + encodeURIComponent(d.shareText + '\n' + location.href.split('#')[0]);
-  setState(state); renderMeta(); renderInApp();
+  $('lang').textContent = d.other; $('find').placeholder = d.find; $('find').setAttribute('aria-label', d.find);
+  $('prev').setAttribute('aria-label', d.prev); $('next').setAttribute('aria-label', d.next);
+  $('share').href = 'https://wa.me/?text=' + encodeURIComponent(d.shareText + '\nhttps://puraanic.com');
+  setState(state); renderMeta(); renderInApp(); drawCaptions();
 }
 $('lang').onclick = () => { lang = lang === 'hi' ? 'en' : 'hi'; localStorage.setItem('br_lang', lang); applyLang(); };
-const ICON = {play:'<path d="M8 5v14l11-7z"/>',pause:'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>',
-  load:'<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="36 14"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/></circle>'};
+const ICON = {play:'<path d="M7 4.800v14.400c0 .9 1 1.500 1.800 1l11.400-7.200c.7-.5.7-1.500 0-2L8.800 3.800C8 3.300 7 3.900 7 4.800z"/>',pause:'<rect x="5.500" y="4" width="4.600" height="16" rx="1.400"/><rect x="13.900" y="4" width="4.600" height="16" rx="1.400"/>',
+  load:'<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-dasharray="34 16"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/></circle>'};
 function setState(s){
   state = s;
   const d = T[lang], busy = s==='loading' || s==='reconnecting';
-  $('status').textContent = s==='playing' && !live ? d.ondemand : d[s];
+  $('status').textContent = d[s];
   $('status').className = s==='unconfigured' || s==='offline' ? 'err' : '';
   $('icon').innerHTML = s==='playing' ? ICON.pause : busy ? ICON.load : ICON.play;
   playBtn.setAttribute('aria-label', s==='playing' || busy ? d.pause : d.play);
   playBtn.disabled = s==='unconfigured';
-  $('app').classList.toggle('playing', s==='playing');
-  $('golive').hidden = live; $('eps').hidden = !sched.on; $('seek').hidden = live;
+  if(s==='playing') heard = true;
+  root.classList.toggle('playing', s==='playing'); root.classList.toggle('live', live);
+  $('livetx').textContent = live ? d.live : d.golive;
+  for(const id of ['eps','prev','next','seek']) $(id).disabled = !sched.on;
   if('mediaSession' in navigator) navigator.mediaSession.playbackState = s==='playing' ? 'playing' : 'paused';
+  layout();
+}
+function layout(){                               // the cover fills the phone until there are words to show
+  root.classList.toggle('cover', !(words && caps && (heard || wide.matches)));
+  $('cc').setAttribute('aria-pressed', words); $('cc').disabled = !!(sched.items[cur] && !sched.items[cur].cap);
 }
 function renderMeta(){
-  $('title').textContent = meta.title || T[lang].name;
-  $('sub').textContent = meta.sub || T[lang].def;
-  if('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: meta.title || T[lang].name, artist: meta.sub || T[lang].def,
-    album: T[lang].name, artwork: [{src: new URL('icon-512.png', location.href).href, sizes:'512x512', type:'image/png'}]});
+  const it = sched.items[cur] || {}, d = T[lang], k = KAND[it.kand] || (it.title ? 0 : 1);
+  $('title').textContent = it.title || d.def; $('sub').textContent = it.sub || 'Puraanic';
+  root.dataset.k = k; const src = 'art/' + k + '.svg';
+  if($('art').getAttribute('src') !== src) $('art').src = src;
+  document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--c2').trim();
+  document.title = it.title ? it.title + ' · Puraanic' : 'Puraanic · संपूर्ण रामायण पाठ';
+  if('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: it.title || d.def, artist: it.sub || 'Puraanic',
+    album: 'Puraanic', artwork: [{src: new URL('art/' + k + '.png', location.href).href, sizes:'512x512', type:'image/png'}]});
 }
-function show(it){ if(it && (it.title !== meta.title || it.sub !== meta.sub)){ meta = {title:it.title, sub:it.sub}; renderMeta(); } }
+function show(i){ if(i !== cur){ cur = i; renderMeta(); loadCaptions(i); } }
+let dragging = false;
+function position(at){
+  const it = sched.items[cur]; if(!it || dragging) return;
+  $('seek').max = Math.floor(it.d); $('seek').value = at; paint(at, it.d);
+}
+function paint(at, d){ $('seek').style.setProperty('--p', at/d*100 + '%'); $('t0').textContent = clock(at); $('t1').textContent = '-' + clock(d - at); }
+
+/* ---------- captions ---------- */
+let caps = null, units = [], uon = -1, won = -1, handsOff = 0;
+const store = new Map();
+const capURL = it => 'captions/' + it.file.match(/([^/]+)\.mp3$/)[1] + '.json';
+function getCaps(i){
+  const it = sched.items[i];
+  if(!it || !it.cap) return Promise.resolve(null);
+  if(!store.has(i)) store.set(i, fetch(capURL(it)).then(r => r.ok ? r.json() : null).catch(() => { store.delete(i); return null; }));
+  return store.get(i);
+}
+async function loadCaptions(i){
+  caps = null; units = []; lyr.textContent = ''; layout();
+  const c = await getCaps(i);
+  if(i !== cur) return;
+  caps = c; drawCaptions(); layout(); fit(); follow(true);
+}
+// A shloka is one unit of two lines. A meaning is cut at its pauses into pieces that also fill about two lines.
+function drawCaptions(){
+  lyr.textContent = ''; units = []; uon = won = -1;
+  if(!caps) return;
+  const max = wide.matches ? 96 : 58, frag = document.createDocumentFragment();
+  const add = (kind, label, lines) => {
+    const u = document.createElement('button'), s = document.createElement('small'), spans = [];
+    u.className = 'u ' + kind; s.textContent = label; u.append(s);
+    for(const l of lines){
+      const p = document.createElement('p');
+      for(const [w, a, b] of l){ const e = document.createElement('b'); e.textContent = w; p.append(e, ' '); if(a !== null) spans.push({e, a: a/100, b: b/100}); }
+      u.append(p);
+    }
+    const unit = {e:u, spans, a: spans[0].a, b: spans[spans.length-1].b};
+    u.onclick = () => jump(unit.a - .15);
+    units.push(unit); frag.append(u);
+  };
+  for(const [kind, ref, lines] of caps.c){
+    const timed = lines.map(([text, at]) => {
+      const out = []; let n = 0;
+      for(const w of text.split(' ')) if(/[\u0904-\u0939\u0958-\u0961]/.test(w) && n + 1 < at.length){ out.push([w, at[n], at[n+1]]); n++; } else if(out.length) out[out.length-1][0] += (kind==='s' ? '\u00A0' : ' ') + w;
+      return out;
+    }).filter(l => l.length);
+    if(kind === 's'){
+      const [, sarga, n] = ref.split('-');
+      for(let i = 0; i < timed.length; i += 2) add('s', T[lang].verse + ' ' + sarga + '.' + n, timed.slice(i, i + 2));
+    }else for(const l of timed){
+      const phrases = [[]], size = ws => ws.reduce((s, w) => s + w[0].length + 1, 0);
+      for(const w of l){ phrases[phrases.length-1].push(w); if(/[,…।?!]["”]?$/.test(w[0])) phrases.push([]); }
+      const each = size(l) / Math.ceil(size(l) / max);     // even pieces, so none is left with a word or two
+      let part = [], done = 0, cut = 1;
+      for(const ph of phrases.filter(p => p.length)){
+        const mid = done + size(ph) / 2;
+        if(part.length && mid > cut * each){ add('m', T[lang].meaning, [part]); part = []; while(mid > cut * each) cut++; }
+        part.push(...ph); done += size(ph);
+      }
+      if(part.length) add('m', T[lang].meaning, [part]);
+    }
+  }
+  lyr.append(frag);
+}
+let probe = null;
+function fit(){                                  // the largest size at which a half-verse stays on one line
+  if(!lyr.clientWidth) return;
+  const top = wide.matches ? 38 : 25, low = wide.matches ? 24 : 17, room = lyr.clientWidth - (wide.matches ? 34 : 18);
+  probe = probe || document.createElement('canvas').getContext('2d');
+  probe.font = '700 100px "Anek Devanagari","Noto Sans Devanagari","Kohinoor Devanagari",sans-serif';
+  const w = [...lyr.querySelectorAll('.s p')].map(p => probe.measureText(p.textContent.trim()).width / 100).sort((a, b) => a - b);
+  if(w.length) lyr.style.setProperty('--fs', Math.max(low, Math.min(top, room / w[Math.floor(w.length * .9)])).toFixed(1) + 'px');
+}
+function follow(jumpThere){
+  if(!units.length) return;
+  const t = nowAt();
+  let u = 0; while(u + 1 < units.length && units[u+1].a - .35 <= t) u++;
+  if(u !== uon){
+    if(units[uon]) units[uon].e.classList.remove('on');
+    units[u].e.classList.add('on'); uon = u; won = -2;
+    if(jumpThere || Date.now() > handsOff){
+      const e = units[u].e;
+      lyr.scrollTo({top: e.offsetTop - lyr.offsetTop - lyr.clientHeight * .3, behavior: jumpThere || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+    }
+  }
+  const s = units[u].spans;
+  let n = -1; while(n + 1 < s.length && s[n+1].a <= t) n++;
+  if(n !== won){ s.forEach((x, i) => x.e.className = i < n || (i === n && t > x.b + .3) ? 'd' : i === n ? 'n' : ''); won = n; }
+  else if(n === s.length - 1 && n >= 0 && t > s[n].b + .3 && s[n].e.className === 'n') s[n].e.className = 'd';
+}
+const nowAt = () => audio.getAttribute('src') && audio.currentTime > 0 ? audio.currentTime : live && sched.on ? onAir().at : resumeAt;
+for(const ev of ['wheel','touchmove']) lyr.addEventListener(ev, () => handsOff = Date.now() + 5000, {passive:true});
+(function tick(){ if(state==='playing' && !root.classList.contains('cover')) follow(); requestAnimationFrame(tick); })();
+$('cc').onclick = () => { words = root.classList.contains('cover') || !words; if(words) heard = true; localStorage.setItem('pu_cc', words ? '1' : '0'); layout(); fit(); uon = -1; follow(true); };
+let sized; addEventListener('resize', () => { clearTimeout(sized); sized = setTimeout(() => { drawCaptions(); layout(); fit(); follow(true); }, 150); });
+if(document.fonts) document.fonts.ready.then(() => { fit(); uon = -1; follow(true); });
 
 /* ---------- playback: one <audio> element for the whole session ---------- */
 function onAir(){                                // which item the clock is on, and how far into it
@@ -188,21 +339,18 @@ function onAir(){                                // which item the clock is on, 
   return {i, at: Math.min(t - sched.items[i].start, sched.items[i].d - 1)};
 }
 function load(i, at){
-  cur = i; resumeAt = at;
+  show(i); resumeAt = at; position(at);
   const it = sched.items[i];
-  show(it);
-  $('seek').max = Math.floor(it.d); $('seek').value = at;
   audio.src = it.file + (at > 1 ? '#t=' + at.toFixed(1) : '');
   if(at > 1) audio.addEventListener('loadedmetadata', () => { if(Math.abs(audio.currentTime - at) > 2) audio.currentTime = at; }, {once:true});
+  getCaps((i + 1) % sched.items.length);
 }
 function start(){
-  if(!sched.on && !ok(CONFIG.STREAM_URL)) return setState('unconfigured');
+  if(!sched.on) return setState('unconfigured');
   userPaused = false; clearTimeout(retryTimer);
   if(!navigator.onLine) return setState('offline');
   setState(attempt ? 'reconnecting' : 'loading');
-  if(!sched.on) audio.src = CONFIG.STREAM_URL + (CONFIG.STREAM_URL.includes('?') ? '&' : '?') + '_=' + Date.now();
-  else if(live){ const n = onAir(); load(n.i, n.at); }
-  else load(cur, resumeAt);
+  if(live){ const n = onAir(); load(n.i, n.at); } else load(cur, resumeAt);
   go();
 }
 function go(){
@@ -225,17 +373,29 @@ function retry(){
   setState('reconnecting');
   retryTimer = setTimeout(start, Math.min(30000, 1000 * 2 ** attempt++) + Math.random()*500);
 }
+function choose(i, at = 0){ live = false; attempt = 0; show(i); resumeAt = at; handsOff = 0; start(); }
+function jump(at){                               // to another moment of this episode; leaves the live programme
+  at = Math.max(0, at); handsOff = 0;
+  if(!userPaused && audio.getAttribute('src') && audio.readyState > 0){ live = false; resumeAt = at; audio.currentTime = at; setState(state); position(at); follow(true); }
+  else choose(cur, at);
+}
+function step(by){
+  if(by < 0 && nowAt() > 6) return jump(0);
+  let i = cur; const n = sched.items.length;
+  do i = (i + by + n) % n; while(!sched.items[i].no);
+  choose(i);
+}
 playBtn.onclick = () => ['playing','loading','reconnecting'].includes(state) ? stop() : start();
+$('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
 audio.addEventListener('playing', () => { attempt = 0; lastAdvance = Date.now(); setState('playing'); });
 audio.addEventListener('waiting', () => { if(!userPaused) lastAdvance = Date.now(); });
 audio.addEventListener('timeupdate', () => {
   if(userPaused || audio.currentTime === lastTime) return;
   lastTime = audio.currentTime; lastAdvance = Date.now();
-  if(sched.on && audio.currentTime > 0){ resumeAt = audio.currentTime; if(!live && !dragging) $('seek').value = resumeAt; }
+  if(audio.currentTime > 0){ resumeAt = audio.currentTime; position(resumeAt); }
 });
 audio.addEventListener('ended', () => {          // straight on to the next one, also with the phone locked
   if(userPaused) return;
-  if(!sched.on) return retry();
   let i = (cur + 1) % sched.items.length;
   if(!live) while(!sched.items[i].no) i = (i + 1) % sched.items.length;    // a chosen episode is followed by the next episode
   load(i, 0); go();
@@ -247,46 +407,55 @@ audio.addEventListener('pause', () => {          // paused from the lock screen,
 setInterval(() => { if(!userPaused && state==='playing' && Date.now()-lastAdvance > 15000) retry(); }, 5000);
 addEventListener('online', () => { if(!userPaused){ attempt = 0; start(); } });
 addEventListener('offline', () => { if(!userPaused && audio.readyState < 3) setState('offline'); });
-let dragging = false;
-$('seek').oninput = () => dragging = true;
-$('seek').onchange = () => { dragging = false; resumeAt = +$('seek').value; if(!userPaused) audio.currentTime = resumeAt; };
-if('mediaSession' in navigator){ navigator.mediaSession.setActionHandler('play', start); navigator.mediaSession.setActionHandler('pause', stop); }
+$('seek').oninput = () => { dragging = true; paint(+$('seek').value, sched.items[cur].d); };
+$('seek').onchange = () => { dragging = false; jump(+$('seek').value); };
+$('vol').oninput = () => { audio.volume = +$('vol').value; $('vol').style.setProperty('--p', audio.volume*100 + '%'); };
+$('vol').style.setProperty('--p', '100%');
+$('golive').onclick = () => { if(live && !userPaused) return; live = true; attempt = 0; handsOff = 0; start(); };
+if('mediaSession' in navigator) for(const [a, f] of [['play', start], ['pause', stop], ['previoustrack', () => step(-1)], ['nexttrack', () => step(1)], ['seekto', e => jump(e.seekTime)]])
+  try{ navigator.mediaSession.setActionHandler(a, f); }catch(_){}
+addEventListener('keydown', e => {
+  if(e.target.closest('input,button,a,dialog') && e.key === ' ' || document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || !sched.on) return;
+  if(e.key === ' '){ e.preventDefault(); playBtn.click(); }
+  else if(!e.target.closest('input') && e.key === 'ArrowRight') jump(nowAt() + 10);
+  else if(!e.target.closest('input') && e.key === 'ArrowLeft') jump(nowAt() - 10);
+});
 
 /* ---------- episode list ---------- */
-$('eps').onclick = () => {
-  const box = $('rows'), eps = sched.items.map((it, i) => [it, i]).filter(([it]) => it.no);
-  $('lh').textContent = T[lang].episodes;
-  let kand = '';
-  box.textContent = '';
-  for(const [it, i] of eps){
-    if(it.kand !== kand){
-      kand = it.kand;
-      const h = document.createElement('h4'); h.textContent = kand + ' · ' + eps.filter(([x]) => x.kand === kand).length + (lang==='hi' ? ' कड़ियाँ' : ' episodes'); box.append(h);
-    }
-    const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
-    b.className = 'ep' + (it.title === meta.title ? ' on' : '');
-    n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(it.d/60) + ' ' + T[lang].min;
-    b.append(n, t, m);
-    b.onclick = () => { $('list').close(); live = false; attempt = 0; cur = i; resumeAt = 0; start(); };
-    box.append(b);
+let shelf = '';
+function drawList(){
+  const d = T[lang], q = $('find').value.trim(), box = $('rows'), kands = [...new Set(sched.items.filter(x => x.no).map(x => x.kand))];
+  $('kands').textContent = ''; box.textContent = '';
+  for(const k of kands){
+    const b = document.createElement('button'), im = document.createElement('img'), s = document.createElement('small');
+    im.src = 'art/' + (KAND[k] || 0) + '.svg'; im.alt = ''; s.textContent = sched.items.filter(x => x.kand === k).length + ' ' + d.count;
+    b.append(im, k, s); b.setAttribute('aria-pressed', !q && k === shelf);
+    b.onclick = () => { shelf = k; $('find').value = ''; drawList(); };
+    $('kands').append(b);
   }
-  $('list').showModal();
-  const on = box.querySelector('.on'); if(on) on.scrollIntoView({block:'center'});
+  sched.items.forEach((it, i) => {
+    if(!it.no || (q ? !(it.title.includes(q) || it.no.startsWith(q)) : it.kand !== shelf)) return;
+    const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
+    b.className = 'ep' + (i === cur ? ' on' : '');
+    n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(it.d/60) + ' ' + d.min;
+    b.append(n, t, m); b.onclick = () => { $('list').close(); choose(i); };
+    box.append(b);
+  });
+  if(!box.firstChild){ const p = document.createElement('p'); p.textContent = d.none; p.style.padding = '18px 0'; box.append(p); }
+}
+$('find').oninput = drawList;
+$('eps').onclick = () => {
+  shelf = (sched.items[cur] || {}).kand || shelf || sched.items.find(x => x.no).kand;
+  $('find').value = ''; drawList(); $('list').showModal();
+  const on = $('rows').querySelector('.on'); if(on) on.scrollIntoView({block:'center'});
 };
-$('golive').onclick = () => { live = true; attempt = 0; start(); };
 $('more').onclick = () => $('info').showModal();
 document.querySelectorAll('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if(e.target === d) d.close(); }); });
 
 /* ---------- now playing ---------- */
-async function poll(){
-  daylight();
-  if(sched.on){ if(userPaused && live) show(sched.items[onAir().i]); }
-  else if(ok(CONFIG.NOWPLAYING_URL)) try{
-    let d = await (await fetch(CONFIG.NOWPLAYING_URL, {cache:'no-store'})).json();
-    if(Array.isArray(d)) d = d[0];
-    const s = d.now_playing.song; show({title: s.title || s.text || '', sub: s.artist || ''});
-  }catch(_){}
-  setTimeout(poll, document.hidden ? 30000 : 15000);
+function poll(){
+  if(sched.on && userPaused && live){ const n = onAir(); show(n.i); position(n.at); if(!root.classList.contains('cover')) follow(); }
+  setTimeout(poll, document.hidden ? 30000 : 1000);
 }
 
 /* ---------- opened inside WhatsApp, Instagram or Facebook ---------- */
@@ -306,12 +475,10 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; $
 $('install').onclick = async () => { if(!prompt) return; prompt.prompt(); await prompt.userChoice; prompt = null; $('install').hidden = true; };
 
 /* ---------- start ---------- */
-daylight(); applyLang();
+applyLang();
 (async () => {
-  if(CONFIG.SCHEDULE_URL) try{
-    Object.assign(sched, await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json(), {on:true});
-  }catch(_){}
-  setState(sched.on || ok(CONFIG.STREAM_URL) ? 'idle' : 'unconfigured');
+  try{ Object.assign(sched, await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json(), {on:true}); }catch(_){}
+  setState(sched.on ? 'idle' : 'unconfigured');
   poll();
 })();
 if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(()=>{});

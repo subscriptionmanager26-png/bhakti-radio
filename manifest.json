@@ -1,16 +1,29 @@
 {
-  "name": "भक्ति रेडियो · Bhakti Radio",
-  "short_name": "भक्ति रेडियो",
-  "description": "वाल्मीकि रामायण का पाठ, 24 घंटे — Free 24/7 Hindi devotional radio",
+  "name": "Puraanic · संपूर्ण रामायण पाठ",
+  "short_name": "Puraanic",
+  "description": "वाल्मीकि रामायण का पाठ, 24 घंटे, चलते शब्दों के साथ",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#F47B20",
+  "background_color": "#360F0C",
+  "theme_color": "#7A2414",
   "lang": "hi",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }
