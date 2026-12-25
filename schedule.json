@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 192049.86,
+"total": 197418.43,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -2803,6 +2803,92 @@
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
 "start": 192034.07
+},
+{
+"title": "दूषण का अंत",
+"sub": "अरण्य काण्ड · कड़ी 258",
+"kand": "अरण्य काण्ड",
+"no": "258",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_258.mp3",
+"d": 920.76,
+"start": 192049.86
+},
+{
+"title": "त्रिशिरा का वध",
+"sub": "अरण्य काण्ड · कड़ी 259",
+"kand": "अरण्य काण्ड",
+"no": "259",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_259.mp3",
+"d": 501.0,
+"start": 192970.62
+},
+{
+"title": "खर और राम",
+"sub": "अरण्य काण्ड · कड़ी 260",
+"kand": "अरण्य काण्ड",
+"no": "260",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_260.mp3",
+"d": 805.66,
+"start": 193471.62
+},
+{
+"title": "खर की गदा",
+"sub": "अरण्य काण्ड · कड़ी 261",
+"kand": "अरण्य काण्ड",
+"no": "261",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_261.mp3",
+"d": 695.46,
+"start": 194277.28
+},
+{
+"title": "केवट की भक्ति",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Kevat.mp3",
+"d": 122.14,
+"start": 194972.74
+},
+{
+"title": "खर का अंतिम वार",
+"sub": "अरण्य काण्ड · कड़ी 262",
+"kand": "अरण्य काण्ड",
+"no": "262",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_262.mp3",
+"d": 569.77,
+"start": 195094.88
+},
+{
+"title": "खर का वध",
+"sub": "अरण्य काण्ड · कड़ी 263",
+"kand": "अरण्य काण्ड",
+"no": "263",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_263.mp3",
+"d": 473.28,
+"start": 195664.65
+},
+{
+"title": "अकंपन लंका में",
+"sub": "अरण्य काण्ड · कड़ी 264",
+"kand": "अरण्य काण्ड",
+"no": "264",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_264.mp3",
+"d": 804.34,
+"start": 196137.93
+},
+{
+"title": "मारीच की चेतावनी",
+"sub": "अरण्य काण्ड · कड़ी 265",
+"kand": "अरण्य काण्ड",
+"no": "265",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_265.mp3",
+"d": 471.7,
+"start": 196942.27
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 197413.97
 }
 ]
 }
