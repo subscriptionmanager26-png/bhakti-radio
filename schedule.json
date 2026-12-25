@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 140206.74,
+"total": 144898.78,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1961,6 +1961,92 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_179.mp3",
 "d": 440.49,
 "start": 139766.25
+},
+{
+"title": "राम तक का रास्ता",
+"sub": "अयोध्या काण्ड · कड़ी 180",
+"kand": "अयोध्या काण्ड",
+"no": "180",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_180.mp3",
+"d": 556.14,
+"start": 140206.74
+},
+{
+"title": "मैं राजा नहीं हूँ",
+"sub": "अयोध्या काण्ड · कड़ी 181",
+"kand": "अयोध्या काण्ड",
+"no": "181",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_181.mp3",
+"d": 421.54,
+"start": 140762.88
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_08_Sharing.mp3",
+"d": 12.72,
+"start": 141184.42
+},
+{
+"title": "सभा में भरत",
+"sub": "अयोध्या काण्ड · कड़ी 182",
+"kand": "अयोध्या काण्ड",
+"no": "182",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_182.mp3",
+"d": 831.08,
+"start": 141197.14
+},
+{
+"title": "राम से मिलने चली अयोध्या",
+"sub": "अयोध्या काण्ड · कड़ी 183",
+"kand": "अयोध्या काण्ड",
+"no": "183",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_183.mp3",
+"d": 634.5,
+"start": 142028.22
+},
+{
+"title": "गुह का शक",
+"sub": "अयोध्या काण्ड · कड़ी 184",
+"kand": "अयोध्या काण्ड",
+"no": "184",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_184.mp3",
+"d": 450.57,
+"start": 142662.72
+},
+{
+"title": "भरत का सच्चा मन",
+"sub": "अयोध्या काण्ड · कड़ी 185",
+"kand": "अयोध्या काण्ड",
+"no": "185",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_185.mp3",
+"d": 554.8,
+"start": 143113.29
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_10_AI_Disclosure.mp3",
+"d": 15.79,
+"start": 143668.09
+},
+{
+"title": "लक्ष्मण का जागना",
+"sub": "अयोध्या काण्ड · कड़ी 186",
+"kand": "अयोध्या काण्ड",
+"no": "186",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_186.mp3",
+"d": 611.21,
+"start": 143683.88
+},
+{
+"title": "राम ने क्या खाया",
+"sub": "अयोध्या काण्ड · कड़ी 187",
+"kand": "अयोध्या काण्ड",
+"no": "187",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_187.mp3",
+"d": 603.69,
+"start": 144295.09
 }
 ]
 }
