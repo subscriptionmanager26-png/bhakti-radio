@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 213020.24,
+"total": 218642.53,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -3439,6 +3439,100 @@
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
 "start": 213015.78
+},
+{
+"title": "जटायु का युद्ध",
+"sub": "अरण्य काण्ड · कड़ी 290",
+"kand": "अरण्य काण्ड",
+"no": "290",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_290.mp3",
+"d": 503.31,
+"cap": 1,
+"start": 213020.24
+},
+{
+"title": "जटायु का बलिदान",
+"sub": "अरण्य काण्ड · कड़ी 291",
+"kand": "अरण्य काण्ड",
+"no": "291",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_291.mp3",
+"d": 661.17,
+"cap": 1,
+"start": 213523.55
+},
+{
+"title": "आकाश में सीता",
+"sub": "अरण्य काण्ड · कड़ी 292",
+"kand": "अरण्य काण्ड",
+"no": "292",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_292.mp3",
+"d": 558.16,
+"cap": 1,
+"start": 214184.72
+},
+{
+"title": "पृथ्वी का शोक",
+"sub": "अरण्य काण्ड · कड़ी 293",
+"kand": "अरण्य काण्ड",
+"no": "293",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_293.mp3",
+"d": 567.85,
+"cap": 1,
+"start": 214742.88
+},
+{
+"title": "RJ अनन्या",
+"sub": "Puraanic",
+"file": "audio/RJ_09_Background.mp3",
+"d": 13.28,
+"start": 215310.73
+},
+{
+"title": "सीता की फटकार",
+"sub": "अरण्य काण्ड · कड़ी 294",
+"kand": "अरण्य काण्ड",
+"no": "294",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_294.mp3",
+"d": 656.02,
+"cap": 1,
+"start": 215324.01
+},
+{
+"title": "लंका में सीता",
+"sub": "अरण्य काण्ड · कड़ी 295",
+"kand": "अरण्य काण्ड",
+"no": "295",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_295.mp3",
+"d": 750.77,
+"cap": 1,
+"start": 215980.03
+},
+{
+"title": "रावण का वैभव",
+"sub": "अरण्य काण्ड · कड़ी 296",
+"kand": "अरण्य काण्ड",
+"no": "296",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_296.mp3",
+"d": 904.56,
+"cap": 1,
+"start": 216730.8
+},
+{
+"title": "अशोक वाटिका",
+"sub": "अरण्य काण्ड · कड़ी 297",
+"kand": "अरण्य काण्ड",
+"no": "297",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_297.mp3",
+"d": 896.03,
+"cap": 1,
+"start": 217635.36
+},
+{
+"title": "भरत की खड़ाऊँ",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Bharat.mp3",
+"d": 111.14,
+"start": 218531.39
 }
 ]
 }
