@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 181947.91,
+"total": 186778.5,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -2631,6 +2631,92 @@
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
 "start": 181943.45
+},
+{
+"title": "पंचवटी का पता",
+"sub": "अरण्य काण्ड · कड़ी 242",
+"kand": "अरण्य काण्ड",
+"no": "242",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_242.mp3",
+"d": 627.01,
+"start": 181947.91
+},
+{
+"title": "जटायु से भेंट",
+"sub": "अरण्य काण्ड · कड़ी 243",
+"kand": "अरण्य काण्ड",
+"no": "243",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_243.mp3",
+"d": 480.85,
+"start": 182574.92
+},
+{
+"title": "जटायु का वचन",
+"sub": "अरण्य काण्ड · कड़ी 244",
+"kand": "अरण्य काण्ड",
+"no": "244",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_244.mp3",
+"d": 430.09,
+"start": 183055.77
+},
+{
+"title": "पंचवटी की कुटिया",
+"sub": "अरण्य काण्ड · कड़ी 245",
+"kand": "अरण्य काण्ड",
+"no": "245",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_245.mp3",
+"d": 755.65,
+"start": 183485.86
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_09_Background.mp3",
+"d": 13.28,
+"start": 184241.51
+},
+{
+"title": "हेमंत की सुबह",
+"sub": "अरण्य काण्ड · कड़ी 246",
+"kand": "अरण्य काण्ड",
+"no": "246",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_246.mp3",
+"d": 502.28,
+"start": 184254.79
+},
+{
+"title": "भरत की याद",
+"sub": "अरण्य काण्ड · कड़ी 247",
+"kand": "अरण्य काण्ड",
+"no": "247",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_247.mp3",
+"d": 580.57,
+"start": 184757.07
+},
+{
+"title": "शूर्पणखा का आना",
+"sub": "अरण्य काण्ड · कड़ी 248",
+"kand": "अरण्य काण्ड",
+"no": "248",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_248.mp3",
+"d": 688.03,
+"start": 185337.64
+},
+{
+"title": "शूर्पणखा का क्रोध",
+"sub": "अरण्य काण्ड · कड़ी 249",
+"kand": "अरण्य काण्ड",
+"no": "249",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_249.mp3",
+"d": 641.69,
+"start": 186025.67
+},
+{
+"title": "भरत की खड़ाऊँ",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Bharat.mp3",
+"d": 111.14,
+"start": 186667.36
 }
 ]
 }
