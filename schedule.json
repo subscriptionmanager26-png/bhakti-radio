@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 150541.68,
+"total": 156662.24,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -2133,6 +2133,92 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_195.mp3",
 "d": 639.29,
 "start": 149902.39
+},
+{
+"title": "चित्रकूट की शोभा",
+"sub": "अयोध्या काण्ड · कड़ी 196",
+"kand": "अयोध्या काण्ड",
+"no": "196",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_196.mp3",
+"d": 663.01,
+"start": 150541.68
+},
+{
+"title": "मंदाकिनी के तट पर",
+"sub": "अयोध्या काण्ड · कड़ी 197",
+"kand": "अयोध्या काण्ड",
+"no": "197",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_197.mp3",
+"d": 490.27,
+"start": 151204.69
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_09_Background.mp3",
+"d": 13.28,
+"start": 151694.96
+},
+{
+"title": "लक्ष्मण का क्रोध",
+"sub": "अयोध्या काण्ड · कड़ी 198",
+"kand": "अयोध्या काण्ड",
+"no": "198",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_198.mp3",
+"d": 736.68,
+"start": 151708.24
+},
+{
+"title": "राम का भरोसा",
+"sub": "अयोध्या काण्ड · कड़ी 199",
+"kand": "अयोध्या काण्ड",
+"no": "199",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_199.mp3",
+"d": 729.02,
+"start": 152444.92
+},
+{
+"title": "जब तक राम न मिलें",
+"sub": "अयोध्या काण्ड · कड़ी 200",
+"kand": "अयोध्या काण्ड",
+"no": "200",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_200.mp3",
+"d": 461.15,
+"start": 153173.94
+},
+{
+"title": "भरत मिलाप",
+"sub": "अयोध्या काण्ड · कड़ी 201",
+"kand": "अयोध्या काण्ड",
+"no": "201",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_201.mp3",
+"d": 1025.77,
+"start": 153635.09
+},
+{
+"title": "भरत की खड़ाऊँ",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Bharat.mp3",
+"d": 111.14,
+"start": 154660.86
+},
+{
+"title": "भरत राम की गोद में",
+"sub": "अयोध्या काण्ड · कड़ी 202",
+"kand": "अयोध्या काण्ड",
+"no": "202",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_202.mp3",
+"d": 879.87,
+"start": 154772.0
+},
+{
+"title": "राजा का धर्म",
+"sub": "अयोध्या काण्ड · कड़ी 203",
+"kand": "अयोध्या काण्ड",
+"no": "203",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_203.mp3",
+"d": 1010.37,
+"start": 155651.87
 }
 ]
 }
