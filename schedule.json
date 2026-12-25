@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 112797.78,
+"total": 134576.33,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -1565,6 +1565,316 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_142.mp3",
 "d": 735.13,
 "start": 112062.65
+},
+{
+"title": "लक्ष्मण का जागरण",
+"sub": "अयोध्या काण्ड · कड़ी 143",
+"kand": "अयोध्या काण्ड",
+"no": "143",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_143.mp3",
+"d": 660.07,
+"start": 112797.78
+},
+{
+"title": "सुमंत्र को संदेश",
+"sub": "अयोध्या काण्ड · कड़ी 144",
+"kand": "अयोध्या काण्ड",
+"no": "144",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_144.mp3",
+"d": 869.76,
+"start": 113457.85
+},
+{
+"title": "सुमंत्र की विनती",
+"sub": "अयोध्या काण्ड · कड़ी 145",
+"kand": "अयोध्या काण्ड",
+"no": "145",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_145.mp3",
+"d": 684.43,
+"start": 114327.61
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 115012.04
+},
+{
+"title": "गंगा पार",
+"sub": "अयोध्या काण्ड · कड़ी 146",
+"kand": "अयोध्या काण्ड",
+"no": "146",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_146.mp3",
+"d": 933.9,
+"start": 115016.5
+},
+{
+"title": "वृक्ष के नीचे पहली रात",
+"sub": "अयोध्या काण्ड · कड़ी 147",
+"kand": "अयोध्या काण्ड",
+"no": "147",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_147.mp3",
+"d": 864.74,
+"start": 115950.4
+},
+{
+"title": "भरद्वाज का आश्रम",
+"sub": "अयोध्या काण्ड · कड़ी 148",
+"kand": "अयोध्या काण्ड",
+"no": "148",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_148.mp3",
+"d": 1026.37,
+"start": 116815.14
+},
+{
+"title": "यमुना पार",
+"sub": "अयोध्या काण्ड · कड़ी 149",
+"kand": "अयोध्या काण्ड",
+"no": "149",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_149.mp3",
+"d": 830.97,
+"start": 117841.51
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_09_Background.mp3",
+"d": 13.28,
+"start": 118672.48
+},
+{
+"title": "चित्रकूट में कुटिया",
+"sub": "अयोध्या काण्ड · कड़ी 150",
+"kand": "अयोध्या काण्ड",
+"no": "150",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_150.mp3",
+"d": 924.88,
+"start": 118685.76
+},
+{
+"title": "खाली रथ",
+"sub": "अयोध्या काण्ड · कड़ी 151",
+"kand": "अयोध्या काण्ड",
+"no": "151",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_151.mp3",
+"d": 829.21,
+"start": 119610.64
+},
+{
+"title": "राम ने क्या कहा",
+"sub": "अयोध्या काण्ड · कड़ी 152",
+"kand": "अयोध्या काण्ड",
+"no": "152",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_152.mp3",
+"d": 892.68,
+"start": 120439.85
+},
+{
+"title": "शोक का सागर",
+"sub": "अयोध्या काण्ड · कड़ी 153",
+"kand": "अयोध्या काण्ड",
+"no": "153",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_153.mp3",
+"d": 841.0,
+"start": 121332.53
+},
+{
+"title": "भरत की खड़ाऊँ",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Bharat.mp3",
+"d": 111.14,
+"start": 122173.53
+},
+{
+"title": "वन में प्रसन्न सीता",
+"sub": "अयोध्या काण्ड · कड़ी 154",
+"kand": "अयोध्या काण्ड",
+"no": "154",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_154.mp3",
+"d": 601.41,
+"start": 122284.67
+},
+{
+"title": "कौशल्या का क्रोध",
+"sub": "अयोध्या काण्ड · कड़ी 155",
+"kand": "अयोध्या काण्ड",
+"no": "155",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_155.mp3",
+"d": 700.66,
+"start": 122886.08
+},
+{
+"title": "हाथ जोड़े राजा",
+"sub": "अयोध्या काण्ड · कड़ी 156",
+"kand": "अयोध्या काण्ड",
+"no": "156",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_156.mp3",
+"d": 550.76,
+"start": 123586.74
+},
+{
+"title": "अँधेरे में चला बाण",
+"sub": "अयोध्या काण्ड · कड़ी 157",
+"kand": "अयोध्या काण्ड",
+"no": "157",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_157.mp3",
+"d": 713.79,
+"start": 124137.5
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_08_Sharing.mp3",
+"d": 12.72,
+"start": 124851.29
+},
+{
+"title": "श्रवण कुमार",
+"sub": "अयोध्या काण्ड · कड़ी 158",
+"kand": "अयोध्या काण्ड",
+"no": "158",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_158.mp3",
+"d": 717.42,
+"start": 124864.01
+},
+{
+"title": "अंधे माता पिता",
+"sub": "अयोध्या काण्ड · कड़ी 159",
+"kand": "अयोध्या काण्ड",
+"no": "159",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_159.mp3",
+"d": 705.42,
+"start": 125581.43
+},
+{
+"title": "मुनि का शाप",
+"sub": "अयोध्या काण्ड · कड़ी 160",
+"kand": "अयोध्या काण्ड",
+"no": "160",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_160.mp3",
+"d": 753.04,
+"start": 126286.85
+},
+{
+"title": "दशरथ की अंतिम रात",
+"sub": "अयोध्या काण्ड · कड़ी 161",
+"kand": "अयोध्या काण्ड",
+"no": "161",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_161.mp3",
+"d": 569.6,
+"start": 127039.89
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_10_AI_Disclosure.mp3",
+"d": 15.79,
+"start": 127609.49
+},
+{
+"title": "राजा नहीं जागे",
+"sub": "अयोध्या काण्ड · कड़ी 162",
+"kand": "अयोध्या काण्ड",
+"no": "162",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_162.mp3",
+"d": 744.79,
+"start": 127625.28
+},
+{
+"title": "सूनी अयोध्या",
+"sub": "अयोध्या काण्ड · कड़ी 163",
+"kand": "अयोध्या काण्ड",
+"no": "163",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_163.mp3",
+"d": 745.25,
+"start": 128370.07
+},
+{
+"title": "बिना राजा का राज्य",
+"sub": "अयोध्या काण्ड · कड़ी 164",
+"kand": "अयोध्या काण्ड",
+"no": "164",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_164.mp3",
+"d": 910.21,
+"start": 129115.32
+},
+{
+"title": "भरत के लिए दूत",
+"sub": "अयोध्या काण्ड · कड़ी 165",
+"kand": "अयोध्या काण्ड",
+"no": "165",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_165.mp3",
+"d": 565.05,
+"start": 130025.53
+},
+{
+"title": "केवट की भक्ति",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Kevat.mp3",
+"d": 122.14,
+"start": 130590.58
+},
+{
+"title": "भरत का सपना",
+"sub": "अयोध्या काण्ड · कड़ी 166",
+"kand": "अयोध्या काण्ड",
+"no": "166",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_166.mp3",
+"d": 537.57,
+"start": 130712.72
+},
+{
+"title": "भरत चले अयोध्या",
+"sub": "अयोध्या काण्ड · कड़ी 167",
+"kand": "अयोध्या काण्ड",
+"no": "167",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_167.mp3",
+"d": 728.91,
+"start": 131250.29
+},
+{
+"title": "सात रातों का सफ़र",
+"sub": "अयोध्या काण्ड · कड़ी 168",
+"kand": "अयोध्या काण्ड",
+"no": "168",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_168.mp3",
+"d": 477.74,
+"start": 131979.2
+},
+{
+"title": "उदास अयोध्या",
+"sub": "अयोध्या काण्ड · कड़ी 169",
+"kand": "अयोध्या काण्ड",
+"no": "169",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_169.mp3",
+"d": 728.07,
+"start": 132456.94
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 133185.01
+},
+{
+"title": "पिताजी कहाँ हैं",
+"sub": "अयोध्या काण्ड · कड़ी 170",
+"kand": "अयोध्या काण्ड",
+"no": "170",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_170.mp3",
+"d": 630.47,
+"start": 133189.47
+},
+{
+"title": "कैकेयी का सच",
+"sub": "अयोध्या काण्ड · कड़ी 171",
+"kand": "अयोध्या काण्ड",
+"no": "171",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_171.mp3",
+"d": 756.39,
+"start": 133819.94
 }
 ]
 }
