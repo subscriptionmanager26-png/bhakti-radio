@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 223377.65,
+"total": 228162.99,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -3627,6 +3627,100 @@
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
 "start": 223361.86
+},
+{
+"title": "हिरनों का इशारा",
+"sub": "अरण्य काण्ड · कड़ी 306",
+"kand": "अरण्य काण्ड",
+"no": "306",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_306.mp3",
+"d": 745.81,
+"cap": 1,
+"start": 223377.65
+},
+{
+"title": "युद्ध के निशान",
+"sub": "अरण्य काण्ड · कड़ी 307",
+"kand": "अरण्य काण्ड",
+"no": "307",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_307.mp3",
+"d": 622.82,
+"cap": 1,
+"start": 224123.46
+},
+{
+"title": "राम का क्रोध",
+"sub": "अरण्य काण्ड · कड़ी 308",
+"kand": "अरण्य काण्ड",
+"no": "308",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_308.mp3",
+"d": 559.84,
+"cap": 1,
+"start": 224746.28
+},
+{
+"title": "लक्ष्मण की विनती",
+"sub": "अरण्य काण्ड · कड़ी 309",
+"kand": "अरण्य काण्ड",
+"no": "309",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_309.mp3",
+"d": 456.59,
+"cap": 1,
+"start": 225306.12
+},
+{
+"title": "केवट की भक्ति",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Kevat.mp3",
+"d": 122.14,
+"start": 225762.71
+},
+{
+"title": "धीरज की सीख",
+"sub": "अरण्य काण्ड · कड़ी 310",
+"kand": "अरण्य काण्ड",
+"no": "310",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_310.mp3",
+"d": 542.43,
+"cap": 1,
+"start": 225884.85
+},
+{
+"title": "घायल जटायु",
+"sub": "अरण्य काण्ड · कड़ी 311",
+"kand": "अरण्य काण्ड",
+"no": "311",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_311.mp3",
+"d": 724.88,
+"cap": 1,
+"start": 226427.28
+},
+{
+"title": "जटायु की अंतिम बात",
+"sub": "अरण्य काण्ड · कड़ी 312",
+"kand": "अरण्य काण्ड",
+"no": "312",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_312.mp3",
+"d": 477.44,
+"cap": 1,
+"start": 227152.16
+},
+{
+"title": "जटायु की विदाई",
+"sub": "अरण्य काण्ड · कड़ी 313",
+"kand": "अरण्य काण्ड",
+"no": "313",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_313.mp3",
+"d": 528.93,
+"cap": 1,
+"start": 227629.6
+},
+{
+"title": "RJ अनन्या",
+"sub": "Puraanic",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 228158.53
 }
 ]
 }
