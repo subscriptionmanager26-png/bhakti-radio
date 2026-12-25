@@ -1,6 +1,6 @@
 {
 "epoch": 1798155000,
-"total": 144898.78,
+"total": 150541.68,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -2047,6 +2047,92 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_187.mp3",
 "d": 603.69,
 "start": 144295.09
+},
+{
+"title": "घास का बिछौना",
+"sub": "अयोध्या काण्ड · कड़ी 188",
+"kand": "अयोध्या काण्ड",
+"no": "188",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_188.mp3",
+"d": 730.87,
+"start": 144898.78
+},
+{
+"title": "पाँच सौ नावें",
+"sub": "अयोध्या काण्ड · कड़ी 189",
+"kand": "अयोध्या काण्ड",
+"no": "189",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_189.mp3",
+"d": 573.86,
+"start": 145629.65
+},
+{
+"title": "शबरी की प्रतीक्षा",
+"sub": "रामायण कथा",
+"file": "audio/Ramayan_Katha_Shabari.mp3",
+"d": 120.14,
+"start": 146203.51
+},
+{
+"title": "भरद्वाज का सवाल",
+"sub": "अयोध्या काण्ड · कड़ी 190",
+"kand": "अयोध्या काण्ड",
+"no": "190",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_190.mp3",
+"d": 584.5,
+"start": 146323.65
+},
+{
+"title": "तप का बल",
+"sub": "अयोध्या काण्ड · कड़ी 191",
+"kand": "अयोध्या काण्ड",
+"no": "191",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_191.mp3",
+"d": 677.96,
+"start": 146908.15
+},
+{
+"title": "खाली सिंहासन",
+"sub": "अयोध्या काण्ड · कड़ी 192",
+"kand": "अयोध्या काण्ड",
+"no": "192",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_192.mp3",
+"d": 645.06,
+"start": 147586.11
+},
+{
+"title": "एक रात का स्वर्ग",
+"sub": "अयोध्या काण्ड · कड़ी 193",
+"kand": "अयोध्या काण्ड",
+"no": "193",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_193.mp3",
+"d": 727.71,
+"start": 148231.17
+},
+{
+"title": "RJ अनन्या",
+"sub": "भक्ति रेडियो",
+"file": "audio/RJ_06_Station_ID.mp3",
+"d": 4.46,
+"start": 148958.88
+},
+{
+"title": "तीन माताएँ",
+"sub": "अयोध्या काण्ड · कड़ी 194",
+"kand": "अयोध्या काण्ड",
+"no": "194",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_194.mp3",
+"d": 939.05,
+"start": 148963.34
+},
+{
+"title": "चित्रकूट का धुआँ",
+"sub": "अयोध्या काण्ड · कड़ी 195",
+"kand": "अयोध्या काण्ड",
+"no": "195",
+"file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_195.mp3",
+"d": 639.29,
+"start": 149902.39
 }
 ]
 }
