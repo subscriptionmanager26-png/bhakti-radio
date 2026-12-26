@@ -1,6 +1,6 @@
 {
-"epoch": 1798162407,
-"total": 212487.2,
+"epoch": 1798169319,
+"total": 205575.22,
 "items": [
 {
 "title": "RJ अनन्या",
@@ -15,7 +15,7 @@
 "kand": "बाल काण्ड",
 "no": "1",
 "file": "audio/ep_001.mp3",
-"d": 242.61,
+"d": 216.87,
 "cap": 1,
 "start": 15.37
 },
@@ -25,9 +25,9 @@
 "kand": "बाल काण्ड",
 "no": "1b",
 "file": "audio/ep_001b.mp3",
-"d": 737.94,
+"d": 648.87,
 "cap": 1,
-"start": 257.98
+"start": 232.24
 },
 {
 "title": "नारद की रामकथा, दूसरा भाग",
@@ -35,9 +35,9 @@
 "kand": "बाल काण्ड",
 "no": "1c",
 "file": "audio/ep_001c.mp3",
-"d": 766.79,
+"d": 677.33,
 "cap": 1,
-"start": 995.92
+"start": 881.11
 },
 {
 "title": "नारद की रामकथा, तीसरा भाग",
@@ -45,16 +45,16 @@
 "kand": "बाल काण्ड",
 "no": "1d",
 "file": "audio/ep_001d.mp3",
-"d": 743.13,
+"d": 655.07,
 "cap": 1,
-"start": 1762.71
+"start": 1558.44
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 2505.84
+"start": 2213.51
 },
 {
 "title": "क्रौंच वध और पहला श्लोक",
@@ -62,9 +62,9 @@
 "kand": "बाल काण्ड",
 "no": "2",
 "file": "audio/ep_002.mp3",
-"d": 275.73,
+"d": 246.91,
 "cap": 1,
-"start": 2510.3
+"start": 2217.97
 },
 {
 "title": "ब्रह्मा जी का आशीर्वाद",
@@ -72,9 +72,9 @@
 "kand": "बाल काण्ड",
 "no": "3",
 "file": "audio/ep_003.mp3",
-"d": 623.58,
+"d": 560.52,
 "cap": 1,
-"start": 2786.03
+"start": 2464.88
 },
 {
 "title": "ध्यान में देखी रामकथा",
@@ -82,9 +82,9 @@
 "kand": "बाल काण्ड",
 "no": "4",
 "file": "audio/ep_004.mp3",
-"d": 542.13,
+"d": 486.8,
 "cap": 1,
-"start": 3409.61
+"start": 3025.4
 },
 {
 "title": "विजय और राज्याभिषेक",
@@ -92,16 +92,16 @@
 "kand": "बाल काण्ड",
 "no": "5",
 "file": "audio/ep_005.mp3",
-"d": 458.54,
+"d": 404.53,
 "cap": 1,
-"start": 3951.74
+"start": 3512.2
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 4410.28
+"start": 3916.73
 },
 {
 "title": "लव-कुश का गान",
@@ -109,9 +109,9 @@
 "kand": "बाल काण्ड",
 "no": "6",
 "file": "audio/ep_006.mp3",
-"d": 912.92,
+"d": 805.82,
 "cap": 1,
-"start": 4423.56
+"start": 3930.01
 },
 {
 "title": "अयोध्या नगरी",
@@ -119,9 +119,9 @@
 "kand": "बाल काण्ड",
 "no": "7",
 "file": "audio/ep_007.mp3",
-"d": 576.73,
+"d": 507.33,
 "cap": 1,
-"start": 5336.48
+"start": 4735.83
 },
 {
 "title": "अयोध्या के लोग",
@@ -129,9 +129,9 @@
 "kand": "बाल काण्ड",
 "no": "8",
 "file": "audio/ep_008.mp3",
-"d": 733.41,
+"d": 646.38,
 "cap": 1,
-"start": 5913.21
+"start": 5243.16
 },
 {
 "title": "दशरथ के मंत्री",
@@ -139,16 +139,16 @@
 "kand": "बाल काण्ड",
 "no": "9",
 "file": "audio/ep_009.mp3",
-"d": 646.12,
+"d": 568.75,
 "cap": 1,
-"start": 6646.62
+"start": 5889.54
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 7292.74
+"start": 6458.29
 },
 {
 "title": "पुत्र की कामना",
@@ -156,9 +156,9 @@
 "kand": "बाल काण्ड",
 "no": "10",
 "file": "audio/ep_010.mp3",
-"d": 601.34,
+"d": 530.88,
 "cap": 1,
-"start": 7403.88
+"start": 6569.43
 },
 {
 "title": "ऋष्यशृंग की कथा",
@@ -166,9 +166,9 @@
 "kand": "बाल काण्ड",
 "no": "11",
 "file": "audio/ep_011.mp3",
-"d": 509.63,
+"d": 449.05,
 "cap": 1,
-"start": 8005.22
+"start": 7100.31
 },
 {
 "title": "वन से नगर तक",
@@ -176,9 +176,9 @@
 "kand": "बाल काण्ड",
 "no": "12",
 "file": "audio/ep_012.mp3",
-"d": 811.57,
+"d": 715.96,
 "cap": 1,
-"start": 8514.85
+"start": 7549.36
 },
 {
 "title": "ऋष्यशृंग अयोध्या में",
@@ -186,16 +186,16 @@
 "kand": "बाल काण्ड",
 "no": "13",
 "file": "audio/ep_013.mp3",
-"d": 764.53,
+"d": 674.49,
 "cap": 1,
-"start": 9326.42
+"start": 8265.32
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 10090.95
+"start": 8939.81
 },
 {
 "title": "यज्ञ का संकल्प",
@@ -203,9 +203,9 @@
 "kand": "बाल काण्ड",
 "no": "14",
 "file": "audio/ep_014.mp3",
-"d": 548.45,
+"d": 484.01,
 "cap": 1,
-"start": 10103.67
+"start": 8952.53
 },
 {
 "title": "यज्ञ की तैयारी",
@@ -213,9 +213,9 @@
 "kand": "बाल काण्ड",
 "no": "15",
 "file": "audio/ep_015.mp3",
-"d": 972.31,
+"d": 855.05,
 "cap": 1,
-"start": 10652.12
+"start": 9436.54
 },
 {
 "title": "अश्वमेध यज्ञ",
@@ -223,9 +223,9 @@
 "kand": "बाल काण्ड",
 "no": "16",
 "file": "audio/ep_016.mp3",
-"d": 1427.83,
+"d": 1260.31,
 "cap": 1,
-"start": 11624.43
+"start": 10291.59
 },
 {
 "title": "देवताओं की पुकार",
@@ -233,16 +233,16 @@
 "kand": "बाल काण्ड",
 "no": "17",
 "file": "audio/ep_017.mp3",
-"d": 859.35,
+"d": 755.14,
 "cap": 1,
-"start": 13052.26
+"start": 11551.9
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 13911.61
+"start": 12307.04
 },
 {
 "title": "दिव्य खीर",
@@ -250,9 +250,9 @@
 "kand": "बाल काण्ड",
 "no": "18",
 "file": "audio/ep_018.mp3",
-"d": 790.5,
+"d": 697.08,
 "cap": 1,
-"start": 13927.4
+"start": 12322.83
 },
 {
 "title": "वानर वीरों का जन्म",
@@ -260,9 +260,9 @@
 "kand": "बाल काण्ड",
 "no": "19",
 "file": "audio/ep_019.mp3",
-"d": 893.55,
+"d": 787.59,
 "cap": 1,
-"start": 14717.9
+"start": 13019.91
 },
 {
 "title": "श्रीराम का जन्म",
@@ -270,9 +270,9 @@
 "kand": "बाल काण्ड",
 "no": "20",
 "file": "audio/ep_020.mp3",
-"d": 648.0,
+"d": 571.15,
 "cap": 1,
-"start": 15611.45
+"start": 13807.5
 },
 {
 "title": "विश्वामित्र का आगमन",
@@ -280,16 +280,16 @@
 "kand": "बाल काण्ड",
 "no": "21",
 "file": "audio/ep_021.mp3",
-"d": 851.96,
+"d": 747.97,
 "cap": 1,
-"start": 16259.45
+"start": 14378.65
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 17111.41
+"start": 15126.62
 },
 {
 "title": "विश्वामित्र की माँग",
@@ -297,9 +297,9 @@
 "kand": "बाल काण्ड",
 "no": "22",
 "file": "audio/ep_022.mp3",
-"d": 560.67,
+"d": 495.25,
 "cap": 1,
-"start": 17233.55
+"start": 15248.76
 },
 {
 "title": "पिता का मोह",
@@ -307,9 +307,9 @@
 "kand": "बाल काण्ड",
 "no": "23",
 "file": "audio/ep_023.mp3",
-"d": 703.4,
+"d": 620.07,
 "cap": 1,
-"start": 17794.22
+"start": 15744.01
 },
 {
 "title": "वसिष्ठ की सीख",
@@ -317,9 +317,9 @@
 "kand": "बाल काण्ड",
 "no": "24",
 "file": "audio/ep_024.mp3",
-"d": 572.15,
+"d": 503.28,
 "cap": 1,
-"start": 18497.62
+"start": 16364.08
 },
 {
 "title": "बला और अतिबला",
@@ -327,16 +327,16 @@
 "kand": "बाल काण्ड",
 "no": "25",
 "file": "audio/ep_025.mp3",
-"d": 619.61,
+"d": 544.81,
 "cap": 1,
-"start": 19069.77
+"start": 16867.36
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 19689.38
+"start": 17412.17
 },
 {
 "title": "कौसल्या सुप्रजा राम",
@@ -344,9 +344,9 @@
 "kand": "बाल काण्ड",
 "no": "26",
 "file": "audio/ep_026.mp3",
-"d": 567.17,
+"d": 501.44,
 "cap": 1,
-"start": 19693.84
+"start": 17416.63
 },
 {
 "title": "ताटका का वन",
@@ -354,9 +354,9 @@
 "kand": "बाल काण्ड",
 "no": "27",
 "file": "audio/ep_027.mp3",
-"d": 791.45,
+"d": 691.31,
 "cap": 1,
-"start": 20261.01
+"start": 17918.07
 },
 {
 "title": "ताटका की कथा",
@@ -364,9 +364,9 @@
 "kand": "बाल काण्ड",
 "no": "28",
 "file": "audio/ep_028.mp3",
-"d": 557.86,
+"d": 490.45,
 "cap": 1,
-"start": 21052.46
+"start": 18609.38
 },
 {
 "title": "ताटका वध",
@@ -374,16 +374,16 @@
 "kand": "बाल काण्ड",
 "no": "29",
 "file": "audio/ep_029.mp3",
-"d": 889.49,
+"d": 781.63,
 "cap": 1,
-"start": 21610.32
+"start": 19099.83
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 22499.81
+"start": 19881.46
 },
 {
 "title": "दिव्य अस्त्र",
@@ -391,9 +391,9 @@
 "kand": "बाल काण्ड",
 "no": "30",
 "file": "audio/ep_030.mp3",
-"d": 667.67,
+"d": 586.12,
 "cap": 1,
-"start": 22513.09
+"start": 19894.74
 },
 {
 "title": "अस्त्र लौटाने की विद्या",
@@ -401,9 +401,9 @@
 "kand": "बाल काण्ड",
 "no": "31",
 "file": "audio/ep_031.mp3",
-"d": 561.41,
+"d": 492.91,
 "cap": 1,
-"start": 23180.76
+"start": 20480.86
 },
 {
 "title": "वामन और सिद्धाश्रम",
@@ -411,9 +411,9 @@
 "kand": "बाल काण्ड",
 "no": "32",
 "file": "audio/ep_032.mp3",
-"d": 771.29,
+"d": 674.81,
 "cap": 1,
-"start": 23742.17
+"start": 20973.77
 },
 {
 "title": "यज्ञ की रक्षा",
@@ -421,16 +421,16 @@
 "kand": "बाल काण्ड",
 "no": "33",
 "file": "audio/ep_033.mp3",
-"d": 659.92,
+"d": 577.7,
 "cap": 1,
-"start": 24513.46
+"start": 21648.58
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 25173.38
+"start": 22226.28
 },
 {
 "title": "मिथिला की ओर",
@@ -438,9 +438,9 @@
 "kand": "बाल काण्ड",
 "no": "34",
 "file": "audio/ep_034.mp3",
-"d": 581.44,
+"d": 509.52,
 "cap": 1,
-"start": 25289.52
+"start": 22342.42
 },
 {
 "title": "कुशनाभ की सौ कन्याएँ",
@@ -448,9 +448,9 @@
 "kand": "बाल काण्ड",
 "no": "35",
 "file": "audio/ep_035.mp3",
-"d": 666.69,
+"d": 582.54,
 "cap": 1,
-"start": 25870.96
+"start": 22851.94
 },
 {
 "title": "क्षमा की महिमा",
@@ -458,9 +458,9 @@
 "kand": "बाल काण्ड",
 "no": "36",
 "file": "audio/ep_036.mp3",
-"d": 659.75,
+"d": 578.95,
 "cap": 1,
-"start": 26537.65
+"start": 23434.48
 },
 {
 "title": "कौशिकी, और आधी रात",
@@ -468,16 +468,16 @@
 "kand": "बाल काण्ड",
 "no": "37",
 "file": "audio/ep_037.mp3",
-"d": 585.33,
+"d": 509.81,
 "cap": 1,
-"start": 27197.4
+"start": 24013.43
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 27782.73
+"start": 24523.24
 },
 {
 "title": "गंगा के किनारे",
@@ -485,9 +485,9 @@
 "kand": "बाल काण्ड",
 "no": "38",
 "file": "audio/ep_038.mp3",
-"d": 593.48,
+"d": 519.48,
 "cap": 1,
-"start": 27795.45
+"start": 24535.96
 },
 {
 "title": "उमा और महादेव",
@@ -495,9 +495,9 @@
 "kand": "बाल काण्ड",
 "no": "39",
 "file": "audio/ep_039.mp3",
-"d": 668.92,
+"d": 586.58,
 "cap": 1,
-"start": 28388.93
+"start": 25055.44
 },
 {
 "title": "कार्तिकेय का जन्म",
@@ -505,9 +505,9 @@
 "kand": "बाल काण्ड",
 "no": "40",
 "file": "audio/ep_040.mp3",
-"d": 776.56,
+"d": 679.46,
 "cap": 1,
-"start": 29057.85
+"start": 25642.02
 },
 {
 "title": "राजा सगर",
@@ -515,16 +515,16 @@
 "kand": "बाल काण्ड",
 "no": "41",
 "file": "audio/ep_041.mp3",
-"d": 591.08,
+"d": 514.34,
 "cap": 1,
-"start": 29834.41
+"start": 26321.48
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 30425.49
+"start": 26835.82
 },
 {
 "title": "खोया हुआ घोड़ा",
@@ -532,9 +532,9 @@
 "kand": "बाल काण्ड",
 "no": "42",
 "file": "audio/ep_042.mp3",
-"d": 620.16,
+"d": 541.61,
 "cap": 1,
-"start": 30441.28
+"start": 26851.61
 },
 {
 "title": "कपिल मुनि का क्रोध",
@@ -542,9 +542,9 @@
 "kand": "बाल काण्ड",
 "no": "43",
 "file": "audio/ep_043.mp3",
-"d": 726.67,
+"d": 633.45,
 "cap": 1,
-"start": 31061.44
+"start": 27393.22
 },
 {
 "title": "अंशुमान की खोज",
@@ -552,9 +552,9 @@
 "kand": "बाल काण्ड",
 "no": "44",
 "file": "audio/ep_044.mp3",
-"d": 649.72,
+"d": 565.84,
 "cap": 1,
-"start": 31788.11
+"start": 28026.67
 },
 {
 "title": "भगीरथ का तप",
@@ -562,16 +562,16 @@
 "kand": "बाल काण्ड",
 "no": "45",
 "file": "audio/ep_045.mp3",
-"d": 601.26,
+"d": 525.26,
 "cap": 1,
-"start": 32437.83
+"start": 28592.51
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 33039.09
+"start": 29117.77
 },
 {
 "title": "गंगा अवतरण",
@@ -579,9 +579,9 @@
 "kand": "बाल काण्ड",
 "no": "46",
 "file": "audio/ep_046.mp3",
-"d": 994.21,
+"d": 869.72,
 "cap": 1,
-"start": 33159.23
+"start": 29237.91
 },
 {
 "title": "भागीरथी",
@@ -589,9 +589,9 @@
 "kand": "बाल काण्ड",
 "no": "47",
 "file": "audio/ep_047.mp3",
-"d": 574.5,
+"d": 500.18,
 "cap": 1,
-"start": 34153.44
+"start": 30107.63
 },
 {
 "title": "समुद्र मंथन",
@@ -599,9 +599,9 @@
 "kand": "बाल काण्ड",
 "no": "48",
 "file": "audio/ep_048.mp3",
-"d": 1098.39,
+"d": 956.78,
 "cap": 1,
-"start": 34727.94
+"start": 30607.81
 },
 {
 "title": "दिति का व्रत",
@@ -609,16 +609,16 @@
 "kand": "बाल काण्ड",
 "no": "49",
 "file": "audio/ep_049.mp3",
-"d": 571.25,
+"d": 495.3,
 "cap": 1,
-"start": 35826.33
+"start": 31564.59
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 36397.58
+"start": 32059.89
 },
 {
 "title": "मरुद्गण और विशाला",
@@ -626,9 +626,9 @@
 "kand": "बाल काण्ड",
 "no": "50",
 "file": "audio/ep_050.mp3",
-"d": 544.48,
+"d": 478.76,
 "cap": 1,
-"start": 36402.04
+"start": 32064.35
 },
 {
 "title": "अहल्या की कथा",
@@ -636,9 +636,9 @@
 "kand": "बाल काण्ड",
 "no": "51",
 "file": "audio/ep_051.mp3",
-"d": 812.92,
+"d": 706.6,
 "cap": 1,
-"start": 36946.52
+"start": 32543.11
 },
 {
 "title": "अहल्या का उद्धार",
@@ -646,9 +646,9 @@
 "kand": "बाल काण्ड",
 "no": "52",
 "file": "audio/ep_052.mp3",
-"d": 574.09,
+"d": 501.5,
 "cap": 1,
-"start": 37759.44
+"start": 33249.71
 },
 {
 "title": "राजा जनक से भेंट",
@@ -656,16 +656,16 @@
 "kand": "बाल काण्ड",
 "no": "53",
 "file": "audio/ep_053.mp3",
-"d": 605.86,
+"d": 529.46,
 "cap": 1,
-"start": 38333.53
+"start": 33751.21
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 38939.39
+"start": 34280.67
 },
 {
 "title": "शतानंद का आनंद",
@@ -673,9 +673,9 @@
 "kand": "बाल काण्ड",
 "no": "54",
 "file": "audio/ep_054.mp3",
-"d": 686.03,
+"d": 599.94,
 "cap": 1,
-"start": 38952.67
+"start": 34293.95
 },
 {
 "title": "वसिष्ठ का सत्कार",
@@ -683,9 +683,9 @@
 "kand": "बाल काण्ड",
 "no": "55",
 "file": "audio/ep_055.mp3",
-"d": 571.0,
+"d": 500.18,
 "cap": 1,
-"start": 39638.7
+"start": 34893.89
 },
 {
 "title": "शबला की माँग",
@@ -693,9 +693,9 @@
 "kand": "बाल काण्ड",
 "no": "56",
 "file": "audio/ep_056.mp3",
-"d": 611.96,
+"d": 531.66,
 "cap": 1,
-"start": 40209.7
+"start": 35394.07
 },
 {
 "title": "शबला का दुख",
@@ -703,16 +703,16 @@
 "kand": "बाल काण्ड",
 "no": "57",
 "file": "audio/ep_057.mp3",
-"d": 579.98,
+"d": 506.53,
 "cap": 1,
-"start": 40821.66
+"start": 35925.73
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 41401.64
+"start": 36432.26
 },
 {
 "title": "विश्वामित्र का अहंकार",
@@ -720,9 +720,9 @@
 "kand": "बाल काण्ड",
 "no": "58",
 "file": "audio/ep_058.mp3",
-"d": 694.57,
+"d": 606.41,
 "cap": 1,
-"start": 41512.78
+"start": 36543.4
 },
 {
 "title": "ब्रह्मदंड",
@@ -730,9 +730,9 @@
 "kand": "बाल काण्ड",
 "no": "59",
 "file": "audio/ep_059.mp3",
-"d": 600.26,
+"d": 525.82,
 "cap": 1,
-"start": 42207.35
+"start": 37149.81
 },
 {
 "title": "त्रिशंकु की इच्छा",
@@ -740,9 +740,9 @@
 "kand": "बाल काण्ड",
 "no": "60",
 "file": "audio/ep_060.mp3",
-"d": 554.21,
+"d": 485.14,
 "cap": 1,
-"start": 42807.61
+"start": 37675.63
 },
 {
 "title": "त्रिशंकु को शाप",
@@ -750,16 +750,16 @@
 "kand": "बाल काण्ड",
 "no": "61",
 "file": "audio/ep_061.mp3",
-"d": 601.74,
+"d": 526.05,
 "cap": 1,
-"start": 43361.82
+"start": 38160.77
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 43963.56
+"start": 38686.82
 },
 {
 "title": "विश्वामित्र की शरण",
@@ -767,9 +767,9 @@
 "kand": "बाल काण्ड",
 "no": "62",
 "file": "audio/ep_062.mp3",
-"d": 556.03,
+"d": 486.31,
 "cap": 1,
-"start": 43976.28
+"start": 38699.54
 },
 {
 "title": "त्रिशंकु का स्वर्ग",
@@ -777,9 +777,9 @@
 "kand": "बाल काण्ड",
 "no": "63",
 "file": "audio/ep_063.mp3",
-"d": 836.52,
+"d": 731.57,
 "cap": 1,
-"start": 44532.31
+"start": 39185.85
 },
 {
 "title": "शुनःशेप",
@@ -787,9 +787,9 @@
 "kand": "बाल काण्ड",
 "no": "64",
 "file": "audio/ep_064.mp3",
-"d": 580.82,
+"d": 509.39,
 "cap": 1,
-"start": 45368.83
+"start": 39917.42
 },
 {
 "title": "शुनःशेप की रक्षा",
@@ -797,16 +797,16 @@
 "kand": "बाल काण्ड",
 "no": "65",
 "file": "audio/ep_065.mp3",
-"d": 683.06,
+"d": 599.52,
 "cap": 1,
-"start": 45949.65
+"start": 40426.81
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 46632.71
+"start": 41026.33
 },
 {
 "title": "मेनका",
@@ -814,9 +814,9 @@
 "kand": "बाल काण्ड",
 "no": "66",
 "file": "audio/ep_066.mp3",
-"d": 639.4,
+"d": 558.13,
 "cap": 1,
-"start": 46648.5
+"start": 41042.12
 },
 {
 "title": "रंभा, और मुनि का क्रोध",
@@ -824,9 +824,9 @@
 "kand": "बाल काण्ड",
 "no": "67",
 "file": "audio/ep_067.mp3",
-"d": 521.23,
+"d": 455.31,
 "cap": 1,
-"start": 47287.9
+"start": 41600.25
 },
 {
 "title": "ब्रह्मर्षि विश्वामित्र",
@@ -834,9 +834,9 @@
 "kand": "बाल काण्ड",
 "no": "68",
 "file": "audio/ep_068.mp3",
-"d": 976.24,
+"d": 855.02,
 "cap": 1,
-"start": 47809.13
+"start": 42055.56
 },
 {
 "title": "शिव धनुष, और सीता",
@@ -844,16 +844,16 @@
 "kand": "बाल काण्ड",
 "no": "69",
 "file": "audio/ep_069.mp3",
-"d": 666.9,
+"d": 582.26,
 "cap": 1,
-"start": 48785.37
+"start": 42910.58
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 49452.27
+"start": 43492.84
 },
 {
 "title": "धनुष भंग",
@@ -861,9 +861,9 @@
 "kand": "बाल काण्ड",
 "no": "70",
 "file": "audio/ep_070.mp3",
-"d": 659.41,
+"d": 576.72,
 "cap": 1,
-"start": 49574.41
+"start": 43614.98
 },
 {
 "title": "अयोध्या में संदेश",
@@ -871,9 +871,9 @@
 "kand": "बाल काण्ड",
 "no": "71",
 "file": "audio/ep_071.mp3",
-"d": 480.72,
+"d": 420.96,
 "cap": 1,
-"start": 50233.82
+"start": 44191.7
 },
 {
 "title": "दशरथ मिथिला में",
@@ -881,9 +881,9 @@
 "kand": "बाल काण्ड",
 "no": "72",
 "file": "audio/ep_072.mp3",
-"d": 491.86,
+"d": 431.56,
 "cap": 1,
-"start": 50714.54
+"start": 44612.66
 },
 {
 "title": "सूर्यवंश",
@@ -891,16 +891,16 @@
 "kand": "बाल काण्ड",
 "no": "73",
 "file": "audio/ep_073.mp3",
-"d": 1082.93,
+"d": 948.67,
 "cap": 1,
-"start": 51206.4
+"start": 45044.22
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 52289.33
+"start": 45992.89
 },
 {
 "title": "जनक का वंश",
@@ -908,9 +908,9 @@
 "kand": "बाल काण्ड",
 "no": "74",
 "file": "audio/ep_074.mp3",
-"d": 607.32,
+"d": 530.8,
 "cap": 1,
-"start": 52293.79
+"start": 45997.35
 },
 {
 "title": "चार राजकुमार, चार वधुएँ",
@@ -918,9 +918,9 @@
 "kand": "बाल काण्ड",
 "no": "75",
 "file": "audio/ep_075.mp3",
-"d": 619.8,
+"d": 543.86,
 "cap": 1,
-"start": 52901.11
+"start": 46528.15
 },
 {
 "title": "सीता राम विवाह",
@@ -928,9 +928,9 @@
 "kand": "बाल काण्ड",
 "no": "76",
 "file": "audio/ep_076.mp3",
-"d": 974.62,
+"d": 853.03,
 "cap": 1,
-"start": 53520.91
+"start": 47072.01
 },
 {
 "title": "परशुराम का आगमन",
@@ -938,16 +938,16 @@
 "kand": "बाल काण्ड",
 "no": "77",
 "file": "audio/ep_077.mp3",
-"d": 608.35,
+"d": 531.09,
 "cap": 1,
-"start": 54495.53
+"start": 47925.04
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 55103.88
+"start": 48456.13
 },
 {
 "title": "विष्णु का धनुष",
@@ -955,9 +955,9 @@
 "kand": "बाल काण्ड",
 "no": "78",
 "file": "audio/ep_078.mp3",
-"d": 719.81,
+"d": 629.57,
 "cap": 1,
-"start": 55117.16
+"start": 48469.41
 },
 {
 "title": "दो राम",
@@ -965,9 +965,9 @@
 "kand": "बाल काण्ड",
 "no": "79",
 "file": "audio/ep_079.mp3",
-"d": 610.45,
+"d": 531.79,
 "cap": 1,
-"start": 55836.97
+"start": 49098.98
 },
 {
 "title": "अयोध्या में सीता राम",
@@ -975,9 +975,9 @@
 "kand": "बाल काण्ड",
 "no": "80",
 "file": "audio/ep_080.mp3",
-"d": 758.3,
+"d": 662.97,
 "cap": 1,
-"start": 56447.42
+"start": 49630.77
 },
 {
 "title": "श्रीराम के गुण",
@@ -987,14 +987,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_081.mp3",
 "d": 1111.45,
 "cap": 1,
-"start": 57205.72
+"start": 50293.74
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 58317.17
+"start": 51405.19
 },
 {
 "title": "प्रजा की हाँ",
@@ -1004,7 +1004,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_082.mp3",
 "d": 1184.59,
 "cap": 1,
-"start": 58433.31
+"start": 51521.33
 },
 {
 "title": "राजतिलक की तैयारी",
@@ -1014,7 +1014,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_083.mp3",
 "d": 1076.7,
 "cap": 1,
-"start": 59617.9
+"start": 52705.92
 },
 {
 "title": "पिता का दूसरा बुलावा",
@@ -1024,7 +1024,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_084.mp3",
 "d": 986.88,
 "cap": 1,
-"start": 60694.6
+"start": 53782.62
 },
 {
 "title": "उपवास की संध्या",
@@ -1034,14 +1034,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_085.mp3",
 "d": 587.41,
 "cap": 1,
-"start": 61681.48
+"start": 54769.5
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 62268.89
+"start": 55356.91
 },
 {
 "title": "सजी हुई अयोध्या",
@@ -1051,7 +1051,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_086.mp3",
 "d": 630.04,
 "cap": 1,
-"start": 62281.61
+"start": 55369.63
 },
 {
 "title": "मंथरा",
@@ -1061,7 +1061,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_087.mp3",
 "d": 817.34,
 "cap": 1,
-"start": 62911.65
+"start": 55999.67
 },
 {
 "title": "कान का विष",
@@ -1071,7 +1071,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_088.mp3",
 "d": 912.27,
 "cap": 1,
-"start": 63728.99
+"start": 56817.01
 },
 {
 "title": "दो पुराने वरदान",
@@ -1081,14 +1081,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_089.mp3",
 "d": 784.01,
 "cap": 1,
-"start": 64641.26
+"start": 57729.28
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 65425.27
+"start": 58513.29
 },
 {
 "title": "कोप भवन",
@@ -1098,7 +1098,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_090.mp3",
 "d": 756.69,
 "cap": 1,
-"start": 65441.06
+"start": 58529.08
 },
 {
 "title": "राजा, कैकेयी के द्वार पर",
@@ -1108,7 +1108,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_091.mp3",
 "d": 922.05,
 "cap": 1,
-"start": 66197.75
+"start": 59285.77
 },
 {
 "title": "कैकेयी ने वर माँगे",
@@ -1118,7 +1118,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_092.mp3",
 "d": 674.71,
 "cap": 1,
-"start": 67119.8
+"start": 60207.82
 },
 {
 "title": "दशरथ की विनती",
@@ -1128,14 +1128,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_093.mp3",
 "d": 821.65,
 "cap": 1,
-"start": 67794.51
+"start": 60882.53
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 68616.16
+"start": 61704.18
 },
 {
 "title": "कैकेयी का हठ",
@@ -1145,7 +1145,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_094.mp3",
 "d": 862.21,
 "cap": 1,
-"start": 68736.3
+"start": 61824.32
 },
 {
 "title": "एक पिता का विलाप",
@@ -1155,7 +1155,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_095.mp3",
 "d": 967.4,
 "cap": 1,
-"start": 69598.51
+"start": 62686.53
 },
 {
 "title": "सबसे लंबी रात",
@@ -1165,7 +1165,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_096.mp3",
 "d": 628.41,
 "cap": 1,
-"start": 70565.91
+"start": 63653.93
 },
 {
 "title": "सत्य का फंदा",
@@ -1175,14 +1175,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_097.mp3",
 "d": 573.11,
 "cap": 1,
-"start": 71194.32
+"start": 64282.34
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 71767.43
+"start": 64855.45
 },
 {
 "title": "सुमंत्र राजा के द्वार पर",
@@ -1192,7 +1192,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_098.mp3",
 "d": 992.27,
 "cap": 1,
-"start": 71771.89
+"start": 64859.91
 },
 {
 "title": "राम के महल की ओर",
@@ -1202,7 +1202,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_099.mp3",
 "d": 1090.85,
 "cap": 1,
-"start": 72764.16
+"start": 65852.18
 },
 {
 "title": "राम को बुलावा",
@@ -1212,7 +1212,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_100.mp3",
 "d": 1070.16,
 "cap": 1,
-"start": 73855.01
+"start": 66943.03
 },
 {
 "title": "राजमार्ग पर राम",
@@ -1222,14 +1222,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_101.mp3",
 "d": 535.24,
 "cap": 1,
-"start": 74925.17
+"start": 68013.19
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 75460.41
+"start": 68548.43
 },
 {
 "title": "पिता का मौन",
@@ -1239,7 +1239,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_102.mp3",
 "d": 922.33,
 "cap": 1,
-"start": 75473.69
+"start": 68561.71
 },
 {
 "title": "राम का उत्तर",
@@ -1249,7 +1249,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_103.mp3",
 "d": 905.13,
 "cap": 1,
-"start": 76396.02
+"start": 69484.04
 },
 {
 "title": "माता कौशल्या का दुख",
@@ -1259,7 +1259,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_104.mp3",
 "d": 1271.93,
 "cap": 1,
-"start": 77301.15
+"start": 70389.17
 },
 {
 "title": "लक्ष्मण का क्रोध",
@@ -1269,14 +1269,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_105.mp3",
 "d": 661.42,
 "cap": 1,
-"start": 78573.08
+"start": 71661.1
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 79234.5
+"start": 72322.52
 },
 {
 "title": "राम का धर्म",
@@ -1286,7 +1286,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_106.mp3",
 "d": 950.98,
 "cap": 1,
-"start": 79345.64
+"start": 72433.66
 },
 {
 "title": "दैव की गति",
@@ -1296,7 +1296,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_107.mp3",
 "d": 726.23,
 "cap": 1,
-"start": 80296.62
+"start": 73384.64
 },
 {
 "title": "लक्ष्मण का उत्तर",
@@ -1306,7 +1306,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_108.mp3",
 "d": 561.2,
 "cap": 1,
-"start": 81022.85
+"start": 74110.87
 },
 {
 "title": "मैं आपका सेवक हूँ",
@@ -1316,14 +1316,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_109.mp3",
 "d": 521.01,
 "cap": 1,
-"start": 81584.05
+"start": 74672.07
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 82105.06
+"start": 75193.08
 },
 {
 "title": "माँ की आज्ञा",
@@ -1333,7 +1333,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_110.mp3",
 "d": 898.36,
 "cap": 1,
-"start": 82117.78
+"start": 75205.8
 },
 {
 "title": "माँ का आशीर्वाद",
@@ -1343,7 +1343,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_111.mp3",
 "d": 609.24,
 "cap": 1,
-"start": 83016.14
+"start": 76104.16
 },
 {
 "title": "माँ की विदाई",
@@ -1353,7 +1353,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_112.mp3",
 "d": 549.05,
 "cap": 1,
-"start": 83625.38
+"start": 76713.4
 },
 {
 "title": "सीता के महल में",
@@ -1363,14 +1363,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_113.mp3",
 "d": 872.11,
 "cap": 1,
-"start": 84174.43
+"start": 77262.45
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 85046.54
+"start": 78134.56
 },
 {
 "title": "मैं आगे चलूँगी",
@@ -1380,7 +1380,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_114.mp3",
 "d": 615.68,
 "cap": 1,
-"start": 85062.33
+"start": 78150.35
 },
 {
 "title": "वन के दुख",
@@ -1390,7 +1390,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_115.mp3",
 "d": 633.95,
 "cap": 1,
-"start": 85678.01
+"start": 78766.03
 },
 {
 "title": "सीता की विनती",
@@ -1400,7 +1400,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_116.mp3",
 "d": 581.69,
 "cap": 1,
-"start": 86311.96
+"start": 79399.98
 },
 {
 "title": "प्रेम का क्रोध",
@@ -1410,14 +1410,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_117.mp3",
 "d": 609.23,
 "cap": 1,
-"start": 86893.65
+"start": 79981.67
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 87502.88
+"start": 80590.9
 },
 {
 "title": "साथ चलो सीता",
@@ -1427,7 +1427,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_118.mp3",
 "d": 558.82,
 "cap": 1,
-"start": 87625.02
+"start": 80713.04
 },
 {
 "title": "लक्ष्मण भी चले",
@@ -1437,7 +1437,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_119.mp3",
 "d": 861.58,
 "cap": 1,
-"start": 88183.84
+"start": 81271.86
 },
 {
 "title": "सब कुछ दान",
@@ -1447,7 +1447,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_120.mp3",
 "d": 544.6,
 "cap": 1,
-"start": 89045.42
+"start": 82133.44
 },
 {
 "title": "त्रिजट ब्राह्मण",
@@ -1457,14 +1457,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_121.mp3",
 "d": 579.68,
 "cap": 1,
-"start": 89590.02
+"start": 82678.04
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 90169.7
+"start": 83257.72
 },
 {
 "title": "पैदल चले राम",
@@ -1474,7 +1474,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_122.mp3",
 "d": 761.94,
 "cap": 1,
-"start": 90174.16
+"start": 83262.18
 },
 {
 "title": "पिता के सामने",
@@ -1484,7 +1484,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_123.mp3",
 "d": 714.81,
 "cap": 1,
-"start": 90936.1
+"start": 84024.12
 },
 {
 "title": "बस एक रात",
@@ -1494,7 +1494,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_124.mp3",
 "d": 779.24,
 "cap": 1,
-"start": 91650.91
+"start": 84738.93
 },
 {
 "title": "सुमंत्र का क्रोध",
@@ -1504,14 +1504,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_125.mp3",
 "d": 878.89,
 "cap": 1,
-"start": 92430.15
+"start": 85518.17
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 93309.04
+"start": 86397.06
 },
 {
 "title": "सिद्धार्थ की बात",
@@ -1521,7 +1521,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_126.mp3",
 "d": 797.13,
 "cap": 1,
-"start": 93322.32
+"start": 86410.34
 },
 {
 "title": "छाल के वस्त्र",
@@ -1531,7 +1531,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_127.mp3",
 "d": 896.3,
 "cap": 1,
-"start": 94119.45
+"start": 87207.47
 },
 {
 "title": "माँ का ध्यान रखिए",
@@ -1541,7 +1541,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_128.mp3",
 "d": 462.22,
 "cap": 1,
-"start": 95015.75
+"start": 88103.77
 },
 {
 "title": "माताओं से विदा",
@@ -1551,14 +1551,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_129.mp3",
 "d": 977.84,
 "cap": 1,
-"start": 95477.97
+"start": 88565.99
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 96455.81
+"start": 89543.83
 },
 {
 "title": "रथ चल पड़ा",
@@ -1568,7 +1568,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_130.mp3",
 "d": 596.12,
 "cap": 1,
-"start": 96571.95
+"start": 89659.97
 },
 {
 "title": "रुको और चलो",
@@ -1578,7 +1578,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_131.mp3",
 "d": 617.57,
 "cap": 1,
-"start": 97168.07
+"start": 90256.09
 },
 {
 "title": "सूनी अयोध्या",
@@ -1588,7 +1588,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_132.mp3",
 "d": 521.6,
 "cap": 1,
-"start": 97785.64
+"start": 90873.66
 },
 {
 "title": "रथ की धूल",
@@ -1598,14 +1598,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_133.mp3",
 "d": 844.08,
 "cap": 1,
-"start": 98307.24
+"start": 91395.26
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 99151.32
+"start": 92239.34
 },
 {
 "title": "कौशल्या का विलाप",
@@ -1615,7 +1615,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_134.mp3",
 "d": 514.03,
 "cap": 1,
-"start": 99164.04
+"start": 92252.06
 },
 {
 "title": "सुमित्रा का धैर्य",
@@ -1625,7 +1625,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_135.mp3",
 "d": 769.66,
 "cap": 1,
-"start": 99678.07
+"start": 92766.09
 },
 {
 "title": "रथ के पीछे नगर",
@@ -1635,7 +1635,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_136.mp3",
 "d": 802.37,
 "cap": 1,
-"start": 100447.73
+"start": 93535.75
 },
 {
 "title": "तमसा की रात",
@@ -1645,14 +1645,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_137.mp3",
 "d": 803.88,
 "cap": 1,
-"start": 101250.1
+"start": 94338.12
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 102053.98
+"start": 95142.0
 },
 {
 "title": "प्रजा का लौटना",
@@ -1662,7 +1662,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_138.mp3",
 "d": 463.87,
 "cap": 1,
-"start": 102069.77
+"start": 95157.79
 },
 {
 "title": "अयोध्या की स्त्रियाँ",
@@ -1672,7 +1672,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_139.mp3",
 "d": 878.02,
 "cap": 1,
-"start": 102533.64
+"start": 95621.66
 },
 {
 "title": "कोसल के पार",
@@ -1682,7 +1682,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_140.mp3",
 "d": 440.45,
 "cap": 1,
-"start": 103411.66
+"start": 96499.68
 },
 {
 "title": "गंगा का दर्शन",
@@ -1692,14 +1692,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_141.mp3",
 "d": 636.13,
 "cap": 1,
-"start": 103852.11
+"start": 96940.13
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 104488.24
+"start": 97576.26
 },
 {
 "title": "निषादराज गुह",
@@ -1709,7 +1709,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_142.mp3",
 "d": 631.9,
 "cap": 1,
-"start": 104608.38
+"start": 97696.4
 },
 {
 "title": "लक्ष्मण का जागरण",
@@ -1719,7 +1719,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_143.mp3",
 "d": 585.66,
 "cap": 1,
-"start": 105240.28
+"start": 98328.3
 },
 {
 "title": "सुमंत्र को संदेश",
@@ -1729,7 +1729,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_144.mp3",
 "d": 767.49,
 "cap": 1,
-"start": 105825.94
+"start": 98913.96
 },
 {
 "title": "सुमंत्र की विनती",
@@ -1739,14 +1739,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_145.mp3",
 "d": 607.09,
 "cap": 1,
-"start": 106593.43
+"start": 99681.45
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 107200.52
+"start": 100288.54
 },
 {
 "title": "गंगा पार",
@@ -1756,7 +1756,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_146.mp3",
 "d": 823.6,
 "cap": 1,
-"start": 107204.98
+"start": 100293.0
 },
 {
 "title": "वृक्ष के नीचे पहली रात",
@@ -1766,7 +1766,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_147.mp3",
 "d": 762.52,
 "cap": 1,
-"start": 108028.58
+"start": 101116.6
 },
 {
 "title": "भरद्वाज का आश्रम",
@@ -1776,7 +1776,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_148.mp3",
 "d": 905.92,
 "cap": 1,
-"start": 108791.1
+"start": 101879.12
 },
 {
 "title": "यमुना पार",
@@ -1786,14 +1786,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_149.mp3",
 "d": 733.94,
 "cap": 1,
-"start": 109697.02
+"start": 102785.04
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 110430.96
+"start": 103518.98
 },
 {
 "title": "चित्रकूट में कुटिया",
@@ -1803,7 +1803,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_150.mp3",
 "d": 818.15,
 "cap": 1,
-"start": 110444.24
+"start": 103532.26
 },
 {
 "title": "खाली रथ",
@@ -1813,7 +1813,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_151.mp3",
 "d": 730.47,
 "cap": 1,
-"start": 111262.39
+"start": 104350.41
 },
 {
 "title": "राम ने क्या कहा",
@@ -1823,7 +1823,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_152.mp3",
 "d": 784.13,
 "cap": 1,
-"start": 111992.86
+"start": 105080.88
 },
 {
 "title": "शोक का सागर",
@@ -1833,14 +1833,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_153.mp3",
 "d": 742.49,
 "cap": 1,
-"start": 112776.99
+"start": 105865.01
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 113519.48
+"start": 106607.5
 },
 {
 "title": "वन में प्रसन्न सीता",
@@ -1850,7 +1850,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_154.mp3",
 "d": 529.79,
 "cap": 1,
-"start": 113630.62
+"start": 106718.64
 },
 {
 "title": "कौशल्या का क्रोध",
@@ -1860,7 +1860,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_155.mp3",
 "d": 613.7,
 "cap": 1,
-"start": 114160.41
+"start": 107248.43
 },
 {
 "title": "हाथ जोड़े राजा",
@@ -1870,7 +1870,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_156.mp3",
 "d": 485.9,
 "cap": 1,
-"start": 114774.11
+"start": 107862.13
 },
 {
 "title": "अँधेरे में चला बाण",
@@ -1880,14 +1880,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_157.mp3",
 "d": 628.02,
 "cap": 1,
-"start": 115260.01
+"start": 108348.03
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 115888.03
+"start": 108976.05
 },
 {
 "title": "श्रवण कुमार",
@@ -1897,7 +1897,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_158.mp3",
 "d": 630.77,
 "cap": 1,
-"start": 115900.75
+"start": 108988.77
 },
 {
 "title": "अंधे माता पिता",
@@ -1907,7 +1907,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_159.mp3",
 "d": 621.55,
 "cap": 1,
-"start": 116531.52
+"start": 109619.54
 },
 {
 "title": "मुनि का शाप",
@@ -1917,7 +1917,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_160.mp3",
 "d": 660.97,
 "cap": 1,
-"start": 117153.07
+"start": 110241.09
 },
 {
 "title": "दशरथ की अंतिम रात",
@@ -1927,14 +1927,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_161.mp3",
 "d": 501.53,
 "cap": 1,
-"start": 117814.04
+"start": 110902.06
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 118315.57
+"start": 111403.59
 },
 {
 "title": "राजा नहीं जागे",
@@ -1944,7 +1944,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_162.mp3",
 "d": 652.85,
 "cap": 1,
-"start": 118331.36
+"start": 111419.38
 },
 {
 "title": "सूनी अयोध्या",
@@ -1954,7 +1954,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_163.mp3",
 "d": 655.65,
 "cap": 1,
-"start": 118984.21
+"start": 112072.23
 },
 {
 "title": "बिना राजा का राज्य",
@@ -1964,7 +1964,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_164.mp3",
 "d": 798.0,
 "cap": 1,
-"start": 119639.86
+"start": 112727.88
 },
 {
 "title": "भरत के लिए दूत",
@@ -1974,14 +1974,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_165.mp3",
 "d": 496.64,
 "cap": 1,
-"start": 120437.86
+"start": 113525.88
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 120934.5
+"start": 114022.52
 },
 {
 "title": "भरत का सपना",
@@ -1991,7 +1991,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_166.mp3",
 "d": 471.25,
 "cap": 1,
-"start": 121056.64
+"start": 114144.66
 },
 {
 "title": "भरत चले अयोध्या",
@@ -2001,7 +2001,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_167.mp3",
 "d": 639.13,
 "cap": 1,
-"start": 121527.89
+"start": 114615.91
 },
 {
 "title": "सात रातों का सफ़र",
@@ -2011,7 +2011,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_168.mp3",
 "d": 419.89,
 "cap": 1,
-"start": 122167.02
+"start": 115255.04
 },
 {
 "title": "उदास अयोध्या",
@@ -2021,14 +2021,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_169.mp3",
 "d": 635.7,
 "cap": 1,
-"start": 122586.91
+"start": 115674.93
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 123222.61
+"start": 116310.63
 },
 {
 "title": "पिताजी कहाँ हैं",
@@ -2038,7 +2038,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_170.mp3",
 "d": 552.86,
 "cap": 1,
-"start": 123227.07
+"start": 116315.09
 },
 {
 "title": "कैकेयी का सच",
@@ -2048,7 +2048,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_171.mp3",
 "d": 663.21,
 "cap": 1,
-"start": 123779.93
+"start": 116867.95
 },
 {
 "title": "भरत का उत्तर",
@@ -2058,7 +2058,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_172.mp3",
 "d": 605.77,
 "cap": 1,
-"start": 124443.14
+"start": 117531.16
 },
 {
 "title": "कामधेनु के आँसू",
@@ -2068,14 +2068,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_173.mp3",
 "d": 791.5,
 "cap": 1,
-"start": 125048.91
+"start": 118136.93
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 125840.41
+"start": 118928.43
 },
 {
 "title": "भरत और कौशल्या",
@@ -2085,7 +2085,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_174.mp3",
 "d": 630.1,
 "cap": 1,
-"start": 125853.69
+"start": 118941.71
 },
 {
 "title": "भरत की शपथ",
@@ -2095,7 +2095,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_175.mp3",
 "d": 780.75,
 "cap": 1,
-"start": 126483.79
+"start": 119571.81
 },
 {
 "title": "पिता को अंतिम विदा",
@@ -2105,7 +2105,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_176.mp3",
 "d": 502.12,
 "cap": 1,
-"start": 127264.54
+"start": 120352.56
 },
 {
 "title": "चिता के पास भरत",
@@ -2115,14 +2115,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_177.mp3",
 "d": 587.48,
 "cap": 1,
-"start": 127766.66
+"start": 120854.68
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 128354.14
+"start": 121442.16
 },
 {
 "title": "शत्रुघ्न और मंथरा",
@@ -2132,7 +2132,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_178.mp3",
 "d": 580.9,
 "cap": 1,
-"start": 128470.28
+"start": 121558.3
 },
 {
 "title": "राजा राम ही होंगे",
@@ -2142,7 +2142,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_179.mp3",
 "d": 388.85,
 "cap": 1,
-"start": 129051.18
+"start": 122139.2
 },
 {
 "title": "राम तक का रास्ता",
@@ -2152,7 +2152,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_180.mp3",
 "d": 488.5,
 "cap": 1,
-"start": 129440.03
+"start": 122528.05
 },
 {
 "title": "मैं राजा नहीं हूँ",
@@ -2162,14 +2162,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_181.mp3",
 "d": 370.81,
 "cap": 1,
-"start": 129928.53
+"start": 123016.55
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 130299.34
+"start": 123387.36
 },
 {
 "title": "सभा में भरत",
@@ -2179,7 +2179,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_182.mp3",
 "d": 729.93,
 "cap": 1,
-"start": 130312.06
+"start": 123400.08
 },
 {
 "title": "राम से मिलने चली अयोध्या",
@@ -2189,7 +2189,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_183.mp3",
 "d": 562.75,
 "cap": 1,
-"start": 131041.99
+"start": 124130.01
 },
 {
 "title": "गुह का शक",
@@ -2199,7 +2199,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_184.mp3",
 "d": 398.88,
 "cap": 1,
-"start": 131604.74
+"start": 124692.76
 },
 {
 "title": "भरत का सच्चा मन",
@@ -2209,14 +2209,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_185.mp3",
 "d": 491.83,
 "cap": 1,
-"start": 132003.62
+"start": 125091.64
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 132495.45
+"start": 125583.47
 },
 {
 "title": "लक्ष्मण का जागना",
@@ -2226,7 +2226,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_186.mp3",
 "d": 541.49,
 "cap": 1,
-"start": 132511.24
+"start": 125599.26
 },
 {
 "title": "राम ने क्या खाया",
@@ -2236,7 +2236,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_187.mp3",
 "d": 536.8,
 "cap": 1,
-"start": 133052.73
+"start": 126140.75
 },
 {
 "title": "घास का बिछौना",
@@ -2246,7 +2246,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_188.mp3",
 "d": 647.6,
 "cap": 1,
-"start": 133589.53
+"start": 126677.55
 },
 {
 "title": "पाँच सौ नावें",
@@ -2256,14 +2256,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_189.mp3",
 "d": 507.49,
 "cap": 1,
-"start": 134237.13
+"start": 127325.15
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 134744.62
+"start": 127832.64
 },
 {
 "title": "भरद्वाज का सवाल",
@@ -2273,7 +2273,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_190.mp3",
 "d": 515.78,
 "cap": 1,
-"start": 134864.76
+"start": 127952.78
 },
 {
 "title": "तप का बल",
@@ -2283,7 +2283,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_191.mp3",
 "d": 600.27,
 "cap": 1,
-"start": 135380.54
+"start": 128468.56
 },
 {
 "title": "खाली सिंहासन",
@@ -2293,7 +2293,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_192.mp3",
 "d": 567.5,
 "cap": 1,
-"start": 135980.81
+"start": 129068.83
 },
 {
 "title": "एक रात का स्वर्ग",
@@ -2303,14 +2303,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_193.mp3",
 "d": 642.8,
 "cap": 1,
-"start": 136548.31
+"start": 129636.33
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 137191.11
+"start": 130279.13
 },
 {
 "title": "तीन माताएँ",
@@ -2320,7 +2320,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_194.mp3",
 "d": 828.02,
 "cap": 1,
-"start": 137195.57
+"start": 130283.59
 },
 {
 "title": "चित्रकूट का धुआँ",
@@ -2330,7 +2330,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_195.mp3",
 "d": 564.73,
 "cap": 1,
-"start": 138023.59
+"start": 131111.61
 },
 {
 "title": "चित्रकूट की शोभा",
@@ -2340,7 +2340,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_196.mp3",
 "d": 585.27,
 "cap": 1,
-"start": 138588.32
+"start": 131676.34
 },
 {
 "title": "मंदाकिनी के तट पर",
@@ -2350,14 +2350,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_197.mp3",
 "d": 432.98,
 "cap": 1,
-"start": 139173.59
+"start": 132261.61
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 139606.57
+"start": 132694.59
 },
 {
 "title": "लक्ष्मण का क्रोध",
@@ -2367,7 +2367,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_198.mp3",
 "d": 648.11,
 "cap": 1,
-"start": 139619.85
+"start": 132707.87
 },
 {
 "title": "राम का भरोसा",
@@ -2377,7 +2377,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_199.mp3",
 "d": 642.37,
 "cap": 1,
-"start": 140267.96
+"start": 133355.98
 },
 {
 "title": "जब तक राम न मिलें",
@@ -2387,7 +2387,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_200.mp3",
 "d": 408.52,
 "cap": 1,
-"start": 140910.33
+"start": 133998.35
 },
 {
 "title": "भरत मिलाप",
@@ -2397,14 +2397,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_201.mp3",
 "d": 907.56,
 "cap": 1,
-"start": 141318.85
+"start": 134406.87
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 142226.41
+"start": 135314.43
 },
 {
 "title": "भरत राम की गोद में",
@@ -2414,7 +2414,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_202.mp3",
 "d": 775.55,
 "cap": 1,
-"start": 142337.55
+"start": 135425.57
 },
 {
 "title": "राजा का धर्म",
@@ -2424,7 +2424,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_203.mp3",
 "d": 889.87,
 "cap": 1,
-"start": 143113.1
+"start": 136201.12
 },
 {
 "title": "पिताजी नहीं रहे",
@@ -2434,7 +2434,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_204.mp3",
 "d": 230.19,
 "cap": 1,
-"start": 144002.97
+"start": 137090.99
 },
 {
 "title": "राम का शोक",
@@ -2444,14 +2444,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_205.mp3",
 "d": 643.99,
 "cap": 1,
-"start": 144233.16
+"start": 137321.18
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 144877.15
+"start": 137965.17
 },
 {
 "title": "सेना राम के पास",
@@ -2461,7 +2461,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_206.mp3",
 "d": 434.04,
 "cap": 1,
-"start": 144889.87
+"start": 137977.89
 },
 {
 "title": "माताओं से मिलन",
@@ -2471,7 +2471,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_207.mp3",
 "d": 721.58,
 "cap": 1,
-"start": 145323.91
+"start": 138411.93
 },
 {
 "title": "भरत की विनती",
@@ -2481,7 +2481,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_208.mp3",
 "d": 589.1,
 "cap": 1,
-"start": 146045.49
+"start": 139133.51
 },
 {
 "title": "जीवन और मृत्यु",
@@ -2491,14 +2491,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_209.mp3",
 "d": 556.88,
 "cap": 1,
-"start": 146634.59
+"start": 139722.61
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 147191.47
+"start": 140279.49
 },
 {
 "title": "सागर में दो लकड़ियाँ",
@@ -2508,7 +2508,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_210.mp3",
 "d": 467.34,
 "cap": 1,
-"start": 147207.26
+"start": 140295.28
 },
 {
 "title": "भरत की हठ",
@@ -2518,7 +2518,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_211.mp3",
 "d": 777.8,
 "cap": 1,
-"start": 147674.6
+"start": 140762.62
 },
 {
 "title": "राम का उत्तर",
@@ -2528,7 +2528,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_212.mp3",
 "d": 440.53,
 "cap": 1,
-"start": 148452.4
+"start": 141540.42
 },
 {
 "title": "जाबालि की बात",
@@ -2538,14 +2538,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_213.mp3",
 "d": 418.3,
 "cap": 1,
-"start": 148892.93
+"start": 141980.95
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 149311.23
+"start": 142399.25
 },
 {
 "title": "सत्य की महिमा",
@@ -2555,7 +2555,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_214.mp3",
 "d": 867.66,
 "cap": 1,
-"start": 149433.37
+"start": 142521.39
 },
 {
 "title": "इक्ष्वाकु वंश की कहानी",
@@ -2565,7 +2565,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_215.mp3",
 "d": 748.24,
 "cap": 1,
-"start": 150301.03
+"start": 143389.05
 },
 {
 "title": "भरत का धरना",
@@ -2575,7 +2575,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_216.mp3",
 "d": 679.94,
 "cap": 1,
-"start": 151049.27
+"start": 144137.29
 },
 {
 "title": "राम की खड़ाऊँ",
@@ -2585,14 +2585,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_217.mp3",
 "d": 686.92,
 "cap": 1,
-"start": 151729.21
+"start": 144817.23
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 152416.13
+"start": 145504.15
 },
 {
 "title": "भरत का लौटना",
@@ -2602,7 +2602,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_218.mp3",
 "d": 525.44,
 "cap": 1,
-"start": 152420.59
+"start": 145508.61
 },
 {
 "title": "सूनी अयोध्या",
@@ -2612,7 +2612,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_219.mp3",
 "d": 669.42,
 "cap": 1,
-"start": 152946.03
+"start": 146034.05
 },
 {
 "title": "नंदिग्राम",
@@ -2622,7 +2622,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_220.mp3",
 "d": 579.44,
 "cap": 1,
-"start": 153615.45
+"start": 146703.47
 },
 {
 "title": "ऋषियों की चिंता",
@@ -2632,14 +2632,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_221.mp3",
 "d": 573.87,
 "cap": 1,
-"start": 154194.89
+"start": 147282.91
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 154768.76
+"start": 147856.78
 },
 {
 "title": "माता अनसूया",
@@ -2649,7 +2649,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_222.mp3",
 "d": 625.78,
 "cap": 1,
-"start": 154782.04
+"start": 147870.06
 },
 {
 "title": "अनसूया का उपहार",
@@ -2659,7 +2659,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_223.mp3",
 "d": 557.55,
 "cap": 1,
-"start": 155407.82
+"start": 148495.84
 },
 {
 "title": "सीता की कहानी",
@@ -2669,7 +2669,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_224.mp3",
 "d": 600.15,
 "cap": 1,
-"start": 155965.37
+"start": 149053.39
 },
 {
 "title": "दंडक वन की ओर",
@@ -2679,14 +2679,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-ayodhya/audio/ep_225.mp3",
 "d": 488.73,
 "cap": 1,
-"start": 156565.52
+"start": 149653.54
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 157054.25
+"start": 150142.27
 },
 {
 "title": "दंडकारण्य में राम",
@@ -2696,7 +2696,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_226.mp3",
 "d": 520.63,
 "cap": 1,
-"start": 157170.39
+"start": 150258.41
 },
 {
 "title": "विराध राक्षस",
@@ -2706,7 +2706,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_227.mp3",
 "d": 568.17,
 "cap": 1,
-"start": 157691.02
+"start": 150779.04
 },
 {
 "title": "विराध से युद्ध",
@@ -2716,7 +2716,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_228.mp3",
 "d": 563.78,
 "cap": 1,
-"start": 158259.19
+"start": 151347.21
 },
 {
 "title": "विराध का उद्धार",
@@ -2726,14 +2726,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_229.mp3",
 "d": 770.41,
 "cap": 1,
-"start": 158822.97
+"start": 151910.99
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 159593.38
+"start": 152681.4
 },
 {
 "title": "इंद्र का रथ",
@@ -2743,7 +2743,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_230.mp3",
 "d": 515.46,
 "cap": 1,
-"start": 159606.1
+"start": 152694.12
 },
 {
 "title": "शरभंग ऋषि",
@@ -2753,7 +2753,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_231.mp3",
 "d": 432.93,
 "cap": 1,
-"start": 160121.56
+"start": 153209.58
 },
 {
 "title": "मुनियों की पुकार",
@@ -2763,7 +2763,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_232.mp3",
 "d": 579.06,
 "cap": 1,
-"start": 160554.49
+"start": 153642.51
 },
 {
 "title": "सुतीक्ष्ण का आश्रम",
@@ -2773,14 +2773,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_233.mp3",
 "d": 535.66,
 "cap": 1,
-"start": 161133.55
+"start": 154221.57
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 161669.21
+"start": 154757.23
 },
 {
 "title": "सुतीक्ष्ण से विदा",
@@ -2790,7 +2790,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_234.mp3",
 "d": 442.86,
 "cap": 1,
-"start": 161685.0
+"start": 154773.02
 },
 {
 "title": "सीता की सलाह",
@@ -2800,7 +2800,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_235.mp3",
 "d": 729.45,
 "cap": 1,
-"start": 162127.86
+"start": 155215.88
 },
 {
 "title": "राम का वचन",
@@ -2810,7 +2810,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_236.mp3",
 "d": 507.05,
 "cap": 1,
-"start": 162857.31
+"start": 155945.33
 },
 {
 "title": "पंचाप्सर सरोवर",
@@ -2820,14 +2820,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_237.mp3",
 "d": 597.18,
 "cap": 1,
-"start": 163364.36
+"start": 156452.38
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 163961.54
+"start": 157049.56
 },
 {
 "title": "अगस्त्य की राह",
@@ -2837,7 +2837,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_238.mp3",
 "d": 535.06,
 "cap": 1,
-"start": 164081.68
+"start": 157169.7
 },
 {
 "title": "वातापि और इल्वल",
@@ -2847,7 +2847,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_239.mp3",
 "d": 493.01,
 "cap": 1,
-"start": 164616.74
+"start": 157704.76
 },
 {
 "title": "अगस्त्य का आश्रम",
@@ -2857,7 +2857,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_240.mp3",
 "d": 409.19,
 "cap": 1,
-"start": 165109.75
+"start": 158197.77
 },
 {
 "title": "अगस्त्य से मिलन",
@@ -2867,14 +2867,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_241.mp3",
 "d": 791.53,
 "cap": 1,
-"start": 165518.94
+"start": 158606.96
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 166310.47
+"start": 159398.49
 },
 {
 "title": "पंचवटी का पता",
@@ -2884,7 +2884,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_242.mp3",
 "d": 550.26,
 "cap": 1,
-"start": 166314.93
+"start": 159402.95
 },
 {
 "title": "जटायु से भेंट",
@@ -2894,7 +2894,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_243.mp3",
 "d": 423.68,
 "cap": 1,
-"start": 166865.19
+"start": 159953.21
 },
 {
 "title": "जटायु का वचन",
@@ -2904,7 +2904,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_244.mp3",
 "d": 377.93,
 "cap": 1,
-"start": 167288.87
+"start": 160376.89
 },
 {
 "title": "पंचवटी की कुटिया",
@@ -2914,14 +2914,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_245.mp3",
 "d": 661.84,
 "cap": 1,
-"start": 167666.8
+"start": 160754.82
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 168328.64
+"start": 161416.66
 },
 {
 "title": "हेमंत की सुबह",
@@ -2931,7 +2931,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_246.mp3",
 "d": 441.97,
 "cap": 1,
-"start": 168341.92
+"start": 161429.94
 },
 {
 "title": "भरत की याद",
@@ -2941,7 +2941,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_247.mp3",
 "d": 509.84,
 "cap": 1,
-"start": 168783.89
+"start": 161871.91
 },
 {
 "title": "शूर्पणखा का आना",
@@ -2951,7 +2951,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_248.mp3",
 "d": 602.62,
 "cap": 1,
-"start": 169293.73
+"start": 162381.75
 },
 {
 "title": "शूर्पणखा का क्रोध",
@@ -2961,14 +2961,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_249.mp3",
 "d": 563.68,
 "cap": 1,
-"start": 169896.35
+"start": 162984.37
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 170460.03
+"start": 163548.05
 },
 {
 "title": "खर का क्रोध",
@@ -2978,7 +2978,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_250.mp3",
 "d": 542.0,
 "cap": 1,
-"start": 170571.17
+"start": 163659.19
 },
 {
 "title": "चौदह राक्षस",
@@ -2988,7 +2988,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_251.mp3",
 "d": 539.84,
 "cap": 1,
-"start": 171113.17
+"start": 164201.19
 },
 {
 "title": "शूर्पणखा के ताने",
@@ -2998,7 +2998,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_252.mp3",
 "d": 474.3,
 "cap": 1,
-"start": 171653.01
+"start": 164741.03
 },
 {
 "title": "खर की सेना",
@@ -3008,14 +3008,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_253.mp3",
 "d": 527.66,
 "cap": 1,
-"start": 172127.31
+"start": 165215.33
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 172654.97
+"start": 165742.99
 },
 {
 "title": "अपशकुन",
@@ -3025,7 +3025,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_254.mp3",
 "d": 735.49,
 "cap": 1,
-"start": 172667.69
+"start": 165755.71
 },
 {
 "title": "राम का कवच",
@@ -3035,7 +3035,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_255.mp3",
 "d": 761.33,
 "cap": 1,
-"start": 173403.18
+"start": 166491.2
 },
 {
 "title": "अकेले राम का युद्ध",
@@ -3045,7 +3045,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_256.mp3",
 "d": 563.86,
 "cap": 1,
-"start": 174164.51
+"start": 167252.53
 },
 {
 "title": "गांधर्व अस्त्र",
@@ -3055,14 +3055,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_257.mp3",
 "d": 461.32,
 "cap": 1,
-"start": 174728.37
+"start": 167816.39
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 175189.69
+"start": 168277.71
 },
 {
 "title": "दूषण का अंत",
@@ -3072,7 +3072,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_258.mp3",
 "d": 812.09,
 "cap": 1,
-"start": 175205.48
+"start": 168293.5
 },
 {
 "title": "त्रिशिरा का वध",
@@ -3082,7 +3082,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_259.mp3",
 "d": 438.88,
 "cap": 1,
-"start": 176017.57
+"start": 169105.59
 },
 {
 "title": "खर और राम",
@@ -3092,7 +3092,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_260.mp3",
 "d": 706.66,
 "cap": 1,
-"start": 176456.45
+"start": 169544.47
 },
 {
 "title": "खर की गदा",
@@ -3102,14 +3102,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_261.mp3",
 "d": 611.36,
 "cap": 1,
-"start": 177163.11
+"start": 170251.13
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 177774.47
+"start": 170862.49
 },
 {
 "title": "खर का अंतिम वार",
@@ -3119,7 +3119,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_262.mp3",
 "d": 499.06,
 "cap": 1,
-"start": 177896.61
+"start": 170984.63
 },
 {
 "title": "खर का वध",
@@ -3129,7 +3129,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_263.mp3",
 "d": 414.61,
 "cap": 1,
-"start": 178395.67
+"start": 171483.69
 },
 {
 "title": "अकंपन लंका में",
@@ -3139,7 +3139,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_264.mp3",
 "d": 705.74,
 "cap": 1,
-"start": 178810.28
+"start": 171898.3
 },
 {
 "title": "मारीच की चेतावनी",
@@ -3149,14 +3149,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_265.mp3",
 "d": 414.39,
 "cap": 1,
-"start": 179516.02
+"start": 172604.04
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 179930.41
+"start": 173018.43
 },
 {
 "title": "रावण की सभा",
@@ -3166,7 +3166,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_266.mp3",
 "d": 548.63,
 "cap": 1,
-"start": 179934.87
+"start": 173022.89
 },
 {
 "title": "शूर्पणखा की फटकार",
@@ -3176,7 +3176,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_267.mp3",
 "d": 563.43,
 "cap": 1,
-"start": 180483.5
+"start": 173571.52
 },
 {
 "title": "रावण का प्रश्न",
@@ -3186,7 +3186,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_268.mp3",
 "d": 583.36,
 "cap": 1,
-"start": 181046.93
+"start": 174134.95
 },
 {
 "title": "समुद्र के पार",
@@ -3196,14 +3196,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_269.mp3",
 "d": 559.21,
 "cap": 1,
-"start": 181630.29
+"start": 174718.31
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 182189.5
+"start": 175277.52
 },
 {
 "title": "गरुड़ का बरगद",
@@ -3213,7 +3213,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_270.mp3",
 "d": 357.25,
 "cap": 1,
-"start": 182202.78
+"start": 175290.8
 },
 {
 "title": "रावण की योजना",
@@ -3223,7 +3223,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_271.mp3",
 "d": 534.06,
 "cap": 1,
-"start": 182560.03
+"start": 175648.05
 },
 {
 "title": "धर्म का रूप, राम",
@@ -3233,7 +3233,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_272.mp3",
 "d": 581.9,
 "cap": 1,
-"start": 183094.09
+"start": 176182.11
 },
 {
 "title": "बालक राम का बाण",
@@ -3243,14 +3243,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_273.mp3",
 "d": 712.85,
 "cap": 1,
-"start": 183675.99
+"start": 176764.01
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 184388.84
+"start": 177476.86
 },
 {
 "title": "हर पेड़ में राम",
@@ -3260,7 +3260,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_274.mp3",
 "d": 563.87,
 "cap": 1,
-"start": 184504.98
+"start": 177593.0
 },
 {
 "title": "रावण की धमकी",
@@ -3270,7 +3270,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_275.mp3",
 "d": 609.26,
 "cap": 1,
-"start": 185068.85
+"start": 178156.87
 },
 {
 "title": "मारीच का उत्तर",
@@ -3280,7 +3280,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_276.mp3",
 "d": 445.55,
 "cap": 1,
-"start": 185678.11
+"start": 178766.13
 },
 {
 "title": "सोने का हिरन",
@@ -3290,14 +3290,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_277.mp3",
 "d": 739.57,
 "cap": 1,
-"start": 186123.66
+"start": 179211.68
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 186863.23
+"start": 179951.25
 },
 {
 "title": "सीता की इच्छा",
@@ -3307,7 +3307,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_278.mp3",
 "d": 515.4,
 "cap": 1,
-"start": 186875.95
+"start": 179963.97
 },
 {
 "title": "राम का निश्चय",
@@ -3317,7 +3317,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_279.mp3",
 "d": 596.32,
 "cap": 1,
-"start": 187391.35
+"start": 180479.37
 },
 {
 "title": "मारीच का अंत",
@@ -3327,7 +3327,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_280.mp3",
 "d": 573.8,
 "cap": 1,
-"start": 187987.67
+"start": 181075.69
 },
 {
 "title": "झूठी पुकार",
@@ -3337,14 +3337,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_281.mp3",
 "d": 447.66,
 "cap": 1,
-"start": 188561.47
+"start": 181649.49
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 189009.13
+"start": 182097.15
 },
 {
 "title": "लक्ष्मण का जाना",
@@ -3354,7 +3354,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_282.mp3",
 "d": 473.86,
 "cap": 1,
-"start": 189024.92
+"start": 182112.94
 },
 {
 "title": "साधु के वेश में",
@@ -3364,7 +3364,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_283.mp3",
 "d": 835.57,
 "cap": 1,
-"start": 189498.78
+"start": 182586.8
 },
 {
 "title": "सीता का परिचय",
@@ -3374,7 +3374,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_284.mp3",
 "d": 667.23,
 "cap": 1,
-"start": 190334.35
+"start": 183422.37
 },
 {
 "title": "सीता का उत्तर",
@@ -3384,14 +3384,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_285.mp3",
 "d": 475.38,
 "cap": 1,
-"start": 191001.58
+"start": 184089.6
 },
 {
 "title": "शबरी की प्रतीक्षा",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Shabari.mp3",
 "d": 120.14,
-"start": 191476.96
+"start": 184564.98
 },
 {
 "title": "रावण की डींगें",
@@ -3401,7 +3401,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_286.mp3",
 "d": 534.31,
 "cap": 1,
-"start": 191597.1
+"start": 184685.12
 },
 {
 "title": "सीता हरण",
@@ -3411,7 +3411,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_287.mp3",
 "d": 488.1,
 "cap": 1,
-"start": 192131.41
+"start": 185219.43
 },
 {
 "title": "सीता की पुकार",
@@ -3421,7 +3421,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_288.mp3",
 "d": 413.95,
 "cap": 1,
-"start": 192619.51
+"start": 185707.53
 },
 {
 "title": "जटायु की ललकार",
@@ -3431,14 +3431,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_289.mp3",
 "d": 639.78,
 "cap": 1,
-"start": 193033.46
+"start": 186121.48
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 193673.24
+"start": 186761.26
 },
 {
 "title": "जटायु का युद्ध",
@@ -3448,7 +3448,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_290.mp3",
 "d": 443.33,
 "cap": 1,
-"start": 193677.7
+"start": 186765.72
 },
 {
 "title": "जटायु का बलिदान",
@@ -3458,7 +3458,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_291.mp3",
 "d": 579.43,
 "cap": 1,
-"start": 194121.03
+"start": 187209.05
 },
 {
 "title": "आकाश में सीता",
@@ -3468,7 +3468,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_292.mp3",
 "d": 489.05,
 "cap": 1,
-"start": 194700.46
+"start": 187788.48
 },
 {
 "title": "पृथ्वी का शोक",
@@ -3478,14 +3478,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_293.mp3",
 "d": 497.2,
 "cap": 1,
-"start": 195189.51
+"start": 188277.53
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 195686.71
+"start": 188774.73
 },
 {
 "title": "सीता की फटकार",
@@ -3495,7 +3495,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_294.mp3",
 "d": 576.9,
 "cap": 1,
-"start": 195699.99
+"start": 188788.01
 },
 {
 "title": "लंका में सीता",
@@ -3505,7 +3505,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_295.mp3",
 "d": 659.38,
 "cap": 1,
-"start": 196276.89
+"start": 189364.91
 },
 {
 "title": "रावण का वैभव",
@@ -3515,7 +3515,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_296.mp3",
 "d": 795.5,
 "cap": 1,
-"start": 196936.27
+"start": 190024.29
 },
 {
 "title": "अशोक वाटिका",
@@ -3525,14 +3525,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_297.mp3",
 "d": 785.88,
 "cap": 1,
-"start": 197731.77
+"start": 190819.79
 },
 {
 "title": "भरत की खड़ाऊँ",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Bharat.mp3",
 "d": 111.14,
-"start": 198517.65
+"start": 191605.67
 },
 {
 "title": "राम की वापसी",
@@ -3542,7 +3542,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_298.mp3",
 "d": 532.05,
 "cap": 1,
-"start": 198628.79
+"start": 191716.81
 },
 {
 "title": "सूना आश्रम",
@@ -3552,7 +3552,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_299.mp3",
 "d": 456.04,
 "cap": 1,
-"start": 199160.84
+"start": 192248.86
 },
 {
 "title": "लक्ष्मण का दुख",
@@ -3562,7 +3562,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_300.mp3",
 "d": 595.97,
 "cap": 1,
-"start": 199616.88
+"start": 192704.9
 },
 {
 "title": "पेड़ों से पूछते राम",
@@ -3572,14 +3572,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_301.mp3",
 "d": 492.5,
 "cap": 1,
-"start": 200212.85
+"start": 193300.87
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_08_Sharing.mp3",
 "d": 12.72,
-"start": 200705.35
+"start": 193793.37
 },
 {
 "title": "हे मृग, बताओ",
@@ -3589,7 +3589,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_302.mp3",
 "d": 382.7,
 "cap": 1,
-"start": 200718.07
+"start": 193806.09
 },
 {
 "title": "कहाँ हो सीता",
@@ -3599,7 +3599,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_303.mp3",
 "d": 663.33,
 "cap": 1,
-"start": 201100.77
+"start": 194188.79
 },
 {
 "title": "राम का विलाप",
@@ -3609,7 +3609,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_304.mp3",
 "d": 439.83,
 "cap": 1,
-"start": 201764.1
+"start": 194852.12
 },
 {
 "title": "सूरज और हवा से प्रश्न",
@@ -3619,14 +3619,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_305.mp3",
 "d": 567.05,
 "cap": 1,
-"start": 202203.93
+"start": 195291.95
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_10_AI_Disclosure.mp3",
 "d": 15.79,
-"start": 202770.98
+"start": 195859.0
 },
 {
 "title": "हिरनों का इशारा",
@@ -3636,7 +3636,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_306.mp3",
 "d": 653.11,
 "cap": 1,
-"start": 202786.77
+"start": 195874.79
 },
 {
 "title": "युद्ध के निशान",
@@ -3646,7 +3646,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_307.mp3",
 "d": 546.07,
 "cap": 1,
-"start": 203439.88
+"start": 196527.9
 },
 {
 "title": "राम का क्रोध",
@@ -3656,7 +3656,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_308.mp3",
 "d": 494.4,
 "cap": 1,
-"start": 203985.95
+"start": 197073.97
 },
 {
 "title": "लक्ष्मण की विनती",
@@ -3666,14 +3666,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_309.mp3",
 "d": 400.41,
 "cap": 1,
-"start": 204480.35
+"start": 197568.37
 },
 {
 "title": "केवट की भक्ति",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Kevat.mp3",
 "d": 122.14,
-"start": 204880.76
+"start": 197968.78
 },
 {
 "title": "धीरज की सीख",
@@ -3683,7 +3683,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_310.mp3",
 "d": 478.56,
 "cap": 1,
-"start": 205002.9
+"start": 198090.92
 },
 {
 "title": "घायल जटायु",
@@ -3693,7 +3693,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_311.mp3",
 "d": 634.7,
 "cap": 1,
-"start": 205481.46
+"start": 198569.48
 },
 {
 "title": "जटायु की अंतिम बात",
@@ -3703,7 +3703,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_312.mp3",
 "d": 419.67,
 "cap": 1,
-"start": 206116.16
+"start": 199204.18
 },
 {
 "title": "जटायु की विदाई",
@@ -3713,14 +3713,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_313.mp3",
 "d": 465.56,
 "cap": 1,
-"start": 206535.83
+"start": 199623.85
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_06_Station_ID.mp3",
 "d": 4.46,
-"start": 207001.39
+"start": 200089.41
 },
 {
 "title": "क्रौंच वन",
@@ -3730,7 +3730,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_314.mp3",
 "d": 512.8,
 "cap": 1,
-"start": 207005.85
+"start": 200093.87
 },
 {
 "title": "कबंध की पकड़",
@@ -3740,7 +3740,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_315.mp3",
 "d": 628.61,
 "cap": 1,
-"start": 207518.65
+"start": 200606.67
 },
 {
 "title": "कबंध की भुजाएँ",
@@ -3750,7 +3750,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_316.mp3",
 "d": 435.59,
 "cap": 1,
-"start": 208147.26
+"start": 201235.28
 },
 {
 "title": "कबंध का शाप",
@@ -3760,14 +3760,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_317.mp3",
 "d": 731.07,
 "cap": 1,
-"start": 208582.85
+"start": 201670.87
 },
 {
 "title": "RJ अनन्या",
 "sub": "Puraanic",
 "file": "audio/RJ_09_Background.mp3",
 "d": 13.28,
-"start": 209313.92
+"start": 202401.94
 },
 {
 "title": "सुग्रीव का पता",
@@ -3777,7 +3777,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_318.mp3",
 "d": 597.36,
 "cap": 1,
-"start": 209327.2
+"start": 202415.22
 },
 {
 "title": "पंपा की राह",
@@ -3787,7 +3787,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_319.mp3",
 "d": 585.88,
 "cap": 1,
-"start": 209924.56
+"start": 203012.58
 },
 {
 "title": "ऋष्यमूक पर्वत",
@@ -3797,7 +3797,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_320.mp3",
 "d": 424.73,
 "cap": 1,
-"start": 210510.44
+"start": 203598.46
 },
 {
 "title": "शबरी",
@@ -3807,14 +3807,14 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_321.mp3",
 "d": 769.11,
 "cap": 1,
-"start": 210935.17
+"start": 204023.19
 },
 {
 "title": "हनुमान जी और संजीवनी",
 "sub": "रामायण कथा",
 "file": "audio/Ramayan_Katha_Sanjivani.mp3",
 "d": 116.14,
-"start": 211704.28
+"start": 204792.3
 },
 {
 "title": "पंपा सरोवर",
@@ -3824,7 +3824,7 @@
 "file": "https://subscriptionmanager26-png.github.io/bhakti-radio-aranya/audio/ep_322.mp3",
 "d": 666.78,
 "cap": 1,
-"start": 211820.42
+"start": 204908.44
 }
 ]
 }
