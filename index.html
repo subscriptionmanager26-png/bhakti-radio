@@ -23,6 +23,7 @@
 [data-k="1"]{--c1:#C8551F;--c2:#80270F;--c3:#360F0C}
 [data-k="2"]{--c1:#A24A78;--c2:#3B3168;--c3:#10142F}
 [data-k="3"]{--c1:#4C8557;--c2:#17483F;--c3:#07211D}
+[data-k="4"]{--c1:#3E7CA6;--c2:#1C4566;--c3:#091D30}
 *{box-sizing:border-box;margin:0;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
@@ -183,10 +184,11 @@ const T = {
   inapp:'The radio may stop inside WhatsApp. Open it in Chrome or Safari.',openChrome:'Open in Chrome',
   shareText:'Ram Ram 🙏 Listen to the whole Valmiki Ramayan, every shloka with its meaning in Hindi. 24 hours a day, free.'}
 };
-const KAND = {'बाल काण्ड':1,'अयोध्या काण्ड':2,'अरण्य काण्ड':3};
+const KAND = {'बाल काण्ड':1,'अयोध्या काण्ड':2,'अरण्य काण्ड':3,'किष्किन्धा काण्ड':4};
 let lang = localStorage.getItem('br_lang') || 'hi', state = 'idle', words = localStorage.getItem('pu_cc') !== '0';
 let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0, heard = false;
 const sched = {on:false, epoch:0, total:0, items:[]};
+let switched = 0, closing = -1;                  // when the source last changed; the item whose end is timed
 let cur = -1, live = true, resumeAt = 0;     // item index; following the clock or a chosen episode; where a paused episode continues
 const wide = matchMedia('(min-width:900px)');
 const clock = s => { s = Math.max(0, Math.round(s)); return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); };
@@ -338,12 +340,48 @@ function onAir(){                                // which item the clock is on, 
   while(i + 1 < sched.items.length && sched.items[i+1].start <= t) i++;
   return {i, at: Math.min(t - sched.items[i].start, sched.items[i].d - 1)};
 }
+function after(i){                               // what follows item i
+  i = (i + 1) % sched.items.length;
+  if(!live) while(!sched.items[i].no) i = (i + 1) % sched.items.length;    // a chosen episode is followed by the next episode
+  return i;
+}
+// A locked phone puts the page to sleep as soon as the sound stops, before the next file could arrive from the network.
+// So the next items are fetched whole while this one still plays, and the switch is made just before its end.
+const held = new Map();                          // item index -> {url} once fetched, {failed: time} if it did not work
+function upNext(i){                              // the following items, past any short clip, up to a full episode
+  const out = [];
+  do out.push(i = after(i)); while(sched.items[i].d < 90 && out.length < 4);
+  return out;
+}
+function hold(i){
+  const old = held.get(i);
+  if(old && !(old.failed && Date.now() - old.failed > 8000)) return;
+  const h = {}; held.set(i, h);
+  fetch(sched.items[i].file, window.AbortSignal && AbortSignal.timeout ? {signal: AbortSignal.timeout(120000)} : {})
+    .then(r => { if(!r.ok) throw 0; return r.blob(); })
+    .then(b => { if(held.get(i) === h) h.url = URL.createObjectURL(new Blob([b], {type:'audio/mpeg'})); })
+    .catch(() => h.failed = Date.now());
+}
 function load(i, at){
-  show(i); resumeAt = at; position(at);
-  const it = sched.items[i];
-  audio.src = it.file + (at > 1 ? '#t=' + at.toFixed(1) : '');
-  if(at > 1) audio.addEventListener('loadedmetadata', () => { if(Math.abs(audio.currentTime - at) > 2) audio.currentTime = at; }, {once:true});
+  show(i); resumeAt = at; position(at); switched = Date.now();
+  const it = sched.items[i], h = held.get(i);
+  audio.src = (h && h.url || it.file) + (at > 1 ? '#t=' + at.toFixed(1) : '');
+  const src = audio.src;
+  if(at > 1) audio.addEventListener('loadedmetadata', () => { if(audio.src === src && Math.abs(audio.currentTime - at) > 2) audio.currentTime = at; }, {once:true});
+  const keep = [i, ...upNext(i)];
+  for(const [k, x] of held) if(!keep.includes(k)){ if(x.url) URL.revokeObjectURL(x.url); held.delete(k); }
   getCaps((i + 1) % sched.items.length);
+}
+function advance(){ load(after(cur), 0); go(); }
+function prepare(){                              // called while playing
+  const left = (audio.duration || sched.items[cur].d) - audio.currentTime;
+  if(left > 300) return;
+  upNext(cur).forEach(hold);
+  const h = held.get(after(cur)), from = cur;
+  if(left < 1.3 && h && h.url && closing !== from){
+    closing = from;
+    setTimeout(() => { closing = -1; if(!userPaused && cur === from && !audio.paused && audio.duration - audio.currentTime < .6) advance(); }, Math.max(0, left - .2) * 1000);
+  }
 }
 function start(){
   if(!sched.on) return setState('unconfigured');
@@ -357,6 +395,7 @@ function go(){
   const p = audio.play();
   if(p) p.catch(e => {
     if(e.name === 'AbortError') return;          // replaced by a newer choice
+    if(e.name === 'NotAllowedError' && document.hidden && heard) return setState('reconnecting');     // carries on when the page is seen again
     if(e.name === 'NotAllowedError'){ userPaused = true; return setState('idle'); }
     retry();
   });
@@ -392,18 +431,16 @@ audio.addEventListener('waiting', () => { if(!userPaused) lastAdvance = Date.now
 audio.addEventListener('timeupdate', () => {
   if(userPaused || audio.currentTime === lastTime) return;
   lastTime = audio.currentTime; lastAdvance = Date.now();
-  if(audio.currentTime > 0){ resumeAt = audio.currentTime; position(resumeAt); }
+  if(audio.currentTime > 0){ resumeAt = audio.currentTime; position(resumeAt); prepare(); }
 });
-audio.addEventListener('ended', () => {          // straight on to the next one, also with the phone locked
-  if(userPaused) return;
-  let i = (cur + 1) % sched.items.length;
-  if(!live) while(!sched.items[i].no) i = (i + 1) % sched.items.length;    // a chosen episode is followed by the next episode
-  load(i, 0); go();
-});
+audio.addEventListener('ended', () => { if(!userPaused) advance(); });
 audio.addEventListener('error', () => { if(!userPaused && audio.getAttribute('src')) retry(); });
 audio.addEventListener('pause', () => {          // paused from the lock screen, headphones or by a call
-  if(!userPaused && audio.getAttribute('src') && !audio.ended && state==='playing'){ userPaused = true; setState('paused'); }
+  const settle = () => { if(!userPaused && audio.paused && audio.getAttribute('src') && !audio.ended && state==='playing'){ userPaused = true; setState('paused'); } };
+  if(Date.now() - switched < 700) setTimeout(settle, 800); else settle();      // a change of episode is not a pause
 });
+document.addEventListener('visibilitychange', () => { if(!document.hidden && !userPaused && audio.paused){ attempt = 0; start(); } });
+if(navigator.audioSession) try{ navigator.audioSession.type = 'playback'; }catch(_){}
 setInterval(() => { if(!userPaused && state==='playing' && Date.now()-lastAdvance > 15000) retry(); }, 5000);
 addEventListener('online', () => { if(!userPaused){ attempt = 0; start(); } });
 addEventListener('offline', () => { if(!userPaused && audio.readyState < 3) setState('offline'); });
