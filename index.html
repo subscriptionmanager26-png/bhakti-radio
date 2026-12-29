@@ -19,6 +19,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&display=swap">
 <style>
+/* the tab bar */
+:root{--nav:calc(60px + env(safe-area-inset-bottom));--mini:64px}
 :root{--c1:#B9471F;--c2:#7A2414;--c3:#34100E;--hot:#FFD666;--faint:#ffffff2b;color-scheme:dark}
 [data-k="1"]{--c1:#C8551F;--c2:#80270F;--c3:#360F0C}
 [data-k="2"]{--c1:#A24A78;--c2:#3B3168;--c3:#10142F}
@@ -36,7 +38,7 @@ button,a{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:po
 svg{display:block}svg:not([fill]){fill:currentColor}
 dialog:focus{outline:none}
 :focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
-.app{height:100%;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr);padding:calc(10px + env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left))}
+.app{position:fixed;inset:0 0 var(--nav) 0;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr);padding:calc(10px + env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) 6px max(22px,env(safe-area-inset-left))}
 header{display:flex;align-items:center;gap:10px;min-height:44px}
 h1{font-size:22px;font-weight:800;letter-spacing:-.01em;margin-right:auto}
 .pill{display:flex;align-items:center;gap:7px;height:32px;padding:0 13px;border-radius:16px;background:var(--faint);font-size:14px;font-weight:700}
@@ -90,6 +92,38 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radiu
 .tools .ic[aria-pressed=true]{color:var(--hot)}
 .tools .ic[disabled]{color:inherit;opacity:.35}
 .vol{display:none}
+/* tabs, the small player, and the other views */
+#tabs{position:fixed;inset:auto 0 0 0;height:var(--nav);padding:0 6px env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(4,1fr);background:#0006;border-top:1px solid #ffffff1f}
+#tabs button{display:grid;justify-items:center;align-content:center;gap:1px;font-size:13px;font-weight:600;color:#ffffffb8}
+#tabs svg{width:26px;height:26px}
+#tabs [aria-current]{color:var(--hot);font-weight:700}
+.view{position:fixed;inset:0 0 calc(var(--nav) + var(--mini)) 0;overflow-y:auto;overscroll-behavior:contain;padding:calc(18px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 28px max(20px,env(safe-area-inset-left))}
+.view>*{max-width:1180px;margin-inline:auto}
+.view p{opacity:.78}
+.view>.vh,.view>#find{margin-inline:auto}.view>#find{display:block}
+.vh{font-size:27px;font-weight:800;line-height:1.35;margin-bottom:8px;white-space:normal;text-wrap:balance}
+#mini{display:none;position:fixed;inset:auto 0 var(--nav) 0;height:var(--mini);padding:0 14px 0 max(14px,env(safe-area-inset-left));background:var(--c2);grid-template-columns:44px minmax(0,1fr) 48px;gap:12px;align-items:center;cursor:pointer}
+:root:not([data-tab=radio]) #mini{display:grid}
+:root:not([data-tab=radio]) #app{visibility:hidden}
+#mini img{width:44px;height:44px;border-radius:7px}
+#mopen{text-align:left;height:100%}
+#mini b,#mini small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#mini b{font-weight:700;font-size:16px}#mini small{font-size:14px;opacity:.8}
+#mplay{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--c2)}#mplay svg{width:28px;height:28px}
+#japa{display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+#japa .vh{align-self:flex-start}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px;align-self:stretch;flex:none}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:#ffffff1f;font-weight:600;font-size:15px}.chips [aria-pressed=true]{background:var(--hot);color:#3A1A00;font-weight:700}
+.mala{position:relative;width:min(100%,360px,52vh);aspect-ratio:1;touch-action:manipulation;user-select:none;-webkit-user-select:none;flex:none}
+.mala:focus-visible{border-radius:50%}
+.mala svg{position:absolute;inset:0;width:100%;height:100%;fill:#ffffff45}.mala .in{fill:var(--hot)}
+.mala b{position:absolute;inset:9%;border-radius:50%;background:#0000002e;display:grid;place-content:center;gap:2px;padding:20px;font-size:25px;font-weight:700;line-height:1.4;text-wrap:balance}
+.mala:active b{background:#ffffff1f}
+.mala em{font-style:normal;font-size:62px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--hot)}
+.say{font-size:17px;font-weight:600}
+.side{display:grid;gap:10px;justify-items:center;width:100%}
+.stats{display:flex;justify-content:center;gap:28px}.stats b{display:block;font-size:26px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}.stats span{font-size:14px;opacity:.78}
+.view .text{min-height:44px;padding:0 12px;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.view .n{font-size:14px}
 /* sheets */
 dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,640px);max-width:none;height:min(90%,860px);max-height:none;background:#1B1413;color:#fff;border-radius:18px 18px 0 0}
 [data-k="2"] dialog{background:#15162A}[data-k="3"] dialog{background:#0E1F1B}
@@ -114,7 +148,14 @@ dialog::backdrop{background:#0009}
 .ep b{font-weight:600;font-size:17px}
 .ep.on b,.ep.on span{color:var(--hot)}
 @media(min-width:900px){
-.app{padding:18px 48px 28px;grid-template:auto minmax(0,1fr) auto/minmax(320px,430px) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);max-width:1500px;margin:auto}
+:root{--nav:0px;--rail:96px;--mini:72px}
+#tabs{inset:0 auto 0 0;width:var(--rail);height:auto;padding:20px 8px;grid-template-columns:1fr;grid-auto-rows:76px;align-content:start;gap:6px;border:0;border-right:1px solid #ffffff1f;background:#0003}
+#tabs button{border-radius:14px}#tabs button:hover{background:#ffffff14}#tabs svg{width:28px;height:28px}
+.app{left:var(--rail)}.view{left:var(--rail);padding:34px 48px 40px}.vh{font-size:36px}#hub .lead{font-size:18px}
+#mini{left:var(--rail);padding:0 48px;grid-template-columns:52px minmax(0,1fr) 52px}#mini img{width:52px;height:52px}
+#rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));column-gap:44px}
+.chips{margin:0;padding:2px 0;justify-content:center;flex-wrap:wrap}
+.app{padding:18px 48px 28px;grid-template:auto minmax(0,1fr) auto/minmax(320px,430px) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);}
 header{grid-column:1/-1}h1{font-size:26px}
 .app .top,.cover .top{grid-column:1;grid-row:2;grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:22px;justify-items:start;align-items:end;padding:12px 0 0}
 .art{height:100%;width:100%;display:grid;place-items:end start;container-type:size}
@@ -151,11 +192,18 @@ dialog{margin:auto;border-radius:18px}}
 <div class="tools">
 <button class="ic" id="cc" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M5 4h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-6l-4.300 3.600c-.5.4-1.200.1-1.200-.6V18H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm1.500 4.500v2h11v-2zm0 4v2h7v-2z"/></svg><span data-i18n="captions"></span></button>
 <button class="ic" id="san" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="4"/><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="800" style="fill:var(--c2)">सं</text></svg><span data-i18n="sanskrit"></span></button>
-<button class="ic" id="eps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-i18n="episodes"></span></button>
 <a class="ic" id="share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg><span data-i18n="share"></span></a>
 </div></section>
 </main>
-<dialog id="list" tabindex="-1" autofocus aria-labelledby="lh"><div class="head"><h3 id="lh" data-i18n="episodes"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body"><div class="kands" id="kands"></div><input id="find" type="search" autocomplete="off"><div id="rows"></div></div></dialog>
+<section class="view" id="v-eps" hidden><h2 class="vh" data-i18n="episodes"></h2><div class="kands" id="kands"></div><input id="find" type="search" autocomplete="off"><div id="rows"></div></section>
+<section class="view" id="v-ask" hidden><div id="hub"></div></section>
+<section class="view" id="v-jap" hidden><div id="japa"></div></section>
+<div id="mini"><img id="mart" src="art/1.svg" alt=""><button id="mopen"><b id="mtitle"></b><small id="msub"></small></button><button id="mplay"><svg id="micon" viewBox="0 0 24 24"></svg></button></div>
+<nav id="tabs" aria-label="Puraanic">
+<button data-t="radio" data-h=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.600" fill="currentColor" stroke="none"/><path d="M7.800 16.200a6 6 0 0 1 0-8.400M16.200 7.800a6 6 0 0 1 0 8.400M4.900 19.100a10 10 0 0 1 0-14.200M19.100 4.900a10 10 0 0 1 0 14.200"/></svg><span></span></button>
+<button data-t="eps" data-h="episodes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span></span></button>
+<button data-t="ask" data-h="prashnavali"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.500 17h-19z"/><path d="M7.300 11.500h9.400L12 20z"/></svg><span></span></button>
+<button data-t="jap" data-h="jap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="3.600" r="1.900"/><circle cx="17.200" cy="5.500" r="1.900"/><circle cx="20" cy="10.200" r="1.900"/><circle cx="19" cy="15.500" r="1.900"/><circle cx="6.800" cy="5.500" r="1.900"/><circle cx="4" cy="10.200" r="1.900"/><circle cx="5" cy="15.500" r="1.900"/><circle cx="9.300" cy="18.900" r="1.900"/><circle cx="14.700" cy="18.900" r="1.900"/><path d="M12 19.500v3.500" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span></span></button></nav>
 <dialog id="info" tabindex="-1" autofocus aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
 <button class="row" id="lang"></button><button class="row" id="install" hidden data-i18n="install"></button>
 <p data-i18n="about"></p><p data-i18n="private"></p><p data-i18n="a2hs"></p></div></dialog>
@@ -228,15 +276,16 @@ function setState(s){
   $('status').className = s==='unconfigured' || s==='offline' ? 'err' : '';
   $('icon').innerHTML = s==='playing' ? ICON.pause : busy ? ICON.load : ICON.play;
   playBtn.setAttribute('aria-label', s==='playing' || busy ? d.pause : d.play);
-  playBtn.disabled = s==='unconfigured';
+  playBtn.disabled = $('mplay').disabled = s==='unconfigured'; $('micon').innerHTML = $('icon').innerHTML; $('mplay').setAttribute('aria-label', playBtn.getAttribute('aria-label')); miniText();
   if(s==='playing') heard = true;
   root.classList.toggle('playing', s==='playing'); root.classList.toggle('live', live);
   $('livetx').textContent = live ? d.live : d.golive;
   $('san').setAttribute('aria-pressed', !hindi);
-  for(const id of ['san','eps','prev','next','seek']) $(id).disabled = !sched.on;
+  for(const id of ['san','prev','next','seek']) $(id).disabled = !sched.on;
   if('mediaSession' in navigator) navigator.mediaSession.playbackState = s==='playing' ? 'playing' : 'paused';
   layout();
 }
+function miniText(){ const it = sched.items[cur] || {}, d = T[lang]; $('mtitle').textContent = it.title || d.def; $('msub').textContent = state === 'playing' ? (live ? d.live + ' · ' : '') + (it.kand || 'Puraanic') : d[state] || 'Puraanic'; }
 function layout(){                               // the cover fills the phone until there are words to show
   root.classList.toggle('cover', !(words && caps && (heard || wide.matches)));
   $('cc').setAttribute('aria-pressed', words); $('cc').disabled = !!(sched.items[cur] && !sched.items[cur].cap);
@@ -245,7 +294,7 @@ function renderMeta(){
   const it = sched.items[cur] || {}, d = T[lang], k = KAND[it.kand] || (it.title ? 0 : 1);
   $('title').textContent = it.title || d.def; $('sub').textContent = it.sub || 'Puraanic';
   root.dataset.k = k; const src = 'art/' + k + '.svg';
-  if($('art').getAttribute('src') !== src) $('art').src = src;
+  if($('art').getAttribute('src') !== src) $('art').src = $('mart').src = src; miniText();
   document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--c2').trim();
   document.title = it.title ? it.title + ' · Puraanic' : 'Puraanic · संपूर्ण रामायण पाठ';
   if('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: it.title || d.def, artist: it.sub || 'Puraanic',
@@ -524,7 +573,7 @@ $('golive').onclick = () => { if(live && !userPaused) return; if(!hindi){ hindi 
 if('mediaSession' in navigator) for(const [a, f] of [['play', start], ['pause', stop], ['previoustrack', () => step(-1)], ['nexttrack', () => step(1)], ['seekto', e => jump(e.seekTime)]])
   try{ navigator.mediaSession.setActionHandler(a, f); }catch(_){}
 addEventListener('keydown', e => {
-  if(e.target.closest('input,button,a,dialog') && e.key === ' ' || document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || !sched.on) return;
+  if(e.target.closest('input,button,a,dialog') && e.key === ' ' || document.querySelector('dialog[open]') || tab !== 'radio' || e.metaKey || e.ctrlKey || e.altKey || !sched.on) return;
   if(e.key === ' '){ e.preventDefault(); playBtn.click(); }
   else if(!e.target.closest('input') && e.key === 'ArrowRight') nudge(10);
   else if(!e.target.closest('input') && e.key === 'ArrowLeft') nudge(-10);
@@ -547,17 +596,17 @@ function drawList(){
     const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
     b.className = 'ep' + (i === cur ? ' on' : '');
     n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(len(it)/60) + ' ' + d.min;
-    b.append(n, t, m); b.onclick = () => { $('list').close(); choose(i); };
+    b.append(n, t, m); b.onclick = () => { nav('', true); choose(i); };
     box.append(b);
   });
   if(!box.firstChild){ const p = document.createElement('p'); p.textContent = d.none; p.style.padding = '18px 0'; box.append(p); }
 }
 $('find').oninput = drawList;
-$('eps').onclick = () => {
+function openList(){
+  if(!sched.on) return;
   shelf = (sched.items[cur] || {}).kand || shelf || sched.items.find(x => x.no).kand;
-  $('find').value = ''; drawList(); $('list').showModal();
-  const on = $('rows').querySelector('.on'); if(on) on.scrollIntoView({block:'center'});
-};
+  $('find').value = ''; drawList();
+}
 $('more').onclick = () => $('info').showModal();
 document.querySelectorAll('dialog').forEach(d => { d.querySelector('.x').onclick = () => d.close(); d.addEventListener('click', e => { if(e.target === d) d.close(); }); });
 
@@ -589,10 +638,12 @@ applyLang();
   try{ Object.assign(sched, await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json(), {on:true}); }catch(_){}
   setState(sched.on ? 'idle' : 'unconfigured');
   if(sched.on && !live){ hindi = true; const i = onAir().i; hindi = false; show(sched.items[i].no ? i : after(i)); position(0); }     // #sanskrit: the episode now on the radio, from its start
-  poll(); track('radio opened');
+  poll(); if(tab === 'eps') openList(); track('radio opened');
 })();
 if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
-<script src="shalaka.js"></script>
+<script src="prashna-data.js"></script>
+<script src="prashna.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
