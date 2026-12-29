@@ -5,10 +5,10 @@
 <script>if(location.hostname.endsWith('github.io')) location.replace('https://puraanic.com/' + location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Puraanic · संपूर्ण रामायण पाठ</title>
-<meta name="description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ और चलते शब्दों के साथ। Free 24/7 Ramayan radio with live captions.">
+<meta name="description" content="संपूर्ण वाल्मीकि रामायण हिंदी में, 24 घंटे, चलते शब्दों के साथ। Free 24/7 Ramayan radio with live captions.">
 <meta name="theme-color" content="#7A2414">
 <meta property="og:title" content="Puraanic · संपूर्ण रामायण पाठ">
-<meta property="og:description" content="वाल्मीकि रामायण का पाठ, 24 घंटे: हर श्लोक हिंदी अर्थ के साथ। बिल्कुल मुफ्त।">
+<meta property="og:description" content="संपूर्ण वाल्मीकि रामायण हिंदी में, 24 घंटे। बिल्कुल मुफ्त।">
 <meta property="og:image" content="https://puraanic.com/icon-512.png">
 <meta property="og:url" content="https://puraanic.com/">
 <link rel="canonical" href="https://puraanic.com/">
@@ -26,6 +26,7 @@
 [data-k="4"]{--c1:#3E7CA6;--c2:#1C4566;--c3:#091D30}
 [data-k="5"]{--c1:#C24A32;--c2:#5E1F45;--c3:#1A0D2E}
 [data-k="6"]{--c1:#B98A2C;--c2:#6E1B1F;--c3:#1C0A12}
+[data-k="7"]{--c1:#7565BE;--c2:#322C6E;--c3:#0E0C26}
 *{box-sizing:border-box;margin:0;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
@@ -149,6 +150,7 @@ dialog{margin:auto;border-radius:18px}}
 <div class="vol"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/></svg><input type="range" id="vol" min="0" max="1" step=".02" value="1" aria-label="आवाज़"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z"/><path d="M15 8.500a5 5 0 0 1 0 7M17.800 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
 <div class="tools">
 <button class="ic" id="cc" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M5 4h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-6l-4.300 3.600c-.5.4-1.200.1-1.200-.6V18H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm1.500 4.500v2h11v-2zm0 4v2h7v-2z"/></svg><span data-i18n="captions"></span></button>
+<button class="ic" id="san" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="4"/><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="800" style="fill:var(--c2)">सं</text></svg><span data-i18n="sanskrit"></span></button>
 <button class="ic" id="eps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-i18n="episodes"></span></button>
 <a class="ic" id="share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg><span data-i18n="share"></span></a>
 </div></section>
@@ -156,7 +158,7 @@ dialog{margin:auto;border-radius:18px}}
 <dialog id="list" tabindex="-1" autofocus aria-labelledby="lh"><div class="head"><h3 id="lh" data-i18n="episodes"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body"><div class="kands" id="kands"></div><input id="find" type="search" autocomplete="off"><div id="rows"></div></div></dialog>
 <dialog id="info" tabindex="-1" autofocus aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
 <button class="row" id="lang"></button><button class="row" id="install" hidden data-i18n="install"></button>
-<p data-i18n="about"></p><p data-i18n="a2hs"></p></div></dialog>
+<p data-i18n="about"></p><p data-i18n="private"></p><p data-i18n="a2hs"></p></div></dialog>
 <audio id="audio" preload="none"></audio>
 <script>
 /* ===== CONFIG ===== */
@@ -170,28 +172,38 @@ const $ = id => document.getElementById(id), root = document.documentElement;
 const audio = $('audio'), playBtn = $('play'), lyr = $('lyr');
 const T = {
  hi:{captions:'शब्द',episodes:'सभी कड़ियाँ',live:'लाइव',golive:'लाइव सुनें',share:'शेयर करें',install:'होम स्क्रीन पर जोड़ें',other:'English में देखें',
-  aboutTitle:'Puraanic के बारे में',about:'यहाँ वाल्मीकि रामायण का पाठ चौबीसों घंटे चलता है: पहले संस्कृत श्लोक, फिर उनका हिंदी अर्थ। यह बिल्कुल मुफ्त है। आवाज़ें और हिंदी अर्थ AI की सहायता से बने हैं, इसलिए उच्चारण या अर्थ में भूल हो सकती है।',
+  aboutTitle:'Puraanic के बारे में',about:'यहाँ वाल्मीकि रामायण का पाठ चौबीसों घंटे हिंदी में चलता है। श्लोक भी सुनने हों तो “संस्कृत सहित” दबाएँ: पहले संस्कृत श्लोक, फिर उनका हिंदी अर्थ। यह बिल्कुल मुफ्त है। आवाज़ें और हिंदी अर्थ AI की सहायता से बने हैं, इसलिए उच्चारण या अर्थ में भूल हो सकती है।',
   a2hs:'होम स्क्रीन पर जोड़ने के लिए: Android में Chrome का ⋮ मेनू खोलें, iPhone में Safari का शेयर बटन दबाएँ।',
   idle:'सुनने के लिए दबाएँ',loading:'जुड़ रहे हैं…',playing:'',paused:'रुका हुआ है',reconnecting:'फिर जुड़ रहे हैं…',
   offline:'इंटरनेट बंद है',unconfigured:'अभी नहीं खुल पाया, थोड़ी देर बाद आएँ',play:'सुनें',pause:'रोकें',prev:'पिछली कड़ी',next:'अगली कड़ी',min:'मि',count:'कड़ियाँ',def:'रामायण पाठ',find:'कड़ी का नाम या नंबर',none:'ऐसी कोई कड़ी नहीं मिली',
-  verse:'श्लोक',meaning:'अर्थ',
+  verse:'श्लोक',meaning:'अर्थ',sanskrit:'संस्कृत सहित',private:'सुनने वालों की गिनती और सुनने का समय PostHog से नापा जाता है। इसके लिए इस ब्राउज़र में एक बेतरतीब नंबर रखा जाता है, नाम या पहचान नहीं।',
   inapp:'WhatsApp के अंदर रेडियो रुक सकता है। इसे Chrome या Safari में खोलें।',openChrome:'Chrome में खोलें',
-  shareText:'राम राम 🙏 सुनिए संपूर्ण वाल्मीकि रामायण का पाठ, हर श्लोक हिंदी अर्थ के साथ। 24 घंटे, बिल्कुल मुफ्त।'},
+  shareText:'राम राम 🙏 सुनिए संपूर्ण वाल्मीकि रामायण, सरल हिंदी में। 24 घंटे, बिल्कुल मुफ्त।'},
  en:{captions:'Captions',episodes:'All episodes',live:'Live',golive:'Listen live',share:'Share',install:'Add to home screen',other:'हिन्दी में देखें',
-  aboutTitle:'About Puraanic',about:'The Valmiki Ramayan, recited around the clock: the Sanskrit shlokas first, then their meaning in Hindi. It is completely free. The voices and the Hindi meanings were made with the help of AI, so there may be mistakes in pronunciation or meaning.',
+  aboutTitle:'About Puraanic',about:'The Valmiki Ramayan, told in Hindi around the clock. To hear the shlokas too, tap “With Sanskrit”: each shloka is recited first, then its meaning in Hindi. It is completely free. The voices and the Hindi meanings were made with the help of AI, so there may be mistakes in pronunciation or meaning.',
   a2hs:'To add it to your home screen: open the ⋮ menu in Chrome on Android, or the Share button in Safari on iPhone.',
   idle:'Tap to listen',loading:'Connecting…',playing:'',paused:'Paused',reconnecting:'Reconnecting…',
   offline:'You are offline',unconfigured:'Could not open, please try again soon',play:'Play',pause:'Pause',prev:'Previous episode',next:'Next episode',min:'min',count:'episodes',def:'Ramayan Path',find:'Episode name or number',none:'No episode found',
-  verse:'Shloka',meaning:'Meaning',
+  verse:'Shloka',meaning:'Meaning',sanskrit:'With Sanskrit',private:'We count listeners and listening time with PostHog, using a random number kept in this browser, never your name or identity.',
   inapp:'The radio may stop inside WhatsApp. Open it in Chrome or Safari.',openChrome:'Open in Chrome',
-  shareText:'Ram Ram 🙏 Listen to the whole Valmiki Ramayan, every shloka with its meaning in Hindi. 24 hours a day, free.'}
+  shareText:'Ram Ram 🙏 Listen to the whole Valmiki Ramayan, in simple Hindi. 24 hours a day, free.'}
 };
-const KAND = {'बाल काण्ड':1,'अयोध्या काण्ड':2,'अरण्य काण्ड':3,'किष्किन्धा काण्ड':4,'सुन्दर काण्ड':5,'युद्ध काण्ड':6};
+const KAND = {'बाल काण्ड':1,'अयोध्या काण्ड':2,'अरण्य काण्ड':3,'किष्किन्धा काण्ड':4,'सुन्दर काण्ड':5,'युद्ध काण्ड':6,'उत्तर काण्ड':7};
 let lang = localStorage.getItem('br_lang') || 'hi', state = 'idle', words = localStorage.getItem('pu_cc') !== '0';
 let userPaused = true, attempt = 0, retryTimer = null, lastTime = 0, lastAdvance = 0, heard = false;
 const sched = {on:false, epoch:0, total:0, items:[]};
+/* The radio plays only the Hindi. The recitation with the Sanskrit shlokas is separate: a listener's own playback, chosen
+   with a button or the link puraanic.com/#sanskrit. So live always means Hindi.
+   Hindi: the same recordings, with the shlokas jumped over. it.sk lists them, [[from, to], ...] in seconds of the
+   file. Everything inside the player counts in file time; what the listener sees is turned into listening time. */
+const cuts = it => hindi && it.sk || [];
+const heardAt = (it, t) => cuts(it).reduce((s, [a, b]) => s - Math.max(0, Math.min(t, b) - a), t);          // file time -> listening time
+function fileAt(it, h){ for(const [a, b] of cuts(it)){ if(h < a) break; h += b - a; } return h; }            // and back
+const len = it => heardAt(it, it.d);
+const past = (it, t) => { const c = cuts(it).find(([a, b]) => t >= a && t < b - .05); return c ? c[1] : t; };  // out of a shloka
+let hindi = !/sanskrit/i.test(location.hash);
 let switched = 0, closing = -1;                  // when the source last changed; the item whose end is timed
-let cur = -1, live = true, resumeAt = 0;     // item index; following the clock or a chosen episode; where a paused episode continues
+let cur = -1, live = hindi, resumeAt = 0;     // item index; following the clock or a chosen episode; where a paused episode continues
 const wide = matchMedia('(min-width:900px)');
 const clock = s => { s = Math.max(0, Math.round(s)); return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); };
 
@@ -219,7 +231,8 @@ function setState(s){
   if(s==='playing') heard = true;
   root.classList.toggle('playing', s==='playing'); root.classList.toggle('live', live);
   $('livetx').textContent = live ? d.live : d.golive;
-  for(const id of ['eps','prev','next','seek']) $(id).disabled = !sched.on;
+  $('san').setAttribute('aria-pressed', !hindi);
+  for(const id of ['san','eps','prev','next','seek']) $(id).disabled = !sched.on;
   if('mediaSession' in navigator) navigator.mediaSession.playbackState = s==='playing' ? 'playing' : 'paused';
   layout();
 }
@@ -241,7 +254,7 @@ function show(i){ if(i !== cur){ cur = i; renderMeta(); loadCaptions(i); } }
 let dragging = false;
 function position(at){
   const it = sched.items[cur]; if(!it || dragging) return;
-  $('seek').max = Math.floor(it.d); $('seek').value = at; paint(at, it.d);
+  const d = len(it); at = Math.min(heardAt(it, at), d); $('seek').max = Math.floor(d); $('seek').value = at; paint(at, d);
 }
 function paint(at, d){ $('seek').style.setProperty('--p', at/d*100 + '%'); $('t0').textContent = clock(at); $('t1').textContent = '-' + clock(d - at); }
 
@@ -279,6 +292,7 @@ function drawCaptions(){
     units.push(unit); frag.append(u);
   };
   for(const [kind, ref, lines] of caps.c){
+    if(hindi && kind === 's') continue;
     const timed = lines.map(([text, at]) => {
       const out = []; let n = 0;
       for(const w of text.split(' ')) if(/[\u0904-\u0939\u0958-\u0961]/.test(w) && n + 1 < at.length){ out.push([w, at[n], at[n+1]]); n++; } else if(out.length) out[out.length-1][0] += (kind==='s' ? '\u00A0' : ' ') + w;
@@ -294,10 +308,10 @@ function drawCaptions(){
       let part = [], done = 0, cut = 1;
       for(const ph of phrases.filter(p => p.length)){
         const mid = done + size(ph) / 2;
-        if(part.length && mid > cut * each){ add('m', T[lang].meaning, [part]); part = []; while(mid > cut * each) cut++; }
+        if(part.length && mid > cut * each){ add('m', (hindi ? '' : T[lang].meaning), [part]); part = []; while(mid > cut * each) cut++; }
         part.push(...ph); done += size(ph);
       }
-      if(part.length) add('m', T[lang].meaning, [part]);
+      if(part.length) add('m', (hindi ? '' : T[lang].meaning), [part]);
     }
   }
   lyr.append(frag);
@@ -330,17 +344,17 @@ function follow(jumpThere){
 }
 const nowAt = () => audio.getAttribute('src') && audio.currentTime > 0 ? audio.currentTime : live && sched.on ? onAir().at : resumeAt;
 for(const ev of ['wheel','touchmove']) lyr.addEventListener(ev, () => handsOff = Date.now() + 5000, {passive:true});
-(function tick(){ if(state==='playing' && !root.classList.contains('cover')) follow(); requestAnimationFrame(tick); })();
+(function tick(){ hop(); if(state==='playing' && !root.classList.contains('cover')) follow(); requestAnimationFrame(tick); })();
 $('cc').onclick = () => { words = root.classList.contains('cover') || !words; if(words) heard = true; localStorage.setItem('pu_cc', words ? '1' : '0'); layout(); fit(); uon = -1; follow(true); };
 let sized; addEventListener('resize', () => { clearTimeout(sized); sized = setTimeout(() => { drawCaptions(); layout(); fit(); follow(true); }, 150); });
 if(document.fonts) document.fonts.ready.then(() => { fit(); uon = -1; follow(true); });
 
 /* ---------- playback: one <audio> element for the whole session ---------- */
 function onAir(){                                // which item the clock is on, and how far into it
-  const t = ((Date.now()/1000 - sched.epoch) % sched.total + sched.total) % sched.total;
-  let i = 0;
-  while(i + 1 < sched.items.length && sched.items[i+1].start <= t) i++;
-  return {i, at: Math.min(t - sched.items[i].start, sched.items[i].d - 1)};
+  const all = sched.items, total = all.reduce((s, x) => s + len(x), 0);
+  let t = ((Date.now()/1000 - sched.epoch) % total + total) % total, i = 0;
+  while(i + 1 < all.length && len(all[i]) <= t) t -= len(all[i++]);
+  return {i, at: Math.min(fileAt(all[i], t), all[i].d - 1)};
 }
 function after(i){                               // what follows item i
   i = (i + 1) % sched.items.length;
@@ -364,8 +378,16 @@ function hold(i){
     .then(b => { if(held.get(i) === h) h.url = URL.createObjectURL(new Blob([b], {type:'audio/mpeg'})); })
     .catch(() => h.failed = Date.now());
 }
+let hopping = null;
+function hop(){                                  // Hindi: jump over the shloka that starts now, or in a moment
+  if(!hindi || userPaused || audio.seeking || audio.paused || !sched.items[cur]) return;
+  const t = audio.currentTime, c = cuts(sched.items[cur]).find(([a, b]) => t >= a - .6 && t < b - .05);
+  if(!c) return;
+  if(t >= c[0]) audio.currentTime = c[1];
+  else if(!hopping) hopping = setTimeout(() => { hopping = null; hop(); }, (c[0] - t) * 1000 + 15);     // a locked phone looks only 4 times a second
+}
 function load(i, at){
-  show(i); resumeAt = at; position(at); switched = Date.now();
+  at = past(sched.items[i], at); show(i); resumeAt = at; position(at); switched = Date.now();
   const it = sched.items[i], h = held.get(i);
   audio.src = (h && h.url || it.file) + (at > 1 ? '#t=' + at.toFixed(1) : '');
   const src = audio.src;
@@ -377,7 +399,7 @@ function load(i, at){
 function advance(){ load(after(cur), 0); go(); }
 function prepare(){                              // called while playing
   const left = (audio.duration || sched.items[cur].d) - audio.currentTime;
-  if(left > 300) return;
+  if(left > (hindi ? 900 : 300)) return;
   upNext(cur).forEach(hold);
   const h = held.get(after(cur)), from = cur;
   if(left < 1.3 && h && h.url && closing !== from){
@@ -403,7 +425,7 @@ function go(){
   });
 }
 function stop(){
-  userPaused = true; attempt = 0; clearTimeout(retryTimer);
+  userPaused = true; attempt = 0; clearTimeout(retryTimer); heardSoFar();
   audio.pause(); audio.removeAttribute('src'); audio.load();   // no data used while paused
   setState('paused');
 }
@@ -416,7 +438,7 @@ function retry(){
 }
 function choose(i, at = 0){ live = false; attempt = 0; show(i); resumeAt = at; handsOff = 0; start(); }
 function jump(at){                               // to another moment of this episode; leaves the live programme
-  at = Math.max(0, at); handsOff = 0;
+  at = past(sched.items[cur], Math.max(0, at)); handsOff = 0;
   if(!userPaused && audio.getAttribute('src') && audio.readyState > 0){ live = false; resumeAt = at; audio.currentTime = at; setState(state); position(at); follow(true); }
   else choose(cur, at);
 }
@@ -426,14 +448,52 @@ function step(by){
   do i = (i + by + n) % n; while(!sched.items[i].no);
   choose(i);
 }
+const nudge = s => { const it = sched.items[cur]; jump(fileAt(it, Math.max(0, heardAt(it, nowAt()) + s))); };
+$('san').onclick = () => {                       // with the shlokas, or back to Hindi, at the same place in the story
+  const at = nowAt(), on = !!(audio.getAttribute('src') && !userPaused);
+  hindi = !hindi; live = hindi && !on;
+  if(live){ const n = onAir(); show(n.i); position(n.at); }
+  else { resumeAt = past(sched.items[cur], at); hop(); position(nowAt()); }
+  setState(state); drawCaptions(); fit(); follow(true); track('radio sanskrit', {on: !hindi});
+};
 playBtn.onclick = () => ['playing','loading','reconnecting'].includes(state) ? stop() : start();
 $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+/* ---------- how many listen, and for how long ----------
+   Sent to PostHog without its library: no cookies, clicks or recordings, only the events named here, all starting "radio".
+   "minutes" is the sound heard so far in this visit, so the largest one of a visit is how long it listened. */
+const PH = {host:'https://eu.i.posthog.com', key:'phc_ePcj09caGUtg5sSXIQuawC62vUOjXkXhPONGeqcv4Cr'};    // a public key, it can only send
+const COUNT = /(^|\.)puraanic\.com$/.test(location.hostname);
+const MARKS = [1, 5, 15, 30, 60, 120, 180, 240, 360, 480, 720];
+const newId = () => window.crypto && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2);
+const listener = localStorage.getItem('pu_id') || newId(); try{ localStorage.setItem('pu_id', listener); }catch(_){}
+let visit = newId(), day = new Date().toDateString(), sound = 0, soundAt = 0, marks = 0, told = 0;
+function track(event, data){
+  const body = JSON.stringify({api_key: PH.key, event, distinct_id: listener, timestamp: new Date().toISOString(), properties: {
+    site:'puraanic', visit, mode: hindi ? 'hindi' : 'sanskrit', live, kand: (sched.items[cur] || {}).kand || 'other', episode: (sched.items[cur] || {}).no || null, lang,
+    device: /iPad|Tablet/i.test(navigator.userAgent) ? 'tablet' : /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'phone' : 'computer',
+    from: (document.referrer.match(/^https?:\/\/([^\/]+)/) || [])[1] || 'direct', $host: location.hostname, $process_person_profile: false, ...data}});
+  if(!COUNT) return (window.unsent = window.unsent || []).push(body);
+  try{ fetch(PH.host + '/i/v0/e/', {method:'POST', body, keepalive:true, headers:{'Content-Type':'text/plain'}}).catch(() => {}); }catch(_){}
+}
+function heardSoFar(){                           // on pause and on leaving, for the minutes since the last mark
+  if(sound - told < .25) return;
+  told = sound; track('radio listened', {minutes: +sound.toFixed(1)});
+}
+function countSound(){                           // called about 4 times a second while sound plays, also on a locked phone
+  const now = Date.now(), today = new Date().toDateString();
+  if(today !== day){ heardSoFar(); day = today; visit = newId(); sound = marks = told = 0; track('radio opened', {again: true}); }     // left on overnight: each day counts
+  if(now - soundAt < 5000) sound += (now - soundAt) / 60000;
+  soundAt = now;
+  if(marks < MARKS.length && sound >= MARKS[marks]){ told = sound; track('radio listened', {minutes: MARKS[marks++]}); }
+}
+audio.addEventListener('pause', heardSoFar); addEventListener('pagehide', heardSoFar);
+
 audio.addEventListener('playing', () => { attempt = 0; lastAdvance = Date.now(); setState('playing'); });
 audio.addEventListener('waiting', () => { if(!userPaused) lastAdvance = Date.now(); });
 audio.addEventListener('timeupdate', () => {
   if(userPaused || audio.currentTime === lastTime) return;
-  lastTime = audio.currentTime; lastAdvance = Date.now();
-  if(audio.currentTime > 0){ resumeAt = audio.currentTime; position(resumeAt); prepare(); }
+  lastTime = audio.currentTime; lastAdvance = Date.now(); countSound();
+  if(audio.currentTime > 0){ hop(); resumeAt = audio.currentTime; position(resumeAt); prepare(); }
 });
 audio.addEventListener('ended', () => { if(!userPaused) advance(); });
 audio.addEventListener('error', () => { if(!userPaused && audio.getAttribute('src')) retry(); });
@@ -446,18 +506,18 @@ if(navigator.audioSession) try{ navigator.audioSession.type = 'playback'; }catch
 setInterval(() => { if(!userPaused && state==='playing' && Date.now()-lastAdvance > 15000) retry(); }, 5000);
 addEventListener('online', () => { if(!userPaused){ attempt = 0; start(); } });
 addEventListener('offline', () => { if(!userPaused && audio.readyState < 3) setState('offline'); });
-$('seek').oninput = () => { dragging = true; paint(+$('seek').value, sched.items[cur].d); };
-$('seek').onchange = () => { dragging = false; jump(+$('seek').value); };
+$('seek').oninput = () => { dragging = true; paint(+$('seek').value, len(sched.items[cur])); };
+$('seek').onchange = () => { dragging = false; jump(fileAt(sched.items[cur], +$('seek').value)); };
 $('vol').oninput = () => { audio.volume = +$('vol').value; $('vol').style.setProperty('--p', audio.volume*100 + '%'); };
 $('vol').style.setProperty('--p', '100%');
-$('golive').onclick = () => { if(live && !userPaused) return; live = true; attempt = 0; handsOff = 0; start(); };
+$('golive').onclick = () => { if(live && !userPaused) return; if(!hindi){ hindi = true; drawCaptions(); fit(); } live = true; attempt = 0; handsOff = 0; start(); };
 if('mediaSession' in navigator) for(const [a, f] of [['play', start], ['pause', stop], ['previoustrack', () => step(-1)], ['nexttrack', () => step(1)], ['seekto', e => jump(e.seekTime)]])
   try{ navigator.mediaSession.setActionHandler(a, f); }catch(_){}
 addEventListener('keydown', e => {
   if(e.target.closest('input,button,a,dialog') && e.key === ' ' || document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || !sched.on) return;
   if(e.key === ' '){ e.preventDefault(); playBtn.click(); }
-  else if(!e.target.closest('input') && e.key === 'ArrowRight') jump(nowAt() + 10);
-  else if(!e.target.closest('input') && e.key === 'ArrowLeft') jump(nowAt() - 10);
+  else if(!e.target.closest('input') && e.key === 'ArrowRight') nudge(10);
+  else if(!e.target.closest('input') && e.key === 'ArrowLeft') nudge(-10);
 });
 
 /* ---------- episode list ---------- */
@@ -476,7 +536,7 @@ function drawList(){
     if(!it.no || (q ? !(it.title.includes(q) || it.no.startsWith(q)) : it.kand !== shelf)) return;
     const b = document.createElement('button'), n = document.createElement('span'), t = document.createElement('b'), m = document.createElement('span');
     b.className = 'ep' + (i === cur ? ' on' : '');
-    n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(it.d/60) + ' ' + d.min;
+    n.textContent = it.no; t.textContent = it.title; m.textContent = Math.round(len(it)/60) + ' ' + d.min;
     b.append(n, t, m); b.onclick = () => { $('list').close(); choose(i); };
     box.append(b);
   });
@@ -518,7 +578,8 @@ applyLang();
 (async () => {
   try{ Object.assign(sched, await (await fetch(CONFIG.SCHEDULE_URL, {cache:'no-store'})).json(), {on:true}); }catch(_){}
   setState(sched.on ? 'idle' : 'unconfigured');
-  poll();
+  if(sched.on && !live){ hindi = true; const i = onAir().i; hindi = false; show(sched.items[i].no ? i : after(i)); position(0); }     // #sanskrit: the episode now on the radio, from its start
+  poll(); track('radio opened');
 })();
 if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
