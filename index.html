@@ -197,8 +197,9 @@ const sched = {on:false, epoch:0, total:0, items:[]};
    Hindi: the same recordings, with the shlokas jumped over. it.sk lists them, [[from, to], ...] in seconds of the
    file. Everything inside the player counts in file time; what the listener sees is turned into listening time. */
 const cuts = it => hindi && it.sk || [];
-const heardAt = (it, t) => cuts(it).reduce((s, [a, b]) => s - Math.max(0, Math.min(t, b) - a), t);          // file time -> listening time
-function fileAt(it, h){ for(const [a, b] of cuts(it)){ if(h < a) break; h += b - a; } return h; }            // and back
+const rate = it => it && it.no && sched.rate || 1;       // the episodes are played a little slower than recorded, at the same pitch
+const heardAt = (it, t) => cuts(it).reduce((s, [a, b]) => s - Math.max(0, Math.min(t, b) - a), t) / rate(it);          // file time -> listening time
+function fileAt(it, h){ h *= rate(it); for(const [a, b] of cuts(it)){ if(h < a) break; h += b - a; } return h; }            // and back
 const len = it => heardAt(it, it.d);
 const past = (it, t) => { const c = cuts(it).find(([a, b]) => t >= a && t < b - .05); return c ? c[1] : t; };  // out of a shloka
 let hindi = !/sanskrit/i.test(location.hash);
@@ -381,16 +382,25 @@ function hold(i){
 let hopping = null;
 function hop(){                                  // Hindi: jump over the shloka that starts now, or in a moment
   if(!hindi || userPaused || audio.seeking || audio.paused || !sched.items[cur]) return;
-  const t = audio.currentTime, c = cuts(sched.items[cur]).find(([a, b]) => t >= a - .6 && t < b - .05);
+  const t = audio.currentTime, c = cuts(sched.items[cur]).find(([a, b]) => t >= a - RING - .4 && t < b - .05);
   if(!c) return;
-  if(t >= c[0]) audio.currentTime = c[1];
-  else if(!hopping) hopping = setTimeout(() => { hopping = null; hop(); }, (c[0] - t) * 1000 + 15);     // a locked phone looks only 4 times a second
+  if(t >= c[0]) return void(audio.currentTime = c[1]);
+  if(!fading) fading = setInterval(() => {
+    const left = c[0] - audio.currentTime;
+    if(!hindi || left > RING + .6 || left < -.3) loud(); else audio.volume = $('vol').value * Math.max(.15, Math.min(1, left / RING));
+  }, 40);
+  if(!hopping && t >= c[0] - .6) hopping = setTimeout(() => { hopping = null; hop(); }, (c[0] - t) / rate(sched.items[cur]) * 1000 + 15);     // a locked phone looks only 4 times a second
 }
+// The bell before a shloka still sounds when the chant would begin, so its end is faded out. (An iPhone ignores this: there the last bit is cut.)
+const RING = 1.3; let fading = 0;
+function loud(){ clearInterval(fading); fading = 0; audio.volume = +$('vol').value; }
+audio.addEventListener('seeked', loud);
 function load(i, at){
   at = past(sched.items[i], at); show(i); resumeAt = at; position(at); switched = Date.now();
   const it = sched.items[i], h = held.get(i);
+  loud(); audio.defaultPlaybackRate = rate(it);
   audio.src = (h && h.url || it.file) + (at > 1 ? '#t=' + at.toFixed(1) : '');
-  const src = audio.src;
+  const src = audio.src; audio.playbackRate = rate(it);
   if(at > 1) audio.addEventListener('loadedmetadata', () => { if(audio.src === src && Math.abs(audio.currentTime - at) > 2) audio.currentTime = at; }, {once:true});
   const keep = [i, ...upNext(i)];
   for(const [k, x] of held) if(!keep.includes(k)){ if(x.url) URL.revokeObjectURL(x.url); held.delete(k); }
@@ -404,7 +414,7 @@ function prepare(){                              // called while playing
   const h = held.get(after(cur)), from = cur;
   if(left < 1.3 && h && h.url && closing !== from){
     closing = from;
-    setTimeout(() => { closing = -1; if(!userPaused && cur === from && !audio.paused && audio.duration - audio.currentTime < .6) advance(); }, Math.max(0, left - .2) * 1000);
+    setTimeout(() => { closing = -1; if(!userPaused && cur === from && !audio.paused && audio.duration - audio.currentTime < .6) advance(); }, Math.max(0, left - .2) / rate(sched.items[cur]) * 1000);
   }
 }
 function start(){
@@ -451,7 +461,7 @@ function step(by){
 const nudge = s => { const it = sched.items[cur]; jump(fileAt(it, Math.max(0, heardAt(it, nowAt()) + s))); };
 $('san').onclick = () => {                       // with the shlokas, or back to Hindi, at the same place in the story
   const at = nowAt(), on = !!(audio.getAttribute('src') && !userPaused);
-  hindi = !hindi; live = hindi && !on;
+  hindi = !hindi; live = hindi && !on; loud();
   if(live){ const n = onAir(); show(n.i); position(n.at); }
   else { resumeAt = past(sched.items[cur], at); hop(); position(nowAt()); }
   setState(state); drawCaptions(); fit(); follow(true); track('radio sanskrit', {on: !hindi});
@@ -583,5 +593,6 @@ applyLang();
 })();
 if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
+<script src="shalaka.js"></script>
 </body>
 </html>
