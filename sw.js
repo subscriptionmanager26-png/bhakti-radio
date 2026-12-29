@@ -1,5 +1,5 @@
 // Caches only the page shell. The live stream and now-playing API always go to the network.
-const CACHE = 'puraanic-shell-v8';
+const CACHE = 'puraanic-shell-v9';
 const SHELL = ['./', 'index.html', 'prashna-data.js', 'prashna.js', 'app.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'art/0.svg', 'art/1.svg', 'art/2.svg', 'art/3.svg', 'art/4.svg', 'art/5.svg', 'art/6.svg', 'art/7.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
