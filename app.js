@@ -1,6 +1,6 @@
-/* The app around the player: four tabs, their links, the small player shown on the other tabs, and the jap mala.
-   puraanic.com is the radio; #episodes, #prashnavali, #jap and each Prashnavali's own name open directly. */
-const TAB = {episodes:'eps', prashnavali:'ask', jap:'jap'}, TABNAMES = {hi:['रेडियो','कड़ियाँ','प्रश्नावली','जप'], en:['Radio','Episodes','Ask','Jap']};
+/* The app around the player: five tabs, their links, the small player shown on the other tabs, and the jap mala.
+   puraanic.com is the radio; #episodes, #prashnavali, #jap, #punya and each Prashnavali's own name open directly. */
+const TAB = {episodes:'eps', prashnavali:'ask', jap:'jap', punya:'punya'}, TABNAMES = {hi:['रेडियो','कड़ियाँ','प्रश्नावली','जप','पुण्य'], en:['Radio','Episodes','Ask','Jap','Punya']};
 let tab = '';
 function onTap(e, run){                          // at once on touch, and also by keyboard
   e.addEventListener('pointerdown', ev => { if(!ev.button) run(); }); e.addEventListener('click', ev => { if(ev.detail === 0) run(); });
@@ -17,7 +17,7 @@ function route(){
     const first = !tab; tab = t; root.dataset.tab = t;
     document.querySelectorAll('.view').forEach(v => { v.hidden = v.id !== 'v-' + t; v.scrollTop = 0; }); $('app').inert = t !== 'radio';
     document.querySelectorAll('#tabs button').forEach(b => b.dataset.t === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-    if(t === 'eps') openList(); if(t === 'radio'){ fit(); uon = -1; follow(true); }
+    if(t === 'eps') openList(); if(t === 'punya') punya.fresh(); if(t === 'radio'){ fit(); uon = -1; follow(true); }
     if(!first || t !== 'radio') track('radio tab', {tab: t});
   }
   if(p) prashna.open(h); else prashna.shut();
@@ -53,7 +53,7 @@ function tap(){
   beads[s.n++].classList.add('in'); say.textContent = W[lang].tap;
   if(s.n === 108){
     newDay(); if(s.day !== ago(0)){ s.day = ago(0); s.row++; } s.today++; s.all++;
-    say.textContent = W[lang].done; if(navigator.vibrate) navigator.vibrate([60, 60, 60, 60, 160]); track('radio jap', {mantra: s.m, malas: s.today});
+    say.textContent = W[lang].done + ' ' + punya.got(punya.did('jap')); if(navigator.vibrate) navigator.vibrate([60, 60, 60, 60, 160]); track('radio jap', {mantra: s.m, malas: s.today});
   }else if(navigator.vibrate) navigator.vibrate(12);
   save(); numbers();
 }
@@ -76,7 +76,7 @@ return {draw, choose, get state(){ return s; }};
 
 function names(){                                // called again when the language changes
   document.querySelectorAll('#tabs span').forEach((e, i) => e.textContent = TABNAMES[lang][i]);
-  prashna.draw(); jap.draw(); if(tab === 'eps') drawList();
+  prashna.draw(); jap.draw(); punya.draw(); if(tab === 'eps') drawList();
 }
 $('lang').addEventListener('click', names);
 names(); route();

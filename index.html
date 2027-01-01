@@ -93,7 +93,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radiu
 .tools .ic[disabled]{color:inherit;opacity:.35}
 .vol{display:none}
 /* tabs, the small player, and the other views */
-#tabs{position:fixed;inset:auto 0 0 0;height:var(--nav);padding:0 6px env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(4,1fr);background:#0006;border-top:1px solid #ffffff1f}
+#tabs{position:fixed;inset:auto 0 0 0;height:var(--nav);padding:0 6px env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(5,1fr);background:#0006;border-top:1px solid #ffffff1f}
 #tabs button{display:grid;justify-items:center;align-content:center;gap:1px;font-size:13px;font-weight:600;color:#ffffffb8}
 #tabs svg{width:26px;height:26px}
 #tabs [aria-current]{color:var(--hot);font-weight:700}
@@ -124,6 +124,28 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radiu
 .stats{display:flex;justify-content:center;gap:28px}.stats b{display:block;font-size:26px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}.stats span{font-size:14px;opacity:.78}
 .view .text{min-height:44px;padding:0 12px;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
 .view .n{font-size:14px}
+/* punya */
+.pill{flex:none;white-space:nowrap}
+@media(max-width:899px){header{gap:6px}#more{margin-right:-10px}}
+@media(max-width:374px){h1{font-size:18px}}
+@media(max-width:340px){h1{font-size:14px}.pill{padding:0 10px;gap:5px}}
+#punya svg{width:18px;height:18px;margin-left:-3px}#punya span{font-variant-numeric:tabular-nums}
+.fl{fill:var(--hot)}.bw{fill:#fff}
+#punyam{width:100%}#punyam h3{font-size:19px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;gap:12px}#punyam h3 span{font-size:15px;font-weight:600;color:var(--hot)}
+.two{display:grid;gap:30px}.hero,.rest{display:grid;gap:12px;align-content:start}.hero{justify-items:center;text-align:center}
+.big-diya svg{width:112px;height:112px}
+#punyam .sum{opacity:1;font-size:20px;font-weight:600;line-height:1.2}.total{font-size:58px;font-weight:800;font-variant-numeric:tabular-nums}
+#punyam .level{opacity:1;color:var(--hot);font-size:24px;font-weight:700;line-height:1.3}
+.track{width:100%;height:8px;border-radius:4px;background:#ffffff2b;overflow:hidden}.track i{display:block;height:100%;border-radius:4px;background:var(--hot);transition:width .5s}
+.hero .track{max-width:360px}.hero .big{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:24px;background:#fff;color:var(--c2);font-weight:700;margin-top:6px}
+.todo{display:grid}.todo button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;text-align:left;padding:13px 0;border-bottom:1px solid #ffffff1f}
+.todo b,.todo small{display:block}.todo b{font-size:17px;font-weight:700}.todo small{font-size:14px;opacity:.78}
+.todo em{font-style:normal;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}.todo .track{grid-column:1/-1;height:6px}.todo .ok em{color:var(--hot)}
+#punyam .vow{opacity:1;font-weight:600;font-size:15px;margin-bottom:16px}
+.lamps{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:430px}.lamps div{display:grid;justify-items:center;gap:3px;padding:8px 0;border-radius:12px;font-weight:600}.lamps svg{width:32px;height:32px}.lamps .fl{opacity:0}.lamps .bw{opacity:.34}
+.lamps .lit .fl,.lamps .lit .bw{opacity:1}.lamps .now{background:#ffffff1f}.lamps small{font-size:14px}
+#punyam .end{margin-top:26px}
+.punya-got{text-align:center;font-weight:700;opacity:1!important}
 /* sheets */
 dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,640px);max-width:none;height:min(90%,860px);max-height:none;background:#1B1413;color:#fff;border-radius:18px 18px 0 0}
 [data-k="2"] dialog{background:#15162A}[data-k="3"] dialog{background:#0E1F1B}
@@ -155,6 +177,7 @@ dialog::backdrop{background:#0009}
 #mini{left:var(--rail);padding:0 48px;grid-template-columns:52px minmax(0,1fr) 52px}#mini img{width:52px;height:52px}
 #rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));column-gap:44px}
 .chips{margin:0;padding:2px 0;justify-content:center;flex-wrap:wrap}
+.two{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(48px,7vw,120px)}.big-diya svg{width:170px;height:170px}.total{font-size:76px}
 .app{padding:18px 48px 28px;grid-template:auto minmax(0,1fr) auto/minmax(320px,430px) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);}
 header{grid-column:1/-1}h1{font-size:26px}
 .app .top,.cover .top{grid-column:1;grid-row:2;grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:22px;justify-items:start;align-items:end;padding:12px 0 0}
@@ -177,6 +200,7 @@ dialog{margin:auto;border-radius:18px}}
 <div class="bg"></div>
 <main class="app" id="app">
 <header><h1>Puraanic</h1>
+<button class="pill" id="punya"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fl" d="M12 2c2.600 3.200 4 5.300 4 7.400a4 4 0 0 1-8 0C8 7.300 9.400 5.200 12 2z"/><path class="bw" d="M2.500 14.500h19c-.6 4-4.300 6.500-9.500 6.500s-8.900-2.500-9.500-6.500z"/></svg><span>0</span></button>
 <button class="pill" id="golive"><i></i><span id="livetx"></span></button>
 <button class="ic" id="more" aria-label="जानकारी"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg></button></header>
 <section class="top"><div class="art"><img id="art" src="art/1.svg" alt=""></div>
@@ -198,12 +222,14 @@ dialog{margin:auto;border-radius:18px}}
 <section class="view" id="v-eps" hidden><h2 class="vh" data-i18n="episodes"></h2><div class="kands" id="kands"></div><input id="find" type="search" autocomplete="off"><div id="rows"></div></section>
 <section class="view" id="v-ask" hidden><div id="hub"></div></section>
 <section class="view" id="v-jap" hidden><div id="japa"></div></section>
+<section class="view" id="v-punya" hidden><div id="punyam"></div></section>
 <div id="mini"><img id="mart" src="art/1.svg" alt=""><button id="mopen"><b id="mtitle"></b><small id="msub"></small></button><button id="mplay"><svg id="micon" viewBox="0 0 24 24"></svg></button></div>
 <nav id="tabs" aria-label="Puraanic">
 <button data-t="radio" data-h=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.600" fill="currentColor" stroke="none"/><path d="M7.800 16.200a6 6 0 0 1 0-8.400M16.200 7.800a6 6 0 0 1 0 8.400M4.900 19.100a10 10 0 0 1 0-14.200M19.100 4.900a10 10 0 0 1 0 14.200"/></svg><span></span></button>
 <button data-t="eps" data-h="episodes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span></span></button>
 <button data-t="ask" data-h="prashnavali"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.500 17h-19z"/><path d="M7.300 11.500h9.400L12 20z"/></svg><span></span></button>
-<button data-t="jap" data-h="jap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="3.600" r="1.900"/><circle cx="17.200" cy="5.500" r="1.900"/><circle cx="20" cy="10.200" r="1.900"/><circle cx="19" cy="15.500" r="1.900"/><circle cx="6.800" cy="5.500" r="1.900"/><circle cx="4" cy="10.200" r="1.900"/><circle cx="5" cy="15.500" r="1.900"/><circle cx="9.300" cy="18.900" r="1.900"/><circle cx="14.700" cy="18.900" r="1.900"/><path d="M12 19.500v3.500" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span></span></button></nav>
+<button data-t="jap" data-h="jap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="3.600" r="1.900"/><circle cx="17.200" cy="5.500" r="1.900"/><circle cx="20" cy="10.200" r="1.900"/><circle cx="19" cy="15.500" r="1.900"/><circle cx="6.800" cy="5.500" r="1.900"/><circle cx="4" cy="10.200" r="1.900"/><circle cx="5" cy="15.500" r="1.900"/><circle cx="9.300" cy="18.900" r="1.900"/><circle cx="14.700" cy="18.900" r="1.900"/><path d="M12 19.500v3.500" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span></span></button>
+<button data-t="punya" data-h="punya"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c2.600 3.200 4 5.300 4 7.400a4 4 0 0 1-8 0C8 7.300 9.400 5.200 12 2z"/><path d="M2.500 14.500h19c-.6 4-4.300 6.500-9.500 6.500s-8.900-2.500-9.500-6.500z"/></svg><span></span></button></nav>
 <dialog id="info" tabindex="-1" autofocus aria-labelledby="ih"><div class="head"><h3 id="ih" data-i18n="aboutTitle"></h3><button class="ic x" aria-label="बंद करें"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="body">
 <button class="row" id="lang"></button><button class="row" id="install" hidden data-i18n="install"></button>
 <p data-i18n="about"></p><p data-i18n="private"></p><p data-i18n="a2hs"></p></div></dialog>
@@ -517,6 +543,7 @@ const COUNT = /(^|\.)puraanic\.com$/.test(location.hostname);
 const MARKS = [1, 5, 15, 30, 60, 120, 180, 240, 360, 480, 720];
 const newId = () => window.crypto && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2);
 const listener = localStorage.getItem('pu_id') || newId(); try{ localStorage.setItem('pu_id', listener); }catch(_){}
+let onSound = () => {};                          // punya.js listens here
 let visit = newId(), day = new Date().toDateString(), sound = 0, soundAt = 0, marks = 0, told = 0;
 function track(event, data){
   const body = JSON.stringify({api_key: PH.key, event, distinct_id: listener, timestamp: new Date().toISOString(), properties: {
@@ -533,7 +560,7 @@ function heardSoFar(){                           // on pause and on leaving, for
 function countSound(){                           // called about 4 times a second while sound plays, also on a locked phone
   const now = Date.now(), today = new Date().toDateString();
   if(today !== day){ heardSoFar(); day = today; visit = newId(); sound = marks = told = 0; track('radio opened', {again: true}); }     // left on overnight: each day counts
-  if(now - soundAt < 5000) sound += (now - soundAt) / 60000;
+  if(now - soundAt < 5000){ sound += (now - soundAt) / 60000; onSound((now - soundAt) / 60000); }
   soundAt = now;
   if(marks < MARKS.length && sound >= MARKS[marks]){ told = sound; track('radio listened', {minutes: MARKS[marks++]}); }
 }
@@ -636,6 +663,7 @@ if('serviceWorker' in navigator && location.protocol === 'https:') navigator.ser
 </script>
 <script src="prashna-data.js"></script>
 <script src="prashna.js"></script>
+<script src="punya.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

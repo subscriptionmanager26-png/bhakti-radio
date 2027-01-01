@@ -230,7 +230,7 @@ function answer(i, again){
   wa.target = '_blank'; wa.rel = 'noopener'; wa.href = 'https://wa.me/?text=' + encodeURIComponent('🙏 ' + d.told(t.name) + '\n\n*' + (verse ? a.v.join('\n') + '*\n\n' + fruit : fruit + '*') + '\n\n' + d.too + '\nhttps://puraanic.com/' + which);
   wa.onclick = () => told('share'); re.onclick = ready;
   act.append(wa, re); s.append(act, el('p', 'n', d.note)); put(s);
-  if(!again){ f.focus({preventScroll:true}); localStorage.setItem('pu_asked', today() + '|' + (asked() + 1)); told('answer', {good: !!a.g}); }
+  if(!again){ f.focus({preventScroll:true}); localStorage.setItem('pu_asked', today() + '|' + (asked() + 1)); told('answer', {good: !!a.g}); const n = punya.did('ask'); if(n) act.before(el('p', 'punya-got', punya.got(n))); }
 }
 function open(key){
   if(box.open && which === key) return;
